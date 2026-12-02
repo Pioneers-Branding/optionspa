@@ -1217,7 +1217,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:15px;">
 <a class="opt-btn-hero-dark" href="contact" style="text-decoration:none;">Schedule Your Free Consultation</a>
 <a class="opt-btn opt-btn-contact-orange" href="tel:6107416567" style="text-decoration:none;">Call (610) 741-6567 Now</a>
-<a class="opt-btn opt-btn-contact-orange" href="tms-therapy-reading" style="text-decoration:none;">Explore TMS Therapy for OCD</a>
+<a class="opt-btn opt-btn-contact-orange" href="tms-for-ocd" style="text-decoration:none;">Explore TMS Therapy for OCD</a>
 </div>
 </div>
 <div style="background:#f0f4f8;border-radius:12px;padding:30px;margin-top:30px;">

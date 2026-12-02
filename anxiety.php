@@ -1125,17 +1125,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 <div class="opt-grid-3">
 <div class="opt-type-card opt-reveal">
-<h3>Generalized Anxiety (GAD)</h3>
+<h3><a href="generalized-anxiety-disorder-treatment-reading-pa">Generalized Anxiety (GAD)</a></h3>
 <p>Persistent and excessive worry about various aspects of daily life, even when there's no
                             clear reason for concern.</p>
 </div>
 <div class="opt-type-card opt-reveal" style="transition-delay: 0.1s;">
-<h3>Panic Disorder</h3>
+<h3><a href="panic-disorder-treatment-reading-pa">Panic Disorder</a></h3>
 <p>Characterized by sudden, repeated episodes of intense fear combined with severe physical
                             symptoms.</p>
 </div>
 <div class="opt-type-card opt-reveal" style="transition-delay: 0.2s;">
-<h3>Social Anxiety Disorder</h3>
+<h3><a href="social-anxiety-treatment-reading-pa">Social Anxiety Disorder</a></h3>
 <p>Intense fear of being watched, judged, or embarrassed in social situations, leading to
                             avoidance.</p>
 </div>

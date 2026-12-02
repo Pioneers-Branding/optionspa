@@ -846,7 +846,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <span class="opt-faq-toggle"><i class="fas fa-chevron-down"></i></span>
 </button>
 <div class="opt-faq-answer">
-<p>We treat a comprehensive spectrum of conditions including major <a href="depression">depression</a>, treatment-resistant depression, <a href="anxiety">anxiety disorders</a>, <a href="ptsd">PTSD</a>, <a href="ocd">OCD</a>, <a href="bipolar-disorder">bipolar disorder</a>, and <a href="adhd">ADHD</a>. We also specialize in addiction psychiatry and dual-diagnosis care.</p>
+<p>We treat a comprehensive spectrum of conditions including major <a href="depression">depression</a>, treatment-resistant depression, <a href="anxiety">anxiety disorders</a>, <a href="ptsd">PTSD</a>, <a href="ocd">OCD</a>, <a href="bipolar-disorder">bipolar disorder</a>, and <a href="adhd">ADHD</a>. We also specialize in addiction psychiatry and <a href="dual-diagnosis-treatment-reading-pa">dual-diagnosis care</a>.</p>
 </div>
 </div>
 <div class="opt-faq-item">

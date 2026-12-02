@@ -451,6 +451,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   gtag('js', new Date());
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalWebPage", "@id": "https://www.optionspa.com/medication-management-options#webpage", "url": "https://www.optionspa.com/medication-management-options", "name": "Medication Management in Reading, PA | Options Psychiatry", "description": "Expert psychiatric medication management in Reading, PA. Our psychiatrists monitor and adjust medications for depression, anxiety, ADHD and more.", "inLanguage": "en-US", "isPartOf": {"@id": "https://www.optionspa.com/#website"}, "breadcrumb": {"@id": "https://www.optionspa.com/medication-management-options#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.optionspa.com/wp-content/uploads/2026/06/medical-consultation_qthtsd.webp"}, "about": {"@type": "MedicalTherapy", "name": "Psychiatric medication management"}, "publisher": {"@id": "https://www.optionspa.com/#clinic"}, "dateModified": "2026-06-29"}, {"@type": "WebSite", "@id": "https://www.optionspa.com/#website", "url": "https://www.optionspa.com/", "name": "Options Psychiatry", "publisher": {"@id": "https://www.optionspa.com/#clinic"}}, {"@type": ["MedicalClinic", "MedicalBusiness"], "@id": "https://www.optionspa.com/#clinic", "name": "Options Psychiatry", "url": "https://www.optionspa.com/", "logo": "https://www.optionspa.com/wp-content/uploads/2022/04/OPTIONS-ADDICTION-RECOVERY.png", "image": "https://www.optionspa.com/wp-content/uploads/2025/12/OPTIONS-ADDICTION-RECOVERY-2.webp", "telephone": "+1-610-741-6567", "faxNumber": "+1-800-948-0640", "email": "help@optionspsychiatry.com", "address": {"@type": "PostalAddress", "streetAddress": "2211 Quarry Drive, Suite E56", "addressLocality": "Reading", "addressRegion": "PA", "postalCode": "19609", "addressCountry": "US"}, "geo": {"@type": "GeoCoordinates", "latitude": 40.2832, "longitude": -75.8752}, "hasMap": "https://www.google.com/maps/search/?api=1&query=2211+Quarry+Dr+%2356e+Reading+PA+19609", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "17:00"}], "medicalSpecialty": "Psychiatric", "availableService": [{"@type": "MedicalTherapy", "name": "TMS Therapy", "url": "https://www.optionspa.com/tms-therapy-reading"}, {"@type": "MedicalTherapy", "name": "Spravato (esketamine) Treatment", "url": "https://www.optionspa.com/spravato-therapy"}, {"@type": "MedicalTherapy", "name": "Psychiatric Medication Management", "url": "https://www.optionspa.com/medication-management-options"}, {"@type": "MedicalProcedure", "name": "Psychiatric Evaluation", "url": "https://www.optionspa.com/psychiatric-evaluation-reading-pa"}, {"@type": "MedicalTherapy", "name": "Telepsychiatry", "url": "https://www.optionspa.com/telepsychiatry-pennsylvania"}], "areaServed": [{"@type": "State", "name": "Pennsylvania"}, {"@type": "AdministrativeArea", "name": "Berks County, PA"}], "founder": {"@type": "Person", "name": "Dr. Cyntrell Crawford", "url": "https://www.optionspa.com/dr-crawford"}, "sameAs": ["https://www.facebook.com/OptionsAddiction", "https://tmslist.com/clinic/options-reading/"]}, {"@type": "BreadcrumbList", "@id": "https://www.optionspa.com/medication-management-options#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.optionspa.com/"}, {"@type": "ListItem", "position": 2, "name": "Psychiatric Medication Management in Reading, PA", "item": "https://www.optionspa.com/medication-management-options"}]}, {"@type": "FAQPage", "@id": "https://www.optionspa.com/medication-management-options#faq", "mainEntity": [{"@type": "Question", "name": "What conditions require medication management?", "acceptedAnswer": {"@type": "Answer", "text": "Medication management is used to treat conditions such as depression, anxiety disorders, bipolar disorder, ADHD, PTSD, and other psychiatric conditions. A psychiatrist evaluates symptoms and determines whether medication may help improve emotional stability and daily functioning."}}, {"@type": "Question", "name": "How long does psychiatric medication take to work?", "acceptedAnswer": {"@type": "Answer", "text": "Many psychiatric medications take 2–6 weeks to show noticeable improvement. Your provider monitors progress during follow-up visits and may adjust the dosage if needed."}}, {"@type": "Question", "name": "Do I have to take medication forever?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. Some people take medication temporarily, while others benefit from longer-term treatment. Your psychiatrist will regularly review your progress and determine whether medication should continue or be adjusted."}}, {"@type": "Question", "name": "What happens during a medication management appointment?", "acceptedAnswer": {"@type": "Answer", "text": "During an appointment, your psychiatrist reviews symptoms, evaluates medication effectiveness, discusses side effects, and adjusts prescriptions if necessary. These visits ensure your treatment remains safe and effective."}}, {"@type": "Question", "name": "Can medication management be combined with therapy?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Medication management is often most effective when combined with psychotherapy or counseling. Therapy helps address behavioral patterns and emotional triggers while medication stabilizes symptoms."}}]}]}</script>
+<style>
+.opa-x{padding:70px 0}.opa-x.opa-alt{background:#f8fafc}
+.opa-x .opa-wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.opa-x .opa-prose{max-width:860px;margin:0 auto}
+.opa-x .opt-badge-pill{display:inline-block;background:rgba(255,122,21,.1);color:#FF7A15;font-weight:700;text-transform:uppercase;letter-spacing:1px;font-size:.85rem;padding:8px 16px;border-radius:50px;margin-bottom:24px}
+.opa-x h2{margin:0 0 18px}.opa-x h3{margin:28px 0 10px;font-size:1.3rem;color:var(--primary-dark,#0F2C3A)}
+.opa-x p,.opa-x li{font-size:1.05rem;line-height:1.75}
+.opa-x ul,.opa-x ol{margin:0 0 18px 1.4em;padding:0}.opa-x ul li{list-style:disc}.opa-x ol li{list-style:decimal}.opa-x li{margin-bottom:8px}
+.opa-x .opa-prose a:not(.opt-btn-hero-dark):not(.opa-call){color:#c2570a;text-decoration:underline}
+.opa-x .opa-note{background:#fff7ed;border-left:4px solid #FF7A15;padding:16px 20px;border-radius:8px;margin:20px 0}
+.opa-x .opa-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}.opa-x .opa-cta a{text-decoration:none}
+.opa-x .opt-btn-hero-dark{background:#FF7A15;color:#fff;padding:16px 32px;border-radius:50px;font-weight:700;display:inline-flex;align-items:center;gap:10px}
+.opa-x .opa-call{display:inline-flex;align-items:center;gap:8px;padding:16px 30px;border-radius:50px;font-weight:700;border:2px solid #0F2C3A;color:#0F2C3A;background:#fff}
+.opa-x .opa-table{width:100%;border-collapse:collapse;margin:18px 0 24px}.opa-x .opa-table th,.opa-x .opa-table td{border:1px solid #e2e8f0;padding:12px 14px;text-align:left;vertical-align:top}.opa-x .opa-table th{background:#0F2C3A;color:#fff}.opa-x .opa-table-wrap{overflow-x:auto}
+@media (max-width:768px){.opa-x{padding:50px 0}.opa-x p,.opa-x li{font-size:1rem}}
+</style>
 </head>
 <body class="wp-singular page-template page-template-elementor_header_footer page page-id-4824 wp-theme-thrive-theme ehf-header ehf-footer ehf-template-thrive-theme ehf-stylesheet-thrive-theme tve-theme-32 thrive-layout-19 thrive-no-prev-post-in-category thrive-no-next-post-in-category elementor-default elementor-template-full-width elementor-kit-4716 elementor-page elementor-page-4824">
 <!-- Google Tag Manager (noscript) -->
@@ -1111,6 +1127,49 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 </section>
 <!-- Location & Related Services Section - Options Psychiatry Medication Management -->
+<section class="opa-x">
+<div class="opa-wrap">
+<div class="opa-prose">
+<span class="opt-badge-pill">Follow-Up Visits</span>
+<h2>What a Follow-Up Visit Covers</h2>
+<p>After your first evaluation, follow-up visits are shorter and focused. Each one usually covers:</p>
+<ul>
+<li>How your mood, sleep, energy, focus and anxiety have been since the last visit</li>
+<li>Whether you are taking the medicine as prescribed, and anything that makes that hard</li>
+<li>Side effects, including ones that feel awkward to bring up, such as sexual side effects or weight change</li>
+<li>Other medicines, supplements, alcohol or other substances that could interact</li>
+<li>A clear plan until the next visit: keep the dose, adjust it, or try something different</li>
+</ul>
+<p>Visits are closer together when a medicine is new or being changed, and further apart once things are steady.</p>
+<p>It helps to jot down a few notes between visits: what changed, when side effects started, and anything you want to ask. Bring them up even if they seem small. A missed dose, a new prescription from another doctor or a rough week at work can all explain a change in how you feel, and they shape the next step. Never stop a psychiatric medicine suddenly without talking to us first, because some cause withdrawal symptoms or a quick return of symptoms.</p>
+</div>
+</div>
+</section>
+<section class="opa-x opa-alt">
+<div class="opa-wrap">
+<div class="opa-prose">
+<span class="opt-badge-pill">Adjusting Treatment</span>
+<h2>How We Adjust, Switch or Monitor Medication</h2>
+<p>If a medicine is helping a little but not enough, the first step is often a dose change, given enough time to work. If it is not helping, or the side effects outweigh the benefit, we may switch to a different medicine or add a second one. We change one thing at a time where we can, so it is clear what made the difference.</p>
+<p>Some medicines need extra checks. Lithium and certain mood stabilizers need regular blood tests. Some antipsychotics call for weight, blood sugar and cholesterol monitoring. Stimulants for ADHD call for blood pressure and heart rate checks. We will tell you what your medicine needs and coordinate lab work.</p>
+<p>Follow-ups can happen in our Reading office or by <a href="telepsychiatry-pennsylvania">telepsychiatry</a> anywhere in Pennsylvania. Some controlled substances have extra prescribing rules, and we will tell you if an in-person visit is needed.</p>
+</div>
+</div>
+</section>
+<section class="opa-x">
+<div class="opa-wrap">
+<div class="opa-prose">
+<span class="opt-badge-pill">Next Steps</span>
+<h2>When Medication Is Not Enough</h2>
+<p>If you have tried two or more antidepressants and depression is still weighing on you, that is called <a href="treatment-resistant-depression-reading-pa">treatment-resistant depression</a>. It does not mean you are out of options. Two treatments we offer in the office work differently from pills:</p>
+<ul>
+<li><a href="tms-therapy-reading">TMS therapy</a>, which uses magnetic pulses and involves no drug</li>
+<li><a href="spravato-therapy">Spravato</a>, an esketamine nasal spray given under supervision</li>
+</ul>
+<p>Your medication history is what insurance plans review for both, so the records we keep at each follow-up matter. Compare them in <a href="tms-therapy-vs-spravato">TMS therapy vs. Spravato</a>. If you are ever in crisis, call or text 988 or call 911.</p>
+</div>
+</div>
+</section>
 <section class="opt-section opt-bg-white" style="padding:60px 0;">
 <div class="opt-container">
 <div style="text-align:center;margin-bottom:40px;">

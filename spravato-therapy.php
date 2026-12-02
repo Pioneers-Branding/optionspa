@@ -505,6 +505,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
+<style>
+.opa-x{padding:70px 0}.opa-x.opa-alt{background:#f8fafc}
+.opa-x .opa-wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.opa-x .opa-prose{max-width:860px;margin:0 auto}
+.opa-x .opt-badge-pill{display:inline-block;background:rgba(255,122,21,.1);color:#FF7A15;font-weight:700;text-transform:uppercase;letter-spacing:1px;font-size:.85rem;padding:8px 16px;border-radius:50px;margin-bottom:24px}
+.opa-x h2{margin:0 0 18px}.opa-x h3{margin:28px 0 10px;font-size:1.3rem;color:var(--primary-dark,#0F2C3A)}
+.opa-x p,.opa-x li{font-size:1.05rem;line-height:1.75}
+.opa-x ul,.opa-x ol{margin:0 0 18px 1.4em;padding:0}.opa-x ul li{list-style:disc}.opa-x ol li{list-style:decimal}.opa-x li{margin-bottom:8px}
+.opa-x .opa-prose a:not(.opt-btn-hero-dark):not(.opa-call){color:#c2570a;text-decoration:underline}
+.opa-x .opa-note{background:#fff7ed;border-left:4px solid #FF7A15;padding:16px 20px;border-radius:8px;margin:20px 0}
+.opa-x .opa-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}.opa-x .opa-cta a{text-decoration:none}
+.opa-x .opt-btn-hero-dark{background:#FF7A15;color:#fff;padding:16px 32px;border-radius:50px;font-weight:700;display:inline-flex;align-items:center;gap:10px}
+.opa-x .opa-call{display:inline-flex;align-items:center;gap:8px;padding:16px 30px;border-radius:50px;font-weight:700;border:2px solid #0F2C3A;color:#0F2C3A;background:#fff}
+.opa-x .opa-table{width:100%;border-collapse:collapse;margin:18px 0 24px}.opa-x .opa-table th,.opa-x .opa-table td{border:1px solid #e2e8f0;padding:12px 14px;text-align:left;vertical-align:top}.opa-x .opa-table th{background:#0F2C3A;color:#fff}.opa-x .opa-table-wrap{overflow-x:auto}
+@media (max-width:768px){.opa-x{padding:50px 0}.opa-x p,.opa-x li{font-size:1rem}}
+</style>
 </head>
 <body class="wp-singular page-template page-template-elementor_header_footer page page-id-8538 wp-theme-thrive-theme ehf-header ehf-footer ehf-template-thrive-theme ehf-stylesheet-thrive-theme tve-theme-32 thrive-layout-19 thrive-no-next-post thrive-no-prev-post-in-category thrive-no-next-post-in-category elementor-default elementor-template-full-width elementor-kit-4716 elementor-page elementor-page-8538">
 <!-- Google Tag Manager (noscript) -->
@@ -1200,6 +1216,43 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 </section>
 <!-- FAQ Section -->
+<section class="opa-x">
+<div class="opa-wrap">
+<div class="opa-prose">
+<span class="opt-badge-pill">Who Qualifies</span>
+<h2>Spravato for Treatment-Resistant Depression</h2>
+<p>Spravato is FDA-approved for adults with treatment-resistant depression. That usually means major depression that has not improved enough after at least two antidepressants, each taken at an adequate dose for long enough. It is also approved, with an oral antidepressant, for depressive symptoms in adults with major depression who have acute suicidal thoughts or behavior.</p>
+<p>Before starting, your psychiatrist reviews your history, blood pressure and other health conditions. Spravato is not right for people with certain blood vessel conditions, such as some aneurysms, or a history of bleeding in the brain. Our guide to <a href="how-to-get-evaluated-for-spravato-therapy-a-complete-guide">getting evaluated for Spravato</a> explains the steps, and <a href="spravato-vs-ketamine">Spravato vs. ketamine</a> explains how it differs from ketamine infusions, which we do not offer.</p>
+<p>Most people keep taking an oral antidepressant during Spravato treatment, and we manage both together through regular follow-ups. Between sessions, tell us about any new medicines, changes in blood pressure or side effects that lasted past the observation period. Those details help us decide whether to continue, adjust the dose or space treatments further apart.</p>
+</div>
+</div>
+</section>
+<section class="opa-x opa-alt">
+<div class="opa-wrap">
+<div class="opa-prose">
+<span class="opt-badge-pill">Step by Step</span>
+<h2>What a Treatment Day Looks Like</h2>
+<ol>
+<li><strong>Arrive with your ride arranged.</strong> You will not be able to drive yourself home.</li>
+<li><strong>Blood pressure check.</strong> We check it before your dose. If it is too high, treatment may wait.</li>
+<li><strong>Take your dose.</strong> You use the nasal spray device yourself while a clinician watches. It takes a few minutes.</li>
+<li><strong>Rest and observation.</strong> You stay with us for at least two hours. Staff recheck your blood pressure and how you feel. Dissociation, dizziness, nausea and sleepiness are common and usually fade during this time.</li>
+<li><strong>Go home.</strong> Once you are cleared, your driver takes you home. No driving or operating machinery until the next day after a restful sleep.</li>
+</ol>
+<div class="opa-note">Many people bring headphones, a book or a playlist. Avoid eating for about two hours before your dose and drinking liquids for about 30 minutes before, which can help with nausea.</div>
+</div>
+</div>
+</section>
+<section class="opa-x">
+<div class="opa-wrap">
+<div class="opa-prose">
+<span class="opt-badge-pill">Schedule and Coverage</span>
+<h2>Typical Schedule and Insurance</h2>
+<p>Treatment usually starts with an induction phase of two sessions a week for four weeks. After that, visits drop to weekly and then to every week or two, based on how you respond. Our article on <a href="how-often-is-spravato-administered">how often Spravato is administered</a> lays out the phases.</p>
+<p>Most plans that cover Spravato require prior authorization, usually including your diagnosis and the antidepressants you have tried. Our team checks your benefits and handles the request. Read <a href="is-spravato-covered-by-insurance">is Spravato covered by insurance</a> or see our <a href="insurances-accepted">accepted plans</a>.</p>
+</div>
+</div>
+</section>
 <section class="spravato-faq">
 <div class="spravato-container">
 <h2 class="spravato-section-title" style="text-align: center;">Frequently Asked Questions</h2>

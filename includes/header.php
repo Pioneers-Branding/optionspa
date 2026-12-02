@@ -28,6 +28,7 @@ Edit THIS file to change the header on every page. */ ?>
                               <li><a href="psychiatric-evaluation-reading-pa">Psychiatric Evaluation</a></li>
                               <li><a href="telepsychiatry-pennsylvania">Telepsychiatry</a></li>
                               <li><a href="insurances-accepted">Insurance Accepted</a></li>
+                              <li><a href="treatments">All Treatments &rarr;</a></li>
                            </ul>
                         </li>
                         <li class="opt-nav-item opt-dropdown">
@@ -40,6 +41,11 @@ Edit THIS file to change the header on every page. */ ?>
                               <li><a href="bipolar-disorder">Bipolar Disorder</a></li>
                               <li><a href="adhd">ADHD</a></li>
                               <li><a href="treatment-resistant-depression-reading-pa">Treatment-Resistant Depression</a></li>
+                              <li><a href="postpartum-depression-treatment-reading-pa">Postpartum Depression</a></li>
+                              <li><a href="panic-disorder-treatment-reading-pa">Panic Disorder</a></li>
+                              <li><a href="social-anxiety-treatment-reading-pa">Social Anxiety</a></li>
+                              <li><a href="dual-diagnosis-treatment-reading-pa">Dual Diagnosis</a></li>
+                              <li><a href="conditions">All Conditions &rarr;</a></li>
                            </ul>
                         </li>
                         <li class="opt-nav-item"><a class="opt-nav-link" href="blog">Blog</a></li>

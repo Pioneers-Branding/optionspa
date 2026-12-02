@@ -1151,7 +1151,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             years or more.</p>
 </div>
 <div class="opt-type-card opt-reveal" style="transition-delay: 0.2s;">
-<h3>Postpartum Depression</h3>
+<h3><a href="postpartum-depression-treatment-reading-pa">Postpartum Depression</a></h3>
 <p>A severe form of depression that occurs after childbirth, affecting mood, energy, and bonding
                             with the baby.</p>
 </div>

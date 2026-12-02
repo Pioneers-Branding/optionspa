@@ -55,6 +55,7 @@ Edit THIS file to change the footer on every page. */ ?>
                                                 Management in Reading</a></li>
                                         <li><a href="psychiatric-evaluation-reading-pa"> Psychiatric Evaluation</a></li>
                                         <li><a href="telepsychiatry-pennsylvania"> Telepsychiatry in Pennsylvania</a></li>
+                                        <li><a href="treatments"> All Treatments</a></li>
                                         <li><a href="insurances-accepted"> Insurance Accepted</a></li>
                                         <li><a href="psychiatry-faq"> Psychiatry FAQ</a></li>
                                         <li><a href="contact"> Contact Us</a></li>
@@ -70,6 +71,11 @@ Edit THIS file to change the footer on every page. */ ?>
                                         <li><a href="bipolar-disorder"> Bipolar Disorder</a></li>
                                         <li><a href="adhd"> ADHD</a></li>
                                         <li><a href="treatment-resistant-depression-reading-pa"> Treatment-Resistant Depression</a></li>
+                                        <li><a href="panic-disorder-treatment-reading-pa"> Panic Disorder</a></li>
+                                        <li><a href="social-anxiety-treatment-reading-pa"> Social Anxiety</a></li>
+                                        <li><a href="postpartum-depression-treatment-reading-pa"> Postpartum Depression</a></li>
+                                        <li><a href="dual-diagnosis-treatment-reading-pa"> Dual Diagnosis</a></li>
+                                        <li><a href="conditions"> All Conditions</a></li>
                                     </ul>
                                 </div>
                                 <div class="footer-column">
@@ -246,6 +252,7 @@ Edit THIS file to change the footer on every page. */ ?>
                                                     Reading</a>
                                                 <a href="psychiatrist-near-wyomissing"
                                                     title="Wyomissing">Wyomissing</a>
+                                                <a href="psychiatrist-west-lawn-pa" title="West Lawn">West Lawn</a>
                                             </div>
                                         </div>
                                     </details>
