@@ -1529,28 +1529,84 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 </section>
 <!-- Schema Markup -->
-<script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-            "@type": "Answer",
-            "text": "We offer extreme clinical discretion, including private waiting areas and direct-to-doctor access, tailored for high-profile residents of Wyomissing."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do you offer telehealth for professionals near Wyomissing?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, we provide flexible telehealth services for medication management to fit the demanding schedules of local executives and professionals."
-          }
-        }
-      ]
-    }
-    </script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Do you accept insurance near Wyomissing, PA?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. We believe luxury care should be accessible. We are in-network with many major insurance providers and our patient advocates will help you maximize your behavioral health benefits."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How far is your clinic from Wyomissing?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Our Reading-based clinic is approximately 4 miles from Wyomissing, typically an easy 5–8 minute commute. We serve as the primary psychiatric resource for the entire Wyomissing and Reading region."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is TMS therapy safe for me?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "TMS is an FDA-cleared, non-invasive treatment with an exceptional safety profile. Unlike medication, it has no systemic side effects. During your initial consultation, our psychiatrist will determine if you are a candidate for this advanced neural stimulation."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How confidential are your services?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "We maintain the highest standards of medical privacy and clinical discretion. Our office is designed to provide a private, professional sanctuary from the moment you arrive."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Dr. Crawford provide psychiatric care for Wyomissing professionals?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Dr. Crawford specializes in treating high-performing professionals from the Wyomissing area. We provide extreme clinical privacy and precision-based plans for ADHD and depression. Book your executive consultation here ."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What makes Dr. Crawford the best choice for Wyomissing residents?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Dr. Crawford combines board-certified expertise with a boutique, private office setting that Wyomissing residents value. Contact Options Psychiatry today to experience a higher tier of mental health care."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Options Psychiatry offer telehealth for patients in Wyomissing?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. While our Reading hub is just minutes from Wyomissing, Dr. Crawford offers flexible telehealth for ongoing medication management to fit your busy schedule. Start your journey with us here ."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is insurance accepted for Dr. Crawford's services near Wyomissing?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. We are in-network with many major insurance providers . Our patient coordinators help Wyomissing residents maximize their benefits for all clinical services. Reach out to verify your plan ."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How can I reach Dr. Crawford's clinical team from Wyomissing?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Our Wyomissing-area patients can call us directly at (484) 509-1212 or use our secure contact form for a direct and confidential response."
+   }
+  }
+ ]
+}</script>
 <!-- Intersection Observer Script for Scroll Reveals -->
 <script>
         document.addEventListener('DOMContentLoaded', function() {

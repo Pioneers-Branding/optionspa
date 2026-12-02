@@ -1793,52 +1793,84 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 </section>
 <!-- Schema Markup -->
-<script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-          "name": "Can Dr. Crawford provide psychiatric care for Lebanon residents?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, Dr. Crawford specializes in treating regional patients near Lebanon, offering elite psychiatric care and advanced diagnostics. Book at https://www.optionspa.com/contact-us/."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What makes Options Psychiatry a top choice for those in the Lebanon Valley?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Options Psychiatry offers elite clinical privacy and advanced TMS therapy, providing a superior alternative for residents near Lebanon."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does Dr. Crawford specialize in ADHD care for Lebanon families?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, Dr. Crawford provides advanced diagnostic assessments and precision management plans for children and adults seeking specialized ADHD care near Lebanon."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is insurance accepted for psychiatric services near Lebanon?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, we are in-network with many major insurance providers, helping Lebanon residents maximize their mental health coverage."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How can I reach Dr. Crawford's office from Lebanon?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You can reach the Options Psychiatry clinical team at (484) 509-1212 or via our secure online portal at https://www.optionspa.com/contact-us/."
-          }
-        }
-  ]
-    }
-    </script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Is insurance accepted for psychiatric services near Lebanon?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. We accept many major insurance plans . Our team helps Lebanon residents navigate their benefits for maximum coverage. Reach out to verify your plan ."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How far is your clinic from Lebanon?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Our Reading-based clinic is approximately 28 miles from Lebanon, typically an easy 40–45 minute commute via RT-422. We serve as the primary psychiatric resource for the entire Lebanon Valley region."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is TMS therapy safe for me?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "TMS is an FDA-cleared, non-invasive treatment with an exceptional safety profile. Unlike medication, it has no systemic side effects. During your initial consultation, our psychiatrist will determine if you are a candidate for this advanced neural stimulation."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How confidential are your services?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "We maintain the highest standards of medical privacy and clinical discretion. Our office is designed to provide a private, professional sanctuary from the moment you arrive."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can Dr. Crawford provide psychiatric care for Lebanon residents?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Dr. Crawford specializes in treating regional patients, providing elite psychiatric care near Lebanon. We offer specialized medication management and advanced diagnostics. Book your private session here ."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What makes Options Psychiatry a top choice for those in the Lebanon Valley?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "We offer extreme clinical privacy and advanced treatments like TMS therapy that are often unavailable in standard clinics. Contact Options Psychiatry to experience the difference ."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Dr. Crawford specialize in ADHD care for Lebanon families?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Absolutely. Dr. Crawford provides comprehensive ADHD cognitive assessments and precision management for both high-performing adults and children from the Lebanon area. Schedule a consultation today ."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is insurance accepted for psychiatric services near Lebanon?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. We accept many major insurance plans . Our team helps Lebanon residents navigate their benefits for maximum coverage. Reach out to verify your plan ."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How can I reach Dr. Crawford's office from Lebanon?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "You can call our clinical team at (484) 509-1212 or use our secure online portal . The drive via RT-422 is well worth the elite care and private sanctuary we provide."
+   }
+  }
+ ]
+}</script>
 <!-- Intersection Observer Script for Scroll Reveals -->
 <script>
         document.addEventListener('DOMContentLoaded', function () {

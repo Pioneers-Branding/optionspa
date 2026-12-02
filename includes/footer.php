@@ -53,6 +53,10 @@ Edit THIS file to change the footer on every page. */ ?>
                                                 Reading</a></li>
                                         <li><a href="medication-management-options"> Medication
                                                 Management in Reading</a></li>
+                                        <li><a href="psychiatric-evaluation-reading-pa"> Psychiatric Evaluation</a></li>
+                                        <li><a href="telepsychiatry-pennsylvania"> Telepsychiatry in Pennsylvania</a></li>
+                                        <li><a href="insurances-accepted"> Insurance Accepted</a></li>
+                                        <li><a href="psychiatry-faq"> Psychiatry FAQ</a></li>
                                         <li><a href="contact"> Contact Us</a></li>
                                     </ul>
                                 </div>
@@ -65,6 +69,7 @@ Edit THIS file to change the footer on every page. */ ?>
                                         <li><a href="ocd"> OCD</a></li>
                                         <li><a href="bipolar-disorder"> Bipolar Disorder</a></li>
                                         <li><a href="adhd"> ADHD</a></li>
+                                        <li><a href="treatment-resistant-depression-reading-pa"> Treatment-Resistant Depression</a></li>
                                     </ul>
                                 </div>
                                 <div class="footer-column">
@@ -256,4 +261,5 @@ Edit THIS file to change the footer on every page. */ ?>
         </div>
     </div>
 </footer>
+<?php include __DIR__ . '/mobile-cta.php'; ?>
 <?php include __DIR__ . '/cookie-consent.php'; ?>

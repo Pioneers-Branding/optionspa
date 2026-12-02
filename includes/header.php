@@ -22,9 +22,12 @@ Edit THIS file to change the header on every page. */ ?>
                            <a class="opt-nav-link" href="#">Services <span class="opt-dropdown-arrow">▼</span></a>
                            <ul class="opt-dropdown-menu">
                               <li><a href="tms-therapy-reading">TMS Therapy</a></li>
-                              <li><a href="medication-management-options">Medical
+                              <li><a href="medication-management-options">Medication
                                     Management</a></li>
                               <li><a href="spravato-therapy">Spravato Therapy</a></li>
+                              <li><a href="psychiatric-evaluation-reading-pa">Psychiatric Evaluation</a></li>
+                              <li><a href="telepsychiatry-pennsylvania">Telepsychiatry</a></li>
+                              <li><a href="insurances-accepted">Insurance Accepted</a></li>
                            </ul>
                         </li>
                         <li class="opt-nav-item opt-dropdown">
@@ -36,6 +39,7 @@ Edit THIS file to change the header on every page. */ ?>
                               <li><a href="ocd">OCD</a></li>
                               <li><a href="bipolar-disorder">Bipolar Disorder</a></li>
                               <li><a href="adhd">ADHD</a></li>
+                              <li><a href="treatment-resistant-depression-reading-pa">Treatment-Resistant Depression</a></li>
                            </ul>
                         </li>
                         <li class="opt-nav-item"><a class="opt-nav-link" href="blog">Blog</a></li>

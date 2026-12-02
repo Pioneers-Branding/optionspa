@@ -1587,60 +1587,76 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 </section>
 <!-- Schema Markup -->
-<script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How far is your clinic from Coatesville?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Our clinic in Reading is roughly 25 miles or 35 minutes away from Coatesville residents."
-          }
-        },
-          "name": "Does Dr. Crawford treat patients from Coatesville?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, Dr. Crawford provides specialized psychiatric care for Coatesville residents, focusing on precision medicine and boutique clinical settings. Book at https://www.optionspa.com/contact-us/."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What makes Options Psychiatry the best choice for Coatesville residents?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Options Psychiatry offers elite clinical privacy and advanced TMS therapy, providing a superior alternative for residents near Coatesville."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does Dr. Crawford collaborate with Coatesville-area specialists?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, Dr. Crawford coordinates with local Coatesville physicians to ensure integrated and comprehensive healthcare for our patients."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is insurance accepted for psychiatric care near Coatesville?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, we are in-network with many major providers, helping Coatesville patients maximize their healthcare benefits."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How can I reach Dr. Crawford's office from the Coatesville area?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You can reach the Options Psychiatry clinical team at (484) 509-1212 or via our secure online intake form at https://www.optionspa.com/contact-us/."
-          }
-        }
-      ]
-    }
-    </script>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How far is your clinic from Coatesville?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Our Reading-based clinic is approximately 25 miles from Coatesville, typically an easy 35–40 minute commute via RT-10 or RT-82. We serve as the primary psychiatric resource for the northern Chester County region."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is TMS therapy safe for me?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "TMS is an FDA-cleared, non-invasive treatment with an exceptional safety profile. Unlike medication, it has no systemic side effects. During your initial consultation, our psychiatrist will determine if you are a candidate for this advanced neural stimulation."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How confidential are your services?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "We maintain the highest standards of medical privacy and clinical discretion. Our office is designed to provide a private, professional sanctuary from the moment you arrive."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Dr. Crawford treat patients from Coatesville?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Dr. Crawford works with many residents and professionals from Coatesville. We provide a higher tier of clinical specialization in a discrete boutique environment. Schedule your consultation today ."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What makes Options Psychiatry the best choice for Coatesville residents?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "We offer extreme clinical privacy and advanced treatments like TMS therapy that are often unavailable in standard clinics. Contact Options Psychiatry to learn more ."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Dr. Crawford collaborate with Coatesville-area specialists?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. With your permission, Dr. Crawford coordinates care with your existing specialists or primary care doctors in Coatesville. Book your private session here ."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is insurance accepted for psychiatric care near Coatesville?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Options Psychiatry is in-network with major providers. We help Coatesville patients navigate their coverage for medication management and all clinical services. Reach out to verify your plan ."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How can I reach Dr. Crawford's office from the Coatesville area?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "You can call our clinical team at (484) 509-1212 or use our secure online portal . We specialize in providing a private sanctuary for all our Chester County patients."
+   }
+  }
+ ]
+}</script>
 <!-- Intersection Observer Script for Scroll Reveals -->
 <script>
         document.addEventListener('DOMContentLoaded', function () {
