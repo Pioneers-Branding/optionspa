@@ -106,6 +106,7 @@ RewriteRule ^new-blog-layout/?$ blog [R=301,L]
 RewriteRule ^ocd-treatment/?$ ocd [R=301,L]
 RewriteRule ^psychiatrist-in-reading-pa/?$ location-reading [R=301,L]
 RewriteRule ^ptsd-treatment/?$ ptsd [R=301,L]
+RewriteRule ^is-spravato-cover-ed-by-insurance/?$ is-spravato-covered-by-insurance [R=301,L]
 RewriteRule ^tms-therapy-reading-pa/?$ tms-therapy-reading [R=301,L]
 
 # --- duplicate pages -> one main url (SEO: duplicate titles/descriptions)

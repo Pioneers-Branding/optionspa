@@ -95,6 +95,7 @@ $retired = [
     'ocd-treatment'                => 'ocd',
     'psychiatrist-in-reading-pa'   => 'location-reading',
     'ptsd-treatment'               => 'ptsd',
+    'is-spravato-cover-ed-by-insurance' => 'is-spravato-covered-by-insurance',
     'tms-therapy-reading-pa'       => 'tms-therapy-reading',
     // duplicate pages -> one main url (files kept, never served)
     '2026-05' => '', '2026-06' => '', '2026-07' => '', '2026-08' => '', '2026-09' => '',
