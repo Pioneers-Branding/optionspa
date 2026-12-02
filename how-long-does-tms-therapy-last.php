@@ -97,8 +97,8 @@
 <meta content="TMS Therapy" property="article:section"/>
 <meta content="Depression" property="article:section"/>
 <meta content="2026-11-09T09:00:00-05:00" property="og:updated_time"/>
-<meta content="wp-content/uploads/2026/11/how-long-does-tms-therapy-last-apollo-tms-thumbnail.webp" property="og:image"/>
-<meta content="wp-content/uploads/2026/11/how-long-does-tms-therapy-last-apollo-tms-thumbnail.webp" property="og:image:secure_url"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/11/how-long-does-tms-therapy-last-apollo-tms-thumbnail.webp" property="og:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/11/how-long-does-tms-therapy-last-apollo-tms-thumbnail.webp" property="og:image:secure_url"/>
 <meta content="1376" property="og:image:width"/>
 <meta content="768" property="og:image:height"/>
 <meta content="How long does TMS therapy last - patient in a TMS treatment chair while a clinician positions the magnetic coil at Options Psychiatry in Reading, PA" property="og:image:alt"/>
@@ -108,7 +108,7 @@
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="How Long Does TMS Therapy Last? Timeline &amp; Results | Options" name="twitter:title"/>
 <meta content="How long does TMS therapy last? Sessions take 3–37 minutes, a full course runs 6–9 weeks, and results often last a year or more. See the full TMS timeline." name="twitter:description"/>
-<meta content="wp-content/uploads/2026/11/how-long-does-tms-therapy-last-apollo-tms-thumbnail.webp" name="twitter:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/11/how-long-does-tms-therapy-last-apollo-tms-thumbnail.webp" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>
 <meta content="Dr. Cyntrell Crawford" name="twitter:data1"/>
 <meta content="Time to read" name="twitter:label2"/>

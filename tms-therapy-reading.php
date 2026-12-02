@@ -106,8 +106,8 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
 <meta content="https://www.optionspa.com/tms-therapy-reading" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="2026-06-29T03:00:34-04:00" property="og:updated_time"/>
-<meta content="wp-content/uploads/2026/06/tms-main-img_xukwt6.webp" property="og:image"/>
-<meta content="wp-content/uploads/2026/06/tms-main-img_xukwt6.webp" property="og:image:secure_url"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/06/tms-main-img_xukwt6.webp" property="og:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/06/tms-main-img_xukwt6.webp" property="og:image:secure_url"/>
 <meta content="1200" property="og:image:width"/>
 <meta content="1075" property="og:image:height"/>
 <meta content="tms near me" property="og:image:alt"/>
@@ -115,7 +115,7 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="TMS Near Me in Reading, PA | Advanced TMS Therapy" name="twitter:title"/>
 <meta content="Looking for TMS near me in Reading, PA? Options Psychiatry offers FDA-cleared TMS therapy for depression. Non-invasive, medication-free relief. Book today!" name="twitter:description"/>
-<meta content="wp-content/uploads/2026/06/tms-main-img_xukwt6.webp" name="twitter:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/06/tms-main-img_xukwt6.webp" name="twitter:image"/>
 <meta content="Time to read" name="twitter:label1"/>
 <meta content="5 minutes" name="twitter:data1"/>
 <!-- /Rank Math WordPress SEO plugin -->
@@ -408,8 +408,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     {
       "@type": "MedicalTherapy",
       "name": "TMS Therapy (Transcranial Magnetic Stimulation)",
-      "url": "https://www.optionspa.com/tms-therapy-reading/",
-      "description": "FDA-approved, non-invasive brain stimulation therapy for treatment-resistant depression and anxiety. Offered at Options Psychiatry in Reading, PA.",
+      "url": "https://www.optionspa.com/tms-therapy-reading",
+      "description": "FDA-cleared, non-invasive brain stimulation therapy for major depressive disorder that has not responded to medication. Offered at Options Psychiatry in Reading, PA.",
       "recognizingAuthority": {
         "@type": "Organization",
         "name": "U.S. Food and Drug Administration (FDA)"
@@ -433,7 +433,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           "name": "Is TMS therapy covered by insurance?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, TMS therapy is covered by most major insurance plans including Medicare and Medicaid for treatment-resistant depression. Coverage may vary by plan."
+            "text": "Yes, TMS therapy is covered by most major insurance plans, including Medicare, for depression that has not responded to antidepressants. Coverage and prior-authorization rules vary by plan, so our team verifies your benefits first."
           }
         },
         {
@@ -1455,7 +1455,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 <div class="opt-feature-text">
 <h4>FDA Cleared</h4>
-<p>Safe &amp; Effective Therapy</p>
+<p>TMS for major depression</p>
 </div>
 </div>
 <!-- Card 3 -->
@@ -1464,8 +1464,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <i class="fa-solid fa-ban"></i>
 </div>
 <div class="opt-feature-text">
-<h4>No Side Effects</h4>
-<p>No weight gain or drowsines</p>
+<h4>Drive Yourself Home</h4>
+<p>No anesthesia or recovery time</p>
 </div>
 </div>
 <!-- Card 4 -->

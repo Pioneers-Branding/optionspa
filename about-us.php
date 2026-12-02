@@ -864,8 +864,8 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
     <meta content="https://www.optionspa.com/about-us" property="og:url"/>
     <meta content="Options Psychiatry" property="og:site_name" />
     <meta content="2026-04-11T03:50:57-04:00" property="og:updated_time" />
-    <meta content="wp-content/uploads/2022/03/about-us.webp" property="og:image" />
-    <meta content="wp-content/uploads/2022/03/about-us.webp" property="og:image:secure_url" />
+    <meta content="https://www.optionspa.com/wp-content/uploads/2022/03/about-us.webp" property="og:image" />
+    <meta content="https://www.optionspa.com/wp-content/uploads/2022/03/about-us.webp" property="og:image:secure_url" />
     <meta content="1500" property="og:image:width" />
     <meta content="787" property="og:image:height" />
     <meta content="addiction counseling, tms therapy" property="og:image:alt" />
@@ -875,7 +875,7 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
     <meta
         content="Learn about Options Psychiatry, our mission, experienced mental health professionals, and patient-focused approach to delivering compassionate psychiatric care."
         name="twitter:description" />
-    <meta content="wp-content/uploads/2022/03/about-us.webp" name="twitter:image" />
+    <meta content="https://www.optionspa.com/wp-content/uploads/2022/03/about-us.webp" name="twitter:image" />
     <meta content="Time to read" name="twitter:label1" />
     <meta content="Less than a minute" name="twitter:data1" />
     <!-- /Rank Math WordPress SEO plugin -->
@@ -10325,7 +10325,7 @@ or the following one for loading the Bootstrap library from jsDelivr:
                                             <div class="tcb-col">
                                                 <div class="thrv_wrapper tve_image_caption" data-css="tve-u-17c5a0d61bd"
                                                     style=""><span class="tve_image_frame"><a href="./"><img decoding="async"
-                                                                alt="" class="tve_image wp-image-3085"
+                                                                alt="Options Psychiatry logo" class="tve_image wp-image-3085"
                                                                 data-css="tve-u-17c5a0d7558" data-height="66"
                                                                 data-id="3085" data-init-height="159"
                                                                 data-init-width="420" data-link-wrap="true"

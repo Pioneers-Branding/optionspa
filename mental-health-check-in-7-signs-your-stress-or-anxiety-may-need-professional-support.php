@@ -98,8 +98,8 @@
 <meta content="Mental Health" property="article:section"/>
 <meta content="Anxiety" property="article:section"/>
 <meta content="2026-10-13T09:30:00-04:00" property="og:updated_time"/>
-<meta content="wp-content/uploads/2026/10/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support.webp" property="og:image"/>
-<meta content="wp-content/uploads/2026/10/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support.webp" property="og:image:secure_url"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/10/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support.webp" property="og:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/10/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support.webp" property="og:image:secure_url"/>
 <meta content="1280" property="og:image:width"/>
 <meta content="720" property="og:image:height"/>
 <meta content="Mental Health Check-In: 7 Signs Your Stress or Anxiety May Need Professional Support" property="og:image:alt"/>
@@ -109,7 +109,7 @@
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Mental Health Check-In: 7 Signs You Need Support | Options" name="twitter:title"/>
 <meta content="Struggling with chronic worry, tension, or exhaustion? Learn 7 clear signs your stress or anxiety needs professional psychiatric care from Options Psychiatry." name="twitter:description"/>
-<meta content="wp-content/uploads/2026/10/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support.webp" name="twitter:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/10/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support.webp" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>
 <meta content="Dr. Cyntrell Crawford" name="twitter:data1"/>
 <meta content="Time to read" name="twitter:label2"/>

@@ -97,8 +97,8 @@
 <meta content="Spravato" property="article:section"/>
 <meta content="Depression" property="article:section"/>
 <meta content="2026-11-17T09:00:00-05:00" property="og:updated_time"/>
-<meta content="wp-content/uploads/2026/11/how-often-is-spravato-administered-treatment-schedule.webp?v=3" property="og:image"/>
-<meta content="wp-content/uploads/2026/11/how-often-is-spravato-administered-treatment-schedule.webp?v=3" property="og:image:secure_url"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/11/how-often-is-spravato-administered-treatment-schedule.webp?v=3" property="og:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/11/how-often-is-spravato-administered-treatment-schedule.webp?v=3" property="og:image:secure_url"/>
 <meta content="1376" property="og:image:width"/>
 <meta content="768" property="og:image:height"/>
 <meta content="How often is Spravato administered - patient resting in a recliner while a nurse checks in during the 2-hour Spravato observation period at Options Psychiatry in Reading, PA" property="og:image:alt"/>
@@ -108,7 +108,7 @@
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="How Often Is Spravato Administered? Schedule &amp; Frequency" name="twitter:title"/>
 <meta content="How often is Spravato administered? Twice weekly for 4 weeks, weekly for weeks 5–8, then every 1–2 weeks. See the full Spravato schedule, visit length &amp; dosing." name="twitter:description"/>
-<meta content="wp-content/uploads/2026/11/how-often-is-spravato-administered-treatment-schedule.webp?v=3" name="twitter:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/11/how-often-is-spravato-administered-treatment-schedule.webp?v=3" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>
 <meta content="Dr. Cyntrell Crawford" name="twitter:data1"/>
 <meta content="Time to read" name="twitter:label2"/>

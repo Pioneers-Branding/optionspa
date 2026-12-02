@@ -98,8 +98,8 @@
 <meta content="Mental Health" property="article:section"/>
 <meta content="Depression" property="article:section"/>
 <meta content="2026-10-17T09:00:00-04:00" property="og:updated_time"/>
-<meta content="wp-content/uploads/2026/10/seasonal-depression-in-fall-and-winter-signs-causes-and-treatment-options.webp" property="og:image"/>
-<meta content="wp-content/uploads/2026/10/seasonal-depression-in-fall-and-winter-signs-causes-and-treatment-options.webp" property="og:image:secure_url"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/10/seasonal-depression-in-fall-and-winter-signs-causes-and-treatment-options.webp" property="og:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/10/seasonal-depression-in-fall-and-winter-signs-causes-and-treatment-options.webp" property="og:image:secure_url"/>
 <meta content="1280" property="og:image:width"/>
 <meta content="720" property="og:image:height"/>
 <meta content="Seasonal depression in fall and winter signs causes and treatment options light therapy setup at Options Psychiatry" property="og:image:alt"/>
@@ -109,7 +109,7 @@
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Seasonal Depression in Fall &amp; Winter: Signs &amp; Treatment" name="twitter:title"/>
 <meta content="Explore the signs, causes and evidence-based treatments for seasonal depression in fall and winter, including light therapy, TMS and psychiatric care." name="twitter:description"/>
-<meta content="wp-content/uploads/2026/10/seasonal-depression-in-fall-and-winter-signs-causes-and-treatment-options.webp" name="twitter:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/10/seasonal-depression-in-fall-and-winter-signs-causes-and-treatment-options.webp" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>
 <meta content="Dr. Cyntrell Crawford" name="twitter:data1"/>
 <meta content="Time to read" name="twitter:label2"/>

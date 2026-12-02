@@ -106,8 +106,8 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
 <meta content="https://www.optionspa.com/dr-crawford" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="2026-06-29T02:52:57-04:00" property="og:updated_time"/>
-<meta content="wp-content/uploads/2026/06/neurocare-TMS_v9cdtg.webp" property="og:image"/>
-<meta content="wp-content/uploads/2026/06/neurocare-TMS_v9cdtg.webp" property="og:image:secure_url"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/06/neurocare-TMS_v9cdtg.webp" property="og:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/06/neurocare-TMS_v9cdtg.webp" property="og:image:secure_url"/>
 <meta content="1200" property="og:image:width"/>
 <meta content="1138" property="og:image:height"/>
 <meta content="Dr. Cyntrell Crawford - Board-Certified Psychiatrist in Reading, PA" property="og:image:alt"/>
@@ -115,7 +115,7 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Dr. Cyntrell Crawford | Psychiatrist in Reading, PA" name="twitter:title"/>
 <meta content="Meet Dr. Cyntrell Crawford, board-certified psychiatrist and founder of Options Psychiatry in Reading, PA, specializing in TMS and medication management." name="twitter:description"/>
-<meta content="wp-content/uploads/2026/06/neurocare-TMS_v9cdtg.webp" name="twitter:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/06/neurocare-TMS_v9cdtg.webp" name="twitter:image"/>
 <meta content="Time to read" name="twitter:label1"/>
 <meta content="3 minutes" name="twitter:data1"/>
 <!-- /Rank Math WordPress SEO plugin -->

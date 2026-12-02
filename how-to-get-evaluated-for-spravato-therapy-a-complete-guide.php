@@ -856,7 +856,7 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
 	<meta content="Options Psychiatry" property="og:site_name" />
 	<meta content="Spravato" property="article:section" />
 	<meta content="2026-08-14T08:12:14-04:00" property="og:updated_time" />
-	<meta content="wp-content/uploads/2026/08/180b2df6-47a2-4f2c-baf4-b7c022a3c3fe.webp" property="og:image" />
+	<meta content="https://www.optionspa.com/wp-content/uploads/2026/08/180b2df6-47a2-4f2c-baf4-b7c022a3c3fe.webp" property="og:image" />
 	<meta content="wp-content/uploads/2026/08/180b2df6-47a2-4f2c-baf4-b7c022a3c3fe.webp"
 		property="og:image:secure_url" />
 	<meta content="1672" property="og:image:width" />
@@ -870,7 +870,7 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
 	<meta
 		content="Discover how to get evaluated for Spravato therapy and what providers consider, from treatment-resistant depression and medications to safety and insurance."
 		name="twitter:description" />
-	<meta content="wp-content/uploads/2026/08/180b2df6-47a2-4f2c-baf4-b7c022a3c3fe.webp" name="twitter:image" />
+	<meta content="https://www.optionspa.com/wp-content/uploads/2026/08/180b2df6-47a2-4f2c-baf4-b7c022a3c3fe.webp" name="twitter:image" />
 	<meta content="Written by" name="twitter:label1" />
 	<meta content="Dr. Cyntrell Crawford" name="twitter:data1" />
 	<meta content="Time to read" name="twitter:label2" />

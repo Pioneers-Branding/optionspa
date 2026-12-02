@@ -106,8 +106,8 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
 <meta content="https://www.optionspa.com/psychiatrist-near-coatesville" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="2026-04-23T08:10:01-04:00" property="og:updated_time"/>
-<meta content="wp-content/uploads/2026/04/doctor-with-patient.webp" property="og:image"/>
-<meta content="wp-content/uploads/2026/04/doctor-with-patient.webp" property="og:image:secure_url"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/04/doctor-with-patient.webp" property="og:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/04/doctor-with-patient.webp" property="og:image:secure_url"/>
 <meta content="736" property="og:image:width"/>
 <meta content="894" property="og:image:height"/>
 <meta content="Psychiatrist near Coatesville" property="og:image:alt"/>
@@ -117,7 +117,7 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Psychiatrist Near Coatesville, PA | Options Psychiatry" name="twitter:title"/>
 <meta content="Psychiatrist near Coatesville, PA: Options Psychiatry in Reading provides depression and anxiety care, TMS therapy, Spravato and telehealth visits." name="twitter:description"/>
-<meta content="wp-content/uploads/2026/04/doctor-with-patient.webp" name="twitter:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/04/doctor-with-patient.webp" name="twitter:image"/>
 <meta content="Time to read" name="twitter:label1"/>
 <meta content="3 minutes" name="twitter:data1"/>
 <!-- /Rank Math WordPress SEO plugin -->

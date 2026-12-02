@@ -949,67 +949,98 @@ or the following one for loading the Bootstrap library from jsDelivr:
         name="generator" />
     <!-- Schema & Structured Data For WP v1.50 - -->
     <script class="saswp-schema-markup-output" type="application/ld+json">
-[{"@context":"https:\/\/schema.org\/","@type":"Organization","@id":"https:\/\/www.optionspa.com#Organization","name":"Options Psychiatry","url":"https:\/\/brandingpioneers.co.in\/option-wordpress-web","sameAs":[]}]
+[{"@context":"https:\/\/schema.org\/","@type":"Organization","@id":"https:\/\/www.optionspa.com#Organization","name":"Options Psychiatry","url":"https:\/\/www.optionspa.com\/","sameAs":[]}]
 </script>
     <!-- Schema & Structured Data For WP Custom Markup v1.50 - -->
-    <script class="saswp-custom-schema-markup-output" type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@type": "MedicalClinic",
-  "name": "Options Psychiatry and TMS",
-  "url": "https://www.optionspa.com/",
-  "logo": "wp-content/uploads/2022/04/OPTIONS-ADDICTION-RECOVERY.png",
-  "image": "wp-content/uploads/2025/12/OPTIONS-ADDICTION-RECOVERY-2.webp",
-  "description": "Options Psychiatry and TMS offers compassionate mental health care including TMS therapy, medication management, and psychiatric services in Reading, PA.",
-  "telephone": "+16107416312",
-  "email": "info@optionspa.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "2601 Keiser Blvd Suite 102",
-    "addressLocality": "Wyomissing",
-    "addressRegion": "PA",
-    "postalCode": "19610",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 40.3293,
-    "longitude": -75.9774
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      "opens": "09:00",
-      "closes": "17:00"
-    }
-  ],
-  "medicalSpecialty": [
-    "Psychiatry",
-    "Mental Health",
-    "TMS Therapy"
-  ],
-  "availableService": [
-    {
-      "@type": "MedicalTherapy",
-      "name": "TMS Therapy",
-      "description": "FDA-approved Transcranial Magnetic Stimulation for treatment-resistant depression"
-    },
-    {
-      "@type": "MedicalTherapy",
-      "name": "Medication Management",
-      "description": "Personalized psychiatric medication management services"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/optionspsychiatry",
-    "https://www.linkedin.com/company/options-psychiatry"
-  ],
-  "priceRange": "$$",
-  "areaServed": {
-    "@type": "City",
-    "name": "Reading",
-    "addressRegion": "PA"
+    <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": [
+  "MedicalClinic",
+  "MedicalBusiness"
+ ],
+ "@id": "https://www.optionspa.com/#clinic",
+ "name": "Options Psychiatry",
+ "url": "https://www.optionspa.com/",
+ "logo": "https://www.optionspa.com/wp-content/uploads/2022/04/OPTIONS-ADDICTION-RECOVERY.png",
+ "image": "https://www.optionspa.com/wp-content/uploads/2025/12/OPTIONS-ADDICTION-RECOVERY-2.webp",
+ "telephone": "+1-610-741-6567",
+ "faxNumber": "+1-800-948-0640",
+ "email": "help@optionspsychiatry.com",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "2211 Quarry Drive, Suite E56",
+  "addressLocality": "Reading",
+  "addressRegion": "PA",
+  "postalCode": "19609",
+  "addressCountry": "US"
+ },
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": 40.2832,
+  "longitude": -75.8752
+ },
+ "hasMap": "https://www.google.com/maps/search/?api=1&query=2211+Quarry+Dr+%2356e+Reading+PA+19609",
+ "openingHoursSpecification": [
+  {
+   "@type": "OpeningHoursSpecification",
+   "dayOfWeek": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+   ],
+   "opens": "09:00",
+   "closes": "17:00"
   }
+ ],
+ "medicalSpecialty": "Psychiatric",
+ "availableService": [
+  {
+   "@type": "MedicalTherapy",
+   "name": "TMS Therapy",
+   "url": "https://www.optionspa.com/tms-therapy-reading"
+  },
+  {
+   "@type": "MedicalTherapy",
+   "name": "Spravato (esketamine) Treatment",
+   "url": "https://www.optionspa.com/spravato-therapy"
+  },
+  {
+   "@type": "MedicalTherapy",
+   "name": "Psychiatric Medication Management",
+   "url": "https://www.optionspa.com/medication-management-options"
+  },
+  {
+   "@type": "MedicalProcedure",
+   "name": "Psychiatric Evaluation",
+   "url": "https://www.optionspa.com/psychiatric-evaluation-reading-pa"
+  },
+  {
+   "@type": "MedicalTherapy",
+   "name": "Telepsychiatry",
+   "url": "https://www.optionspa.com/telepsychiatry-pennsylvania"
+  }
+ ],
+ "areaServed": [
+  {
+   "@type": "State",
+   "name": "Pennsylvania"
+  },
+  {
+   "@type": "AdministrativeArea",
+   "name": "Berks County, PA"
+  }
+ ],
+ "founder": {
+  "@type": "Person",
+  "name": "Dr. Cyntrell Crawford",
+  "url": "https://www.optionspa.com/dr-crawford"
+ },
+ "sameAs": [
+  "https://www.facebook.com/OptionsAddiction",
+  "https://tmslist.com/clinic/options-reading/"
+ ]
 }</script>
     <style>
         .e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
@@ -2500,15 +2531,15 @@ or the following one for loading the Bootstrap library from jsDelivr:
                                     </div>
                                     <div class="opt-insurance-reassurance">
                                         <div class="opt-reassurance-item">
-                                            <span class="opt-reassurance-icon">âœ“</span>
+                                            <span class="opt-reassurance-icon">✓</span>
                                             <span>Most major insurances accepted</span>
                                         </div>
                                         <div class="opt-reassurance-item">
-                                            <span class="opt-reassurance-icon">âœ“</span>
+                                            <span class="opt-reassurance-icon">✓</span>
                                             <span>Flexible payment options available</span>
                                         </div>
                                         <div class="opt-reassurance-item">
-                                            <span class="opt-reassurance-icon">âœ“</span>
+                                            <span class="opt-reassurance-icon">✓</span>
                                             <span>We verify coverage before treatment begins</span>
                                         </div>
                                     </div>

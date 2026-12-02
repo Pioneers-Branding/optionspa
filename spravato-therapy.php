@@ -106,8 +106,8 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
 <meta content="https://www.optionspa.com/spravato-therapy" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="2026-08-13T11:54:07-04:00" property="og:updated_time"/>
-<meta content="wp-content/uploads/2026/06/SpravatoHands-1024x960.webp" property="og:image"/>
-<meta content="wp-content/uploads/2026/06/SpravatoHands-1024x960.webp" property="og:image:secure_url"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/06/SpravatoHands-1024x960.webp" property="og:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/06/SpravatoHands-1024x960.webp" property="og:image:secure_url"/>
 <meta content="1024" property="og:image:width"/>
 <meta content="960" property="og:image:height"/>
 <meta content="tms near me" property="og:image:alt"/>
@@ -115,7 +115,7 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Spravato Treatment in Reading, PA | Options Psychiatry" name="twitter:title"/>
 <meta content="Spravato (esketamine) nasal spray for treatment-resistant depression in Reading, PA. Supervised in-office treatment at Options Psychiatry. Book a consult." name="twitter:description"/>
-<meta content="wp-content/uploads/2026/06/SpravatoHands-1024x960.webp" name="twitter:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/06/SpravatoHands-1024x960.webp" name="twitter:image"/>
 <meta content="Time to read" name="twitter:label1"/>
 <meta content="3 minutes" name="twitter:data1"/>
 <!-- /Rank Math WordPress SEO plugin -->

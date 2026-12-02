@@ -106,8 +106,8 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
 <meta content="https://www.optionspa.com/ocd" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="2026-06-29T03:28:20-04:00" property="og:updated_time"/>
-<meta content="wp-content/uploads/2026/06/ocd-journey_bpftil.webp" property="og:image"/>
-<meta content="wp-content/uploads/2026/06/ocd-journey_bpftil.webp" property="og:image:secure_url"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/06/ocd-journey_bpftil.webp" property="og:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/06/ocd-journey_bpftil.webp" property="og:image:secure_url"/>
 <meta content="1024" property="og:image:width"/>
 <meta content="1024" property="og:image:height"/>
 <meta content="OCD Treatment in Reading, PA | Obsessive-Compulsive Disorder Help" property="og:image:alt"/>
@@ -115,7 +115,7 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="OCD Treatment in Reading, PA | Options Psychiatry" name="twitter:title"/>
 <meta content="Struggling with OCD? Options Psychiatry in Reading, PA offers personalized obsessive-compulsive disorder treatment, therapy and medication management." name="twitter:description"/>
-<meta content="wp-content/uploads/2026/06/ocd-journey_bpftil.webp" name="twitter:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/06/ocd-journey_bpftil.webp" name="twitter:image"/>
 <meta content="Time to read" name="twitter:label1"/>
 <meta content="3 minutes" name="twitter:data1"/>
 <!-- /Rank Math WordPress SEO plugin -->
@@ -972,8 +972,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <i class="fa-solid fa-shield-halved"></i>
 </div>
 <div class="opt-feature-text">
-<h4>FDA Cleared</h4>
-<p>Safe &amp; Effective Therapy</p>
+<h4>Evidence-Based</h4>
+<p>Guideline-based psychiatric care</p>
 </div>
 </div>
 <!-- Card 3 -->
@@ -982,8 +982,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <i class="fa-solid fa-ban"></i>
 </div>
 <div class="opt-feature-text">
-<h4>No Side Effects</h4>
-<p>No weight gain or drowsines</p>
+<h4>Drive Yourself Home</h4>
+<p>No anesthesia or recovery time</p>
 </div>
 </div>
 <!-- Card 4 -->

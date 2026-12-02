@@ -106,8 +106,8 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
 <meta content="https://www.optionspa.com/bipolar-disorder" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="2026-06-29T03:35:19-04:00" property="og:updated_time"/>
-<meta content="wp-content/uploads/2026/06/bipolar-journey_mob7mm.webp" property="og:image"/>
-<meta content="wp-content/uploads/2026/06/bipolar-journey_mob7mm.webp" property="og:image:secure_url"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/06/bipolar-journey_mob7mm.webp" property="og:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/06/bipolar-journey_mob7mm.webp" property="og:image:secure_url"/>
 <meta content="1024" property="og:image:width"/>
 <meta content="1024" property="og:image:height"/>
 <meta content="Bipolar Disorder Treatment in Reading, PA | Mood Disorder Care" property="og:image:alt"/>
@@ -115,7 +115,7 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Bipolar Disorder Treatment in Reading, PA | Options Psychiatry" name="twitter:title"/>
 <meta content="Struggling with bipolar disorder? Options Psychiatry in Reading, PA offers personalized treatment, therapy and medication management for mood stability." name="twitter:description"/>
-<meta content="wp-content/uploads/2026/06/bipolar-journey_mob7mm.webp" name="twitter:image"/>
+<meta content="https://www.optionspa.com/wp-content/uploads/2026/06/bipolar-journey_mob7mm.webp" name="twitter:image"/>
 <meta content="Time to read" name="twitter:label1"/>
 <meta content="3 minutes" name="twitter:data1"/>
 <!-- /Rank Math WordPress SEO plugin -->
@@ -972,8 +972,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <i class="fa-solid fa-shield-halved"></i>
 </div>
 <div class="opt-feature-text">
-<h4>FDA Cleared</h4>
-<p>Safe &amp; Effective Therapy</p>
+<h4>Evidence-Based</h4>
+<p>Guideline-based psychiatric care</p>
 </div>
 </div>
 <!-- Card 3 -->

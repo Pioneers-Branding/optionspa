@@ -8,7 +8,7 @@ Edit THIS file to change the header on every page. */ ?>
          <div class="elementor-element elementor-element-bc8488f elementor-widget elementor-widget-html"
             data-e-type="widget" data-element_type="widget" data-id="bc8488f" data-widget_type="html.default">
             <link href="wp-content/uploads/2022/04/OPTIONS-ADDICTION-RECOVERY.png" rel="apple-touch-icon" />
-            <meta content="wp-content/uploads/2022/04/OPTIONS-ADDICTION-RECOVERY.png" property="og:image" />
+            <meta content="https://www.optionspa.com/wp-content/uploads/2022/04/OPTIONS-ADDICTION-RECOVERY.png" property="og:image" />
             <header class="opt-header">
                <div class="opt-container opt-header-container">
                   <div class="opt-header-logo"><a href="./"><img alt="Options Psychiatry logo"
