@@ -673,7 +673,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="wrapper-shortcode tcb-flex-col ui-resizable" data-shortcode="thrive_prev_column">
 <div class="tcb-col" style="">
 <div class="tcb-clear" data-css="tve-u-1746d2d48eb"><div class="thrv_wrapper thrv-button thrv-button-v2 tcb-local-vars-root thrv-prev-next-button tcb-with-icon tcb_post_prev_link" data-button-style="btn-tpl-61034" data-css="tve-u-1746d2d48ec" data-tcb_hover_state_parent="" style=""><div class="thrive-colors-palette-config" style="display: none !important"></div>
-<a class="tcb-button-link tve-dynamic-link" dynamic-postlink="tcb_post_prev_link" href="is-tms-a-hoax" style=""><span class="tcb-button-icon" style="">
+<a class="tcb-button-link tve-dynamic-link" dynamic-postlink="tcb_post_prev_link" href="is-tms-therapy-legitimate" style=""><span class="tcb-button-icon" style="">
 <div class="thrv_wrapper thrv_icon tve_no_drag tve_no_icons tcb-icon-inherit-style tcb-icon-display tcb-local-vars-root" data-css="tve-u-1746d2d48ed" data-tcb_hover_state_parent="" style=""><svg class="tcb-icon" data-id="icon-angle-double-left-solid" data-name="" viewbox="0 0 448 512"><path d="M223.7 239l136-136c9.4-9.4 24.6-9.4 33.9 0l22.6 22.6c9.4 9.4 9.4 24.6 0 33.9L319.9 256l96.4 96.4c9.4 9.4 9.4 24.6 0 33.9L393.7 409c-9.4 9.4-24.6 9.4-33.9 0l-136-136c-9.5-9.4-9.5-24.6-.1-34zm-192 34l136 136c9.4 9.4 24.6 9.4 33.9 0l22.6-22.6c9.4-9.4 9.4-24.6 0-33.9L127.9 256l96.4-96.4c9.4-9.4 9.4-24.6 0-33.9L201.7 103c-9.4-9.4-24.6-9.4-33.9 0l-136 136c-9.5 9.4-9.5 24.6-.1 34z"></path></svg></div>
 </span>
 <span class="tcb-button-texts" style="">

@@ -752,7 +752,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <h2 class="wp-block-heading">What Factors Affect the Total Cost of TMS Therapy?</h2>
 <p>Several variables influence how much you will ultimately pay.</p>
 <h3 class="wp-block-heading">Number of Sessions Required</h3>
-<p>Most patients need 20–36 sessions based on their treatment plan. Review our detailed guide on the <a href="how-long-is-tms-treatment">TMS treatment schedule and timeline</a> to see how daily visits are organized.</p>
+<p>Most patients need 20–36 sessions based on their treatment plan. Review our detailed guide on the <a href="how-long-does-tms-therapy-last">TMS treatment schedule and timeline</a> to see how daily visits are organized.</p>
 <h3 class="wp-block-heading">Insurance Coverage and Approval</h3>
 <p>Your out-of-pocket cost depends on:</p>
 <ul class="wp-block-list">

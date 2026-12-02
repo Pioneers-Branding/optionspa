@@ -666,7 +666,7 @@ h2[id], section[id] {
 
 <h2 id="course-length">How Long Does a Full Course of TMS Take?</h2>
 <p><strong>Short answer:</strong> A standard course of TMS for depression lasts <strong>about 6 weeks of daily weekday sessions</strong>, followed by an optional <strong>3-week taper</strong>, for a total of roughly <strong>30 to 36 sessions over 6 to 9 weeks</strong>.</p>
-<p>Consistency matters. TMS works by repeatedly stimulating underactive mood circuits in the left dorsolateral prefrontal cortex, and that repetition is what builds lasting change. Missing a session now and then is usually fine, but frequent gaps can slow progress. For a deeper look at weekly frequency, read <a href="how-often-do-you-need-tms-treatment">how often you need TMS treatment</a>, and for the full scheduling breakdown see <a href="how-long-is-tms-treatment">how long TMS treatment takes</a>.</p>
+<p>Consistency matters. TMS works by repeatedly stimulating underactive mood circuits in the left dorsolateral prefrontal cortex, and that repetition is what builds lasting change. Missing a session now and then is usually fine, but frequent gaps can slow progress. For a deeper look at weekly frequency, read <a href="how-often-do-you-need-tms-treatment">how often you need TMS treatment</a>, and for the full scheduling breakdown see <a href="how-long-does-tms-therapy-last">how long TMS treatment takes</a>.</p>
 
 <h3>Can TMS Be Done Faster?</h3>
 <p>Yes, in some cases. <strong>Accelerated TMS</strong> protocols compress treatment into several sessions per day. One FDA-cleared approach delivers 10 short sessions daily over just 5 days. Accelerated options are not right for everyone, and insurance coverage varies, so your psychiatrist will help you weigh speed against convenience and cost.</p>
@@ -1089,7 +1089,7 @@ h2[id], section[id] {
 <div class="tcb-col">
 <div class="tcb-clear" data-css="tve-u-1746d2d48ee">
 <div class="thrv_wrapper thrv-button thrv-button-v2 tcb-local-vars-root thrv-prev-next-button tcb-with-icon tcb-excluded-from-group-item tcb-flip tcb_post_next_link" data-button-size="s" data-button-style="btn-tpl-61034" data-css="tve-u-1746d2d48ef">
-<a class="tcb-button-link tve-dynamic-link" dynamic-postlink="tcb_post_next_link" href="how-long-is-tms-treatment">
+<a class="tcb-button-link tve-dynamic-link" dynamic-postlink="tcb_post_next_link" href="how-long-does-tms-therapy-last">
 <span class="tcb-button-icon">
 <div class="thrv_wrapper thrv_icon tve_no_drag tve_no_icons tcb-icon-inherit-style tcb-icon-display tcb-local-vars-root" data-css="tve-u-1746d2d48f0"><svg class="tcb-icon" data-id="icon-angle-double-right-solid" viewbox="0 0 448 512"><path d="M224.3 273l-136 136c-9.4 9.4-24.6 9.4-33.9 0l-22.6-22.6c-9.4-9.4-9.4-24.6 0-33.9l96.4-96.4-96.4-96.4c-9.4-9.4-9.4-24.6 0-33.9L54.3 103c9.4-9.4 24.6-9.4 33.9 0l136 136c9.5 9.4 9.5 24.6.1 34zm192-34l-136-136c-9.4-9.4-24.6-9.4-33.9 0l-22.6 22.6c-9.4 9.4-9.4 24.6 0 33.9l96.4 96.4-96.4 96.4c-9.4 9.4-9.4 24.6 0 33.9l22.6 22.6c9.4 9.4 24.6 9.4 33.9 0l136-136c9.4-9.2 9.4-24.4 0-33.8z"></path></svg></div>
 </span>
@@ -1140,13 +1140,13 @@ h2[id], section[id] {
 
 <article class="post-item post-wrapper thrv_wrapper" style="margin-bottom:20px;">
 <div style="background:#ffffff;border-radius:12px;border:1px solid #e2e8f0;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,0.05);display:flex;flex-direction:column;height:100%;">
-<a href="how-long-is-tms-treatment" style="display:block;height:180px;overflow:hidden;">
+<a href="how-long-does-tms-therapy-last" style="display:block;height:180px;overflow:hidden;">
 <img decoding="async" loading="lazy" height="750" width="1170" src="wp-content/uploads/2026/01/how-long-is-tms-treatment-timeline.jpg" alt="How long is TMS treatment timeline" style="width:100%;height:100%;object-fit:cover;transition:transform 0.3s ease;">
 </a>
 <div style="padding:18px;display:flex;flex-direction:column;flex-grow:1;">
-<h4 style="margin:0 0 10px 0;font-size:17px;font-weight:700;line-height:1.4;"><a href="how-long-is-tms-treatment" style="color:#173c63;text-decoration:none;">How Long Is TMS Treatment? Timeline, Sessions &amp; Schedule</a></h4>
+<h4 style="margin:0 0 10px 0;font-size:17px;font-weight:700;line-height:1.4;"><a href="how-long-does-tms-therapy-last" style="color:#173c63;text-decoration:none;">How Long Is TMS Treatment? Timeline, Sessions &amp; Schedule</a></h4>
 <p style="font-size:14px;color:#555;line-height:1.6;margin-bottom:16px;flex-grow:1;">A detailed look at TMS session scheduling, weekly frequency, and what to expect from your first visit to your last.</p>
-<a href="how-long-is-tms-treatment" style="color:#2f8be7;font-weight:700;font-size:14px;text-decoration:none;">Read Article &rarr;</a>
+<a href="how-long-does-tms-therapy-last" style="color:#2f8be7;font-weight:700;font-size:14px;text-decoration:none;">Read Article &rarr;</a>
 </div>
 </div>
 </article>

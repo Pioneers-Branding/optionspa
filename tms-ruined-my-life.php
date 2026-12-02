@@ -841,7 +841,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <h2 class="wp-block-heading" id="reduce-risk"><strong>How to Reduce the Risk of a Negative TMS Experience</strong></h2>
 <h3 class="wp-block-heading"><strong>Choose an Experienced Provider</strong></h3>
-<p>Look for clinics like our <a href="location-reading">Options Psychiatry Reading location</a> that offer:</p>
+<p>Look for clinics like our <a href="psychiatrist-in-reading">Options Psychiatry Reading location</a> that offer:</p>
 <ul class="wp-block-list">
 <li>Psychiatrist-led treatment<br/></li>
 <li>Comprehensive <a href="who-is-eligible-for-tms-therapy">TMS eligibility evaluations</a><br/></li>

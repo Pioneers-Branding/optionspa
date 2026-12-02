@@ -700,7 +700,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </ul>
 
 <div class="wp-block-group" style="background-color:#eef6fc;border-left:4px solid #2563eb;padding:16px 18px;margin:24px 0;border-radius:4px;">
-<p style="margin:0;font-size:15px;color:#1e3a8a;"><strong>Explore Proven Strategies:</strong> Read our comprehensive guide on <a href="what-are-treatment-options-for-anxiety">anxiety treatment options that actually work</a> or learn about regional resources at <a href="anxiety-treatment">anxiety treatment centers in Pennsylvania</a>.</p>
+<p style="margin:0;font-size:15px;color:#1e3a8a;"><strong>Explore Proven Strategies:</strong> Read our comprehensive guide on <a href="what-are-treatment-options-for-anxiety">anxiety treatment options that actually work</a> or learn about regional resources at <a href="anxiety">anxiety treatment centers in Pennsylvania</a>.</p>
 </div>
 
 <h2 class="wp-block-heading" id="physical-toll">Long-Term Physical Consequences of Chronic Anxiety</h2>
@@ -750,7 +750,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <li>Feelings of persistent sadness, emptiness, or hopelessness accompany your anxiety.</li>
 </ul>
 
-<p>Whether you need an experienced <a href="psychiatrist-in-reading">psychiatrist in Reading, PA</a> or comprehensive <a href="anxiety-treatment">anxiety treatment services</a> via telepsychiatry across Pennsylvania, Options Psychiatry provides compassionate, expert care.</p>
+<p>Whether you need an experienced <a href="psychiatrist-in-reading">psychiatrist in Reading, PA</a> or comprehensive <a href="anxiety">anxiety treatment services</a> via telepsychiatry across Pennsylvania, Options Psychiatry provides compassionate, expert care.</p>
 
 <h2 class="wp-block-heading" id="faq">Frequently Asked Questions (FAQ)</h2>
 <div class="rank-math-block" id="rank-math-faq">

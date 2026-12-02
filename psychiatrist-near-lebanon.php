@@ -1504,10 +1504,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- Anxiety -->
 <div class="service-lux-card card-anxiety">
 <div class="icon-placeholder">🕊️</div>
-<h3><a href="anxiety-treatment">Anxiety Recovery</a></h3>
+<h3><a href="anxiety">Anxiety Recovery</a></h3>
 <p>Sophisticated protocols for panic and chronic worry, helping Lebanon residents restore internal
                         calm and daily function.</p>
-<a class="learn-more-link" href="anxiety-treatment">Find Calm</a>
+<a class="learn-more-link" href="anxiety">Find Calm</a>
 </div>
 <!-- TMS -->
 <div class="service-lux-card card-tms">
@@ -1595,7 +1595,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="conditions-lux reveal-hidden">
 <a class="condition-tag-link" href="adhd"><span class="condition-tag">ADHD</span></a>
 <a class="condition-tag-link" href="depression"><span class="condition-tag">Depression</span></a>
-<a class="condition-tag-link" href="anxiety-treatment"><span class="condition-tag">Anxiety</span></a>
+<a class="condition-tag-link" href="anxiety"><span class="condition-tag">Anxiety</span></a>
 <a class="condition-tag-link" href="ocd"><span class="condition-tag">OCD</span></a>
 <a class="condition-tag-link" href="ptsd"><span class="condition-tag">PTSD</span></a>
 <a class="condition-tag-link" href="bipolar-disorder"><span class="condition-tag">Bipolar</span></a>

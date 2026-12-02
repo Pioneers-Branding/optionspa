@@ -1273,7 +1273,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <h3>What is TMS?</h3>
 <p>Transcranial magnetic stimulation uses magnetic pulses to stimulate an area of the brain involved in mood. It is FDA-cleared for adults with major depression that has not improved enough with antidepressants. Read <a href="how-does-tms-work">how TMS works</a>.</p>
 <h3>What does a TMS course involve?</h3>
-<p>Sessions last about 20 minutes, five days a week, for roughly six to seven weeks. You stay awake, need no anesthesia, and can drive yourself home. See <a href="how-long-is-tms-treatment">how long TMS treatment takes</a>.</p>
+<p>Sessions last about 20 minutes, five days a week, for roughly six to seven weeks. You stay awake, need no anesthesia, and can drive yourself home. See <a href="how-long-does-tms-therapy-last">how long TMS treatment takes</a>.</p>
 <h3>Does TMS hurt or have side effects?</h3>
 <p>Most people feel a tapping on the scalp. The most common side effects are scalp discomfort and headache, which usually fade within the first couple of weeks. Seizures are rare. More in <a href="tms-therapy-side-effects-explained">TMS side effects explained</a> and <a href="is-tms-therapy-safe">is TMS therapy safe?</a></p>
 <h3>Am I a candidate?</h3>

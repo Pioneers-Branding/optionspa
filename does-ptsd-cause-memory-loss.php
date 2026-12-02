@@ -721,7 +721,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="kksr-legend" style="font-size: 19.2px;">5/5 - (1 vote)</div>
 </div>
 
-<p>Living through trauma alters how you perceive yourself, relate to others, and navigate everyday life. For millions of survivors, one of the most frightening consequences is cognitive disruption: sudden blanks in conversation, persistent brain fog, or an inability to recall critical details of the traumatic event. When these cognitive gaps interfere with daily responsibilities, patients frequently consult our team at <a href="location-reading">Options Psychiatry in Reading, PA</a> asking: <strong><em>Does PTSD cause memory loss?</em></strong></p>
+<p>Living through trauma alters how you perceive yourself, relate to others, and navigate everyday life. For millions of survivors, one of the most frightening consequences is cognitive disruption: sudden blanks in conversation, persistent brain fog, or an inability to recall critical details of the traumatic event. When these cognitive gaps interfere with daily responsibilities, patients frequently consult our team at <a href="psychiatrist-in-reading">Options Psychiatry in Reading, PA</a> asking: <strong><em>Does PTSD cause memory loss?</em></strong></p>
 
 <div class="thrv_wrapper thrv_contentbox_shortcode thrv-content-box tve-elem-default-pad tcb-local-vars-root" style="background-color: #f8f9fa; border-left: 4px solid #163c63; padding: 20px 24px; margin: 25px 0; border-radius: 6px;">
 <p style="margin-bottom: 0;"><strong>Quick Answer:</strong> Yes, Post-Traumatic Stress Disorder (PTSD) directly causes significant memory loss, executive dysfunction, and persistent brain fog. Prolonged trauma floods the brain with toxic stress hormones (cortisol and norepinephrine), resulting in hippocampal volume reduction, amygdala hyperarousal, and prefrontal cortex hypoactivity. This triggers short-term forgetfulness, working memory deficits, and dissociative amnesia. Fortunately, PTSD-induced memory loss is <strong>reversible</strong>: comprehensive trauma psychotherapy, psychiatric medication management, and advanced interventions like TMS therapy harness neuroplasticity to restore cognitive function.</p>
@@ -756,7 +756,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <h2 class="wp-block-heading">Types of Memory Affected by PTSD: A Clinical Comparison</h2>
 
-<p>PTSD affects memory across several distinct subsystems depending on trauma history and co-occurring conditions like <a href="anxiety-treatment">generalized anxiety</a> or <a href="depression">major depression</a>:</p>
+<p>PTSD affects memory across several distinct subsystems depending on trauma history and co-occurring conditions like <a href="anxiety">generalized anxiety</a> or <a href="depression">major depression</a>:</p>
 
 <div class="thrv_wrapper" style="overflow-x: auto; margin: 25px 0;">
 <table style="width: 100%; border-collapse: collapse; font-size: 15px; text-align: left; background-color: #ffffff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-radius: 8px; overflow: hidden;">
@@ -879,7 +879,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <h2 class="wp-block-heading">Compassionate, Local Trauma Care at Options Psychiatry in Reading, PA</h2>
 
-<p>Experiencing memory loss from trauma can feel overwhelming and isolating, but recovery is entirely possible with the right clinical care. Situated in Berks County, <a href="location-reading">Options Psychiatry in Reading, PA</a> provides compassionate, trauma-informed care led by medical director <a href="dr-crawford">Dr. Cyntrell Crawford</a>. Our clinical team offers tailored <a href="ptsd">PTSD treatment</a> designed to heal the mind and restore cognitive vitality.</p>
+<p>Experiencing memory loss from trauma can feel overwhelming and isolating, but recovery is entirely possible with the right clinical care. Situated in Berks County, <a href="psychiatrist-in-reading">Options Psychiatry in Reading, PA</a> provides compassionate, trauma-informed care led by medical director <a href="dr-crawford">Dr. Cyntrell Crawford</a>. Our clinical team offers tailored <a href="ptsd">PTSD treatment</a> designed to heal the mind and restore cognitive vitality.</p>
 
 <h2 class="wp-block-heading">Frequently Asked Questions About PTSD and Memory Loss</h2>
 

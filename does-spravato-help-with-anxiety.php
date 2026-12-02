@@ -723,7 +723,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>Living with chronic anxiety is deeply exhausting. When your nervous system is stuck in persistent alarm—causing racing thoughts, chest tightness, restlessness, and sudden panic—daily life becomes exhausting. For many adults, standard treatments like Selective Serotonin Reuptake Inhibitors (SSRIs) and benzodiazepines fail to provide lasting relief or carry side effects like emotional blunting and dependence.</p>
 
-<p>As innovative interventional treatments transform psychiatric medicine, patients frequently visit <a href="location-reading">Options Psychiatry in Reading, PA</a> asking: <strong><em>Does Spravato help with anxiety?</em></strong></p>
+<p>As innovative interventional treatments transform psychiatric medicine, patients frequently visit <a href="psychiatrist-in-reading">Options Psychiatry in Reading, PA</a> asking: <strong><em>Does Spravato help with anxiety?</em></strong></p>
 
 <div class="thrv_wrapper thrv_contentbox_shortcode thrv-content-box tve-elem-default-pad tcb-local-vars-root" style="background-color: #f8f9fa; border-left: 4px solid #163c63; padding: 20px 24px; margin: 25px 0; border-radius: 6px;">
 <p style="margin-bottom: 0;"><strong>Quick Answer:</strong> Yes, clinical studies and real-world psychiatric practice show that <strong>Spravato (esketamine nasal spray) can significantly reduce anxiety symptoms</strong>, especially for patients with chronic anxiety alongside treatment-resistant depression (TRD) or generalized anxiety disorder (GAD). While officially FDA-approved for Treatment-Resistant Depression and Major Depressive Disorder with acute suicidal ideation, Spravato targets glutamate NMDA receptors. This repairs damaged synapses, calms hyperactive amygdala fear circuits, and interrupts repetitive worry loops within hours or days rather than weeks. In Pennsylvania, patients can receive certified Spravato therapy under medical supervision at <a href="spravato-therapy">Options Psychiatry in Reading, PA</a>.</p>
@@ -737,7 +737,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>Where does anxiety fit into this clinical framework?</p>
 
-<p>In clinical psychiatry, mood and anxiety disorders frequently co-occur. Research indicates that between <strong>60% and 75% of adults diagnosed with depression also experience clinically significant anxiety</strong>, including <a href="anxiety-treatment">Generalized Anxiety Disorder (GAD)</a>, Social Anxiety Disorder, or Panic Disorder. Psychiatrists classify this condition as <em>anxious depression</em>. Individuals with anxious depression face greater impairment and medication resistance.</p>
+<p>In clinical psychiatry, mood and anxiety disorders frequently co-occur. Research indicates that between <strong>60% and 75% of adults diagnosed with depression also experience clinically significant anxiety</strong>, including <a href="anxiety">Generalized Anxiety Disorder (GAD)</a>, Social Anxiety Disorder, or Panic Disorder. Psychiatrists classify this condition as <em>anxious depression</em>. Individuals with anxious depression face greater impairment and medication resistance.</p>
 
 <p>While the pharmaceutical manufacturer has not sought an isolated FDA approval exclusively for GAD, psychiatrists regularly prescribe Spravato for anxious depression. Clinicians also utilize evidence-based <strong>off-label prescribing</strong> for refractory anxiety when first-line medications fail. Off-label prescribing is a lawful, established psychiatric practice where an FDA-approved drug is prescribed based on peer-reviewed clinical research and neurobiological rationale.</p>
 
@@ -835,7 +835,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>Because Spravato is regulated under an FDA Risk Evaluation and Mitigation Strategy (REMS), it is never dispensed at a retail pharmacy for home use. Every session occurs in a certified psychiatric center under medical supervision.</p>
 
-<p>Here is what patients experience during a Spravato session at our <a href="location-reading">Reading, PA mental health clinic</a>:</p>
+<p>Here is what patients experience during a Spravato session at our <a href="psychiatrist-in-reading">Reading, PA mental health clinic</a>:</p>
 
 <h3 class="wp-block-heading">1. Baseline Assessment &amp; Suite Preparation</h3>
 <p>Upon arrival, clinical staff check your baseline vital signs. You are escorted into a quiet, private comfort suite with dimmed lighting and reclining seating designed to minimize sensory stimulation.</p>

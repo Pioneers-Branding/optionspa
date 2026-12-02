@@ -98,7 +98,7 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
 <title>Anxiety Treatment Centers in Pennsylvania | Reading</title>
 <meta content="Find trusted anxiety treatment centers in Reading, Pennsylvania offering therapy, medication management, and personalized care." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
-<link href="https://www.optionspa.com/anxiety-treatment-centers-in-pennsylvania" rel="canonical"/>
+<link href="https://www.optionspa.com/anxiety" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="Anxiety Treatment Centers in Pennsylvania | Reading" property="og:title"/>
