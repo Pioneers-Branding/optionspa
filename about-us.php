@@ -8500,7 +8500,7 @@ or the following one for loading the Bootstrap library from jsDelivr:
                                                         </div>
                                                         <div class="col-sm-4 col-xs-4">
                                                             <div class="book-ap book-ap-icon"> <a href=""
-                                                                    target="_blank" tcxhref="6107416567"
+                                                                    target="_blank" tcxhref="tel:+16107416567"
                                                                     title="Call 6107416567 via 3CX">CALL <i
                                                                         aria-hidden="true" class="fa fa-phone"></i></a>
                                                             </div>
@@ -10545,7 +10545,7 @@ or the following one for loading the Bootstrap library from jsDelivr:
                                                                     data-css="tve-u-17ff8c060ef"
                                                                     data-tcb_hover_state_parent="" href="tel:6107416567"
                                                                     style="outline: none;" target="_blank"
-                                                                    tcxhref="6107416567"
+                                                                    tcxhref="tel:+16107416567"
                                                                     title="Call 6107416567 via 3CX">(610)
                                                                     741-6567</a></span>
                                                         </li>
@@ -10566,7 +10566,7 @@ or the following one for loading the Bootstrap library from jsDelivr:
                                                                 data-tcb_hover_state_parent="" style=""><a class=""
                                                                     data-css="tve-u-19ad3c9e2f3" href="tel:6107416312"
                                                                     style="outline: none;" target="_blank">
-                                                                    <tcxspan tcxhref="6107416312"
+                                                                    <tcxspan tcxhref="tel:+16107416312"
                                                                         title="Call (610) 741-6312 via 3CX">(610)
                                                                         741-6312</tcxspan>
                                                                 </a></span>

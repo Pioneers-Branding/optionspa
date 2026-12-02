@@ -1001,6 +1001,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="opt-hero-actions">
 <a class="opt-btn-hero-dark" href="contact">Book Your
                             Consultation</a>
+<a class="opt-btn opt-btn-contact-orange" href="tel:+16107416567" style="text-decoration:none;margin-left:10px;"><i class="fa-solid fa-phone"></i> Call (610) 741-6567</a>
 </div>
 </div>
 <div class="opt-hero-form opt-reveal">
@@ -1189,6 +1190,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="opt-reveal">
 <img loading="lazy" height="800" width="800" alt="OCD Recovery Solutions" decoding="async" src="wp-content/uploads/2026/06/gallery-6_xyqkws.webp" style="width: 100%; border-radius: 32px; box-shadow: -20px 20px 50px rgba(0,0,0,0.15);"/>
 </div>
+</div>
+</section>
+<!-- How OCD is treated -->
+<section class="opt-section opt-bg-light">
+<div class="opt-container" style="max-width:860px;">
+<span class="opt-badge-pill">Evidence-Based Care</span>
+<h2>How OCD Is Treated at Options Psychiatry</h2>
+<p>OCD is very treatable, but it often needs a specific approach. General reassurance and ordinary talk therapy can even feed the cycle of doubt and checking. Care starts with a full <a href="psychiatric-evaluation-reading-pa">psychiatric evaluation</a> to confirm the diagnosis and look for conditions that often come with OCD, such as depression, anxiety, tics and ADHD.</p>
+<h3>Exposure and response prevention (ERP)</h3>
+<p>ERP is a form of cognitive behavioral therapy built for OCD. With a therapist, you face feared thoughts or situations in small, planned steps and practice not doing the compulsion. Over time the anxiety loses its grip. We coordinate with ERP-trained therapists so your medication and therapy work together.</p>
+<h3>Medication management</h3>
+<p>SSRIs are the first-line medicines for OCD, and they are often needed at higher doses and for longer than for depression before the full benefit shows. Through <a href="medication-management-options">medication management</a> we adjust doses carefully, watch for side effects and consider add-on options when the first medicine is not enough.</p>
+<h3>When symptoms are hard to shift</h3>
+<p>The FDA has cleared certain deep TMS devices as an add-on treatment for adults with OCD. Whether TMS is a fit depends on your history and your insurance, and we will talk that through honestly at your visit. If depression sits alongside your OCD and has not responded to medication, read about <a href="treatment-resistant-depression-reading-pa">treatment-resistant depression care</a>.</p>
+<p>Follow-ups can be in person in Reading or by <a href="telepsychiatry-pennsylvania">telepsychiatry</a> across Pennsylvania. Check the <a href="insurances-accepted">insurance plans we accept</a> or call <a href="tel:+16107416567">(610) 741-6567</a>.</p>
 </div>
 </section>
 <!-- Location & Related Services Section - Options Psychiatry OCD -->

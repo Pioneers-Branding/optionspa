@@ -1001,6 +1001,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="opt-hero-actions">
 <a class="opt-btn-hero-dark" href="contact">Book Your
                             Consultation</a>
+<a class="opt-btn opt-btn-contact-orange" href="tel:+16107416567" style="text-decoration:none;margin-left:10px;"><i class="fa-solid fa-phone"></i> Call (610) 741-6567</a>
 </div>
 </div>
 <div class="opt-hero-form opt-reveal">
@@ -1188,6 +1189,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="opt-reveal">
 <img loading="lazy" height="800" width="800" alt="PTSD Recovery Solutions" decoding="async" src="wp-content/uploads/2026/06/gallery-6_xyqkws.webp" style="width: 100%; border-radius: 32px; box-shadow: -20px 20px 50px rgba(0,0,0,0.15);"/>
 </div>
+</div>
+</section>
+<!-- How PTSD is treated -->
+<section class="opt-section opt-bg-light">
+<div class="opt-container" style="max-width:860px;">
+<span class="opt-badge-pill">Evidence-Based Care</span>
+<h2>How PTSD Is Treated at Options Psychiatry</h2>
+<p>PTSD treatment works best when it is matched to your symptoms, your history and what you want from care. At your first visit, a full <a href="psychiatric-evaluation-reading-pa">psychiatric evaluation</a>, we look at the trauma symptoms themselves and at what often travels with them: depression, panic, poor sleep, nightmares, irritability, and alcohol or drug use.</p>
+<h3>Trauma-focused therapy</h3>
+<p>Talk therapy that targets trauma directly, such as cognitive processing therapy, prolonged exposure and EMDR, has the strongest research support for PTSD. We coordinate with therapists so your medication plan and your therapy support each other.</p>
+<h3>Medication management</h3>
+<p>Two antidepressants, sertraline and paroxetine, are FDA-approved for PTSD, and other medicines can help with specific symptoms such as nightmares or sleep problems. Through <a href="medication-management-options">medication management</a> we start low, adjust carefully and check in often, so side effects are caught early.</p>
+<h3>When depression does not lift</h3>
+<p>Many people with PTSD also live with major depression. If depression has not improved after antidepressant trials, <a href="tms-therapy-reading">TMS therapy</a> or <a href="spravato-therapy">Spravato</a> may be an option for the depression. TMS is not FDA-cleared for PTSD itself, and we will be clear about what each treatment can and cannot do. See <a href="treatment-resistant-depression-reading-pa">treatment-resistant depression care</a> for details.</p>
+<p>Follow-up visits can be in our Reading office or by <a href="telepsychiatry-pennsylvania">telepsychiatry</a> anywhere in Pennsylvania. Questions about coverage? See the <a href="insurances-accepted">insurance plans we accept</a> or call <a href="tel:+16107416567">(610) 741-6567</a>.</p>
 </div>
 </section>
 <!-- Location & Related Services Section - Options Psychiatry PTSD -->

@@ -1481,6 +1481,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 <div class="opt-hero-actions">
 <a class="opt-btn-hero-dark" href="contact"> Book Your Free TMS Evaluation Today</a>
+<a class="opt-btn opt-btn-contact-orange" href="tel:+16107416567" style="text-decoration:none;margin-left:10px;"><i class="fa-solid fa-phone"></i> Call (610) 741-6567</a>
 </div>
 </div>
 <!-- RIGHT COLUMN (Form) -->
