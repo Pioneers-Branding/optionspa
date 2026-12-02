@@ -18,79 +18,79 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
 <link href="_external/gmpg.org/xfn/11/index.html" rel="profile"/>
 
 <script type="text/javascript">
-			window.flatStyles = window.flatStyles || ''
+window.flatStyles = window.flatStyles || ''
 
-			window.lightspeedOptimizeStylesheet = function () {
-				const currentStylesheet = document.querySelector( '.tcb-lightspeed-style:not([data-ls-optimized])' )
+window.lightspeedOptimizeStylesheet = function () {
+const currentStylesheet = document.querySelector( '.tcb-lightspeed-style:not([data-ls-optimized])' )
 
-				if ( currentStylesheet ) {
-					try {
-						if ( currentStylesheet.sheet && currentStylesheet.sheet.cssRules ) {
-							if ( window.flatStyles ) {
-								if ( this.optimizing ) {
-									setTimeout( window.lightspeedOptimizeStylesheet.bind( this ), 24 )
-								} else {
-									this.optimizing = true;
+if ( currentStylesheet ) {
+try {
+if ( currentStylesheet.sheet && currentStylesheet.sheet.cssRules ) {
+if ( window.flatStyles ) {
+if ( this.optimizing ) {
+setTimeout( window.lightspeedOptimizeStylesheet.bind( this ), 24 )
+} else {
+this.optimizing = true;
 
-									let rulesIndex = 0;
+let rulesIndex = 0;
 
-									while ( rulesIndex < currentStylesheet.sheet.cssRules.length ) {
-										const rule = currentStylesheet.sheet.cssRules[ rulesIndex ]
-										/* remove rules that already exist in the page */
-										if ( rule.type === CSSRule.STYLE_RULE && window.flatStyles.includes( `${rule.selectorText}{` ) ) {
-											currentStylesheet.sheet.deleteRule( rulesIndex )
-										} else {
-											rulesIndex ++
-										}
-									}
-									/* optimize, mark it such, move to the next file, append the styles we have until now */
-									currentStylesheet.setAttribute( 'data-ls-optimized', '1' )
+while ( rulesIndex < currentStylesheet.sheet.cssRules.length ) {
+const rule = currentStylesheet.sheet.cssRules[ rulesIndex ]
+/* remove rules that already exist in the page */
+if ( rule.type === CSSRule.STYLE_RULE && window.flatStyles.includes( `${rule.selectorText}{` ) ) {
+currentStylesheet.sheet.deleteRule( rulesIndex )
+} else {
+rulesIndex ++
+}
+}
+/* optimize, mark it such, move to the next file, append the styles we have until now */
+currentStylesheet.setAttribute( 'data-ls-optimized', '1' )
 
-									window.flatStyles += currentStylesheet.innerHTML
+window.flatStyles += currentStylesheet.innerHTML
 
-									this.optimizing = false
-								}
-							} else {
-								window.flatStyles = currentStylesheet.innerHTML
-								currentStylesheet.setAttribute( 'data-ls-optimized', '1' )
-							}
-						}
-					} catch ( error ) {
-						console.warn( error )
-					}
+this.optimizing = false
+}
+} else {
+window.flatStyles = currentStylesheet.innerHTML
+currentStylesheet.setAttribute( 'data-ls-optimized', '1' )
+}
+}
+} catch ( error ) {
+console.warn( error )
+}
 
-					if ( currentStylesheet.parentElement.tagName !== 'HEAD' ) {
-						/* always make sure that those styles end up in the head */
-						const stylesheetID = currentStylesheet.id;
-						/**
-						 * make sure that there is only one copy of the css
-						 * e.g display CSS
-						 */
-						if ( ( ! stylesheetID || ( stylesheetID && ! document.querySelector( `head #${stylesheetID}` ) ) ) ) {
-							document.head.prepend( currentStylesheet )
-						} else {
-							currentStylesheet.remove();
-						}
-					}
-				}
-			}
+if ( currentStylesheet.parentElement.tagName !== 'HEAD' ) {
+/* always make sure that those styles end up in the head */
+const stylesheetID = currentStylesheet.id;
+/**
+* make sure that there is only one copy of the css
+* e.g display CSS
+*/
+if ( ( ! stylesheetID || ( stylesheetID && ! document.querySelector( `head #${stylesheetID}` ) ) ) ) {
+document.head.prepend( currentStylesheet )
+} else {
+currentStylesheet.remove();
+}
+}
+}
+}
 
-			window.lightspeedOptimizeFlat = function ( styleSheetElement ) {
-				if ( document.querySelectorAll( 'link[href*="thrive_flat.css"]' ).length > 1 ) {
-					/* disable this flat if we already have one */
-					styleSheetElement.setAttribute( 'disabled', true )
-				} else {
-					/* if this is the first one, make sure he's in head */
-					if ( styleSheetElement.parentElement.tagName !== 'HEAD' ) {
-						document.head.append( styleSheetElement )
-					}
-				}
-			}
-		</script>
+window.lightspeedOptimizeFlat = function ( styleSheetElement ) {
+if ( document.querySelectorAll( 'link[href*="thrive_flat.css"]' ).length > 1 ) {
+/* disable this flat if we already have one */
+styleSheetElement.setAttribute( 'disabled', true )
+} else {
+/* if this is the first one, make sure he's in head */
+if ( styleSheetElement.parentElement.tagName !== 'HEAD' ) {
+document.head.append( styleSheetElement )
+}
+}
+}
+</script>
 <!-- Google Tag Manager for WordPress by gtm4wp.com -->
 <script data-cfasync="false" data-pagespeed-no-defer="">
-	var gtm4wp_datalayer_name = "dataLayer";
-	var dataLayer = dataLayer || [];
+var gtm4wp_datalayer_name = "dataLayer";
+var dataLayer = dataLayer || [];
 </script>
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
@@ -126,17 +126,17 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 
 <style id="wp-emoji-styles-inline-css" type="text/css">
 
-	img.wp-smiley, img.emoji {
-		display: inline !important;
-		border: none !important;
-		box-shadow: none !important;
-		height: 1em !important;
-		width: 1em !important;
-		margin: 0 0.07em !important;
-		vertical-align: -0.1em !important;
-		background: none !important;
-		padding: 0 !important;
-	}
+img.wp-smiley, img.emoji {
+display: inline !important;
+border: none !important;
+box-shadow: none !important;
+height: 1em !important;
+width: 1em !important;
+margin: 0 0.07em !important;
+vertical-align: -0.1em !important;
+background: none !important;
+padding: 0 !important;
+}
 /*# sourceURL=wp-emoji-styles-inline-css */
 </style>
 <style id="classic-theme-styles-inline-css" type="text/css">
@@ -145,14 +145,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=/wp-includes/css/classic-themes.min.css */
 </style>
 <link href="wp-content/plugins/wp-blog-post-layouts/includes/assets/css/build__q8daf52c7.css" id="wpblog-post-layouts-block-style-css" media="all" rel="stylesheet" type="text/css"/>
-<style id="global-styles-inline-css" type="text/css">
-:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
-:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
-:where(.wp-block-term-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-term-template.is-layout-grid){gap: 1.25em;}
-:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
-:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
-/*# sourceURL=global-styles-inline-css */
-</style>
+<link data-perf-bundle="1" href="wp-content/cache/perf/css/b_6e650262.css" rel="stylesheet" type="text/css"/>
 <link data-perf-bundle="1" href="wp-content/cache/perf/css/b_cc0b8de7.css" rel="stylesheet" type="text/css"/>
 
 
@@ -232,7 +225,7 @@ For example, you can use the following code for loading the jQuery library from 
 or the following one for loading the Bootstrap library from jsDelivr:
 <link rel="stylesheet" href="assets-ext/cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
- <!-- Google Fonts -->
+<!-- Google Fonts -->
 
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="_external/fonts.googleapis.com/css2/index__q179b911d.html" rel="stylesheet"/>
@@ -242,7 +235,7 @@ or the following one for loading the Bootstrap library from jsDelivr:
 <!-- end Simple Custom CSS and JS -->
 <!-- start Simple Custom CSS and JS -->
 <script type="text/javascript">
-/* Default comment here */ 
+/* Default comment here */
 
 </script>
 <!-- end Simple Custom CSS and JS -->
@@ -250,7 +243,7 @@ or the following one for loading the Bootstrap library from jsDelivr:
 <script type="text/javascript">
 
 
-/* Default comment here */ 
+/* Default comment here */
 
 </script>
 <!-- end Simple Custom CSS and JS -->
@@ -269,19 +262,19 @@ fbq('init', '1018652800573698');
 fbq('track', 'PageView');
 </script>
 <!-- End Meta Pixel Code -->
-<script type="text/javascript">     
-    window.opConsent && opConsent.onGrant(function () {
-        window.usermaven = window.usermaven || (function () { (window.usermavenQ = window.usermavenQ || []).push(arguments); })
-        var t = document.createElement('script'),
-            s = document.getElementsByTagName('script')[0];
-        t.defer = true;
-        t.id = 'um-tracker';
-        t.setAttribute('data-tracking-host', "https://events.usermaven.com")
-        t.setAttribute('data-key', 'UMn2O1MhLr');
-        t.setAttribute('data-autocapture', 'true');  
-        t.src = 'https://t.usermaven.com/lib.js';
-        s.parentNode.insertBefore(t, s);
-    });
+<script type="text/javascript">
+window.opConsent && opConsent.onGrant(function () {
+window.usermaven = window.usermaven || (function () { (window.usermavenQ = window.usermavenQ || []).push(arguments); })
+var t = document.createElement('script'),
+s = document.getElementsByTagName('script')[0];
+t.defer = true;
+t.id = 'um-tracker';
+t.setAttribute('data-tracking-host', "https://events.usermaven.com")
+t.setAttribute('data-key', 'UMn2O1MhLr');
+t.setAttribute('data-autocapture', 'true');
+t.src = 'https://t.usermaven.com/lib.js';
+s.parentNode.insertBefore(t, s);
+});
 Â Â </script>
 <!-- Global site tag (gtag.js) - Google Analytics -->
 
@@ -291,90 +284,90 @@ fbq('track', 'PageView');
 <!-- Google tag (gtag.js) -->
 
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
 
-  gtag('config', 'AW-16883360986');
+gtag('config', 'AW-16883360986');
 </script>
 <!-- Event snippet for Submit lead form conversion page -->
 <script>
-  gtag('event', 'conversion', {'send_to': 'AW-16883360986/kOsaCIuwsqAaENrJzvI-'});
+gtag('event', 'conversion', {'send_to': 'AW-16883360986/kOsaCIuwsqAaENrJzvI-'});
 </script>
 <!-- Google tag (gtag.js) -->
 
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
 
-  gtag('config', 'G-E9TV9LJDWM');
+gtag('config', 'G-E9TV9LJDWM');
 </script>
 <style>
 
-    /* for unique landing page accent color values,  put any new css added here inside tcb-bridge/js/editor */
+/* for unique landing page accent color values,  put any new css added here inside tcb-bridge/js/editor */
 
-    /* accent color */
-    #thrive-comments .tcm-color-ac,
-    #thrive-comments .tcm-color-ac span {
-        color: #03a9f4;
-    }
+/* accent color */
+#thrive-comments .tcm-color-ac,
+#thrive-comments .tcm-color-ac span {
+color: #03a9f4;
+}
 
-    /* accent color background */
-    #thrive-comments .tcm-background-color-ac,
-    #thrive-comments .tcm-background-color-ac-h:hover span,
-    #thrive-comments .tcm-background-color-ac-active:active {
-        background-color: #03a9f4    }
+/* accent color background */
+#thrive-comments .tcm-background-color-ac,
+#thrive-comments .tcm-background-color-ac-h:hover span,
+#thrive-comments .tcm-background-color-ac-active:active {
+background-color: #03a9f4    }
 
-    /* accent color border */
-    #thrive-comments .tcm-border-color-ac {
-        border-color: #03a9f4;
-        outline: none;
-    }
+/* accent color border */
+#thrive-comments .tcm-border-color-ac {
+border-color: #03a9f4;
+outline: none;
+}
 
-    #thrive-comments .tcm-border-color-ac-h:hover {
-        border-color: #03a9f4;
-    }
+#thrive-comments .tcm-border-color-ac-h:hover {
+border-color: #03a9f4;
+}
 
-    #thrive-comments .tcm-border-bottom-color-ac {
-        border-bottom-color: #03a9f4;
-    }
+#thrive-comments .tcm-border-bottom-color-ac {
+border-bottom-color: #03a9f4;
+}
 
-    /* accent color fill*/
-    #thrive-comments .tcm-svg-fill-ac {
-        fill: #03a9f4;
-    }
+/* accent color fill*/
+#thrive-comments .tcm-svg-fill-ac {
+fill: #03a9f4;
+}
 
-    /* accent color for general elements */
+/* accent color for general elements */
 
-    /* inputs */
-    #thrive-comments textarea:focus,
-    #thrive-comments input:focus {
-        border-color: #03a9f4;
-        box-shadow: inset 0 0 3px#03a9f4;
-    }
+/* inputs */
+#thrive-comments textarea:focus,
+#thrive-comments input:focus {
+border-color: #03a9f4;
+box-shadow: inset 0 0 3px#03a9f4;
+}
 
-    /* links */
-    #thrive-comments a {
-        color: #03a9f4;
-    }
+/* links */
+#thrive-comments a {
+color: #03a9f4;
+}
 
-    /*
-	* buttons and login links
-	* using id to override the default css border-bottom
-	*/
-    #thrive-comments button,
-    #thrive-comments #tcm-login-up,
-    #thrive-comments #tcm-login-down {
-        color: #03a9f4;
-        border-color: #03a9f4;
-    }
+/*
+* buttons and login links
+* using id to override the default css border-bottom
+*/
+#thrive-comments button,
+#thrive-comments #tcm-login-up,
+#thrive-comments #tcm-login-down {
+color: #03a9f4;
+border-color: #03a9f4;
+}
 
-    /* general buttons hover and active functionality */
-    #thrive-comments button:hover,
-    #thrive-comments button:focus,
-    #thrive-comments button:active {
-        background-color: #03a9f4    }
+/* general buttons hover and active functionality */
+#thrive-comments button:hover,
+#thrive-comments button:focus,
+#thrive-comments button:active {
+background-color: #03a9f4    }
 
 </style>
 <!-- Google Tag Manager -->
@@ -387,128 +380,128 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- GTM Container placement set to off -->
 <script data-cfasync="false" data-pagespeed-no-defer="">
-	var dataLayer_content = {"pagePostType":"frontpage","pagePostType2":"single-page","pagePostAuthor":"Dr. Cyntrell Crawford"};
-	dataLayer.push( dataLayer_content );
+var dataLayer_content = {"pagePostType":"frontpage","pagePostType2":"single-page","pagePostAuthor":"Dr. Cyntrell Crawford"};
+dataLayer.push( dataLayer_content );
 </script>
 <script data-cfasync="false" data-pagespeed-no-defer="">
-	console.warn && console.warn("[GTM4WP] Google Tag Manager container code placement set to OFF !!!");
-	console.warn && console.warn("[GTM4WP] Data layer codes are active but GTM container must be loaded using custom coding !!!");
+console.warn && console.warn("[GTM4WP] Google Tag Manager container code placement set to OFF !!!");
+console.warn && console.warn("[GTM4WP] Data layer codes are active but GTM container must be loaded using custom coding !!!");
 </script>
 <!-- End Google Tag Manager for WordPress by gtm4wp.com --><!-- Google Tag Manager -->
 
-<!-- End Google Tag Manager --><style id="thrive-theme-layout-css" type="text/css">@media (min-width: 300px){.thrive-layout-19 .main-container .sidebar-section{width: 28.51%;}.thrive-layout-19 .main-container .content-section{width: calc(71.49% - 80px);}}@media (max-width: 1023px){.thrive-layout-19 .main-container{flex-wrap: wrap;}.thrive-layout-19 #wrapper .main-content-background,.thrive-layout-19 #wrapper .layout-background-width .section-background,.thrive-layout-19 #wrapper .layout-background-width .symbol-section-out{width: 100%;}.thrive-layout-19 .layout-content-width.main-container{width: 100%;}.thrive-layout-19 .layout-content-width > .section-content{width: 100%;}.thrive-layout-19 .layout-content-width .symbol-section-in{width: 100%;}}</style><style id="thrive-dynamic-css" type="text/css">@media (min-width: 300px){.tve-theme-28 .bottom-section [data-css="tve-u-16ecb857f33"]{background-image: url("_external/secure.gravatar.com/avatar/0047baa95022e0117a11fdd310da4521de7ab91557a0210496da6c384c404e52/index__qb7b91a31.html") !important;}}</style><style id="tve_global_variables" type="text/css">:root{--tcb-background-author-image:url("_external/secure.gravatar.com/avatar/0047baa95022e0117a11fdd310da4521de7ab91557a0210496da6c384c404e52/index__qb7b91a31.html");--tcb-background-user-image:url();--tcb-background-featured-image-thumbnail:url("wp-content/plugins/thrive-ultimatum/tcb/editor/css/images/featured_image.png");--tcb-skin-color-0:hsla(var(--tcb-theme-main-master-h,210), var(--tcb-theme-main-master-s,77%), var(--tcb-theme-main-master-l,54%), var(--tcb-theme-main-master-a,1));--tcb-skin-color-0-h:var(--tcb-theme-main-master-h,210);--tcb-skin-color-0-s:var(--tcb-theme-main-master-s,77%);--tcb-skin-color-0-l:var(--tcb-theme-main-master-l,54%);--tcb-skin-color-0-a:var(--tcb-theme-main-master-a,1);--tcb-skin-color-1:hsla(calc(var(--tcb-theme-main-master-h,210) - 0 ), calc(var(--tcb-theme-main-master-s,77%) + 2% ), calc(var(--tcb-theme-main-master-l,54%) - 0% ), 0.5);--tcb-skin-color-1-h:calc(var(--tcb-theme-main-master-h,210) - 0 );--tcb-skin-color-1-s:calc(var(--tcb-theme-main-master-s,77%) + 2% );--tcb-skin-color-1-l:calc(var(--tcb-theme-main-master-l,54%) - 0% );--tcb-skin-color-1-a:0.5;--tcb-skin-color-2:rgb(248, 248, 248);--tcb-skin-color-2-h:0;--tcb-skin-color-2-s:0%;--tcb-skin-color-2-l:97%;--tcb-skin-color-2-a:1;--tcb-skin-color-3:hsla(calc(var(--tcb-theme-main-master-h,210) + 30 ), 85%, 13%, 1);--tcb-skin-color-3-h:calc(var(--tcb-theme-main-master-h,210) + 30 );--tcb-skin-color-3-s:85%;--tcb-skin-color-3-l:13%;--tcb-skin-color-3-a:1;--tcb-skin-color-4:rgb(12, 17, 21);--tcb-skin-color-4-h:206;--tcb-skin-color-4-s:27%;--tcb-skin-color-4-l:6%;--tcb-skin-color-4-a:1;--tcb-skin-color-5:rgb(106, 107, 108);--tcb-skin-color-5-h:210;--tcb-skin-color-5-s:0%;--tcb-skin-color-5-l:41%;--tcb-skin-color-5-a:1;--tcb-skin-color-8:hsla(calc(var(--tcb-theme-main-master-h,210) - 0 ), calc(var(--tcb-theme-main-master-s,77%) + 2% ), calc(var(--tcb-theme-main-master-l,54%) - 0% ), 0.18);--tcb-skin-color-8-h:calc(var(--tcb-theme-main-master-h,210) - 0 );--tcb-skin-color-8-s:calc(var(--tcb-theme-main-master-s,77%) + 2% );--tcb-skin-color-8-l:calc(var(--tcb-theme-main-master-l,54%) - 0% );--tcb-skin-color-8-a:0.18;--tcb-skin-color-9:hsla(calc(var(--tcb-theme-main-master-h,210) - 3 ), 56%, 96%, 1);--tcb-skin-color-9-h:calc(var(--tcb-theme-main-master-h,210) - 3 );--tcb-skin-color-9-s:56%;--tcb-skin-color-9-l:96%;--tcb-skin-color-9-a:1;--tcb-skin-color-10:hsla(calc(var(--tcb-theme-main-master-h,210) - 21 ), calc(var(--tcb-theme-main-master-s,77%) + 23% ), calc(var(--tcb-theme-main-master-l,54%) + 27% ), 1);--tcb-skin-color-10-h:calc(var(--tcb-theme-main-master-h,210) - 21 );--tcb-skin-color-10-s:calc(var(--tcb-theme-main-master-s,77%) + 23% );--tcb-skin-color-10-l:calc(var(--tcb-theme-main-master-l,54%) + 27% );--tcb-skin-color-10-a:1;--tcb-skin-color-13:hsla(calc(var(--tcb-theme-main-master-h,210) - 0 ), calc(var(--tcb-theme-main-master-s,77%) + 2% ), calc(var(--tcb-theme-main-master-l,54%) - 18% ), 0.5);--tcb-skin-color-13-h:calc(var(--tcb-theme-main-master-h,210) - 0 );--tcb-skin-color-13-s:calc(var(--tcb-theme-main-master-s,77%) + 2% );--tcb-skin-color-13-l:calc(var(--tcb-theme-main-master-l,54%) - 18% );--tcb-skin-color-13-a:0.5;--tcb-skin-color-14:rgb(230, 230, 230);--tcb-skin-color-14-h:0;--tcb-skin-color-14-s:0%;--tcb-skin-color-14-l:90%;--tcb-skin-color-14-a:1;--tcb-skin-color-16:hsla(calc(var(--tcb-theme-main-master-h,210) - 0 ), 3%, 36%, 1);--tcb-skin-color-16-h:calc(var(--tcb-theme-main-master-h,210) - 0 );--tcb-skin-color-16-s:3%;--tcb-skin-color-16-l:36%;--tcb-skin-color-16-a:1;--tcb-skin-color-18:hsla(calc(var(--tcb-theme-main-master-h,210) - 1 ), calc(var(--tcb-theme-main-master-s,77%) + 1% ), calc(var(--tcb-theme-main-master-l,54%) - 1% ), 0.8);--tcb-skin-color-18-h:calc(var(--tcb-theme-main-master-h,210) - 1 );--tcb-skin-color-18-s:calc(var(--tcb-theme-main-master-s,77%) + 1% );--tcb-skin-color-18-l:calc(var(--tcb-theme-main-master-l,54%) - 1% );--tcb-skin-color-18-a:0.8;--tcb-skin-color-19:hsla(calc(var(--tcb-theme-main-master-h,210) - 3 ), 56%, 96%, 0.85);--tcb-skin-color-19-h:calc(var(--tcb-theme-main-master-h,210) - 3 );--tcb-skin-color-19-s:56%;--tcb-skin-color-19-l:96%;--tcb-skin-color-19-a:0.85;--tcb-skin-color-20:hsla(calc(var(--tcb-theme-main-master-h,210) - 3 ), 56%, 96%, 0.9);--tcb-skin-color-20-h:calc(var(--tcb-theme-main-master-h,210) - 3 );--tcb-skin-color-20-s:56%;--tcb-skin-color-20-l:96%;--tcb-skin-color-20-a:0.9;--tcb-skin-color-21:hsla(calc(var(--tcb-theme-main-master-h,210) - 210 ), calc(var(--tcb-theme-main-master-s,77%) - 77% ), calc(var(--tcb-theme-main-master-l,54%) + 46% ), 1);--tcb-skin-color-21-h:calc(var(--tcb-theme-main-master-h,210) - 210 );--tcb-skin-color-21-s:calc(var(--tcb-theme-main-master-s,77%) - 77% );--tcb-skin-color-21-l:calc(var(--tcb-theme-main-master-l,54%) + 46% );--tcb-skin-color-21-a:1;--tcb-skin-color-22:rgb(255, 255, 255);--tcb-skin-color-22-h:0;--tcb-skin-color-22-s:0%;--tcb-skin-color-22-l:100%;--tcb-skin-color-22-a:1;--tcb-skin-color-23:rgb(32, 65, 71);--tcb-skin-color-23-h:189;--tcb-skin-color-23-s:37%;--tcb-skin-color-23-l:20%;--tcb-skin-color-23-a:1;--tcb-skin-color-24:rgb(59, 59, 59);--tcb-skin-color-24-h:0;--tcb-skin-color-24-s:0%;--tcb-skin-color-24-l:23%;--tcb-skin-color-24-a:1;--tcb-skin-color-25:hsla(calc(var(--tcb-theme-main-master-h,210) - 0 ), calc(var(--tcb-theme-main-master-s,77%) + 5% ), calc(var(--tcb-theme-main-master-l,54%) + 8% ), 0.04);--tcb-skin-color-25-h:calc(var(--tcb-theme-main-master-h,210) - 0 );--tcb-skin-color-25-s:calc(var(--tcb-theme-main-master-s,77%) + 5% );--tcb-skin-color-25-l:calc(var(--tcb-theme-main-master-l,54%) + 8% );--tcb-skin-color-25-a:0.04;--tcb-skin-color-26:hsla(calc(var(--tcb-theme-main-master-h,210) + 1 ), calc(var(--tcb-theme-main-master-s,77%) + 6% ), calc(var(--tcb-theme-main-master-l,54%) + 9% ), 0.12);--tcb-skin-color-26-h:calc(var(--tcb-theme-main-master-h,210) + 1 );--tcb-skin-color-26-s:calc(var(--tcb-theme-main-master-s,77%) + 6% );--tcb-skin-color-26-l:calc(var(--tcb-theme-main-master-l,54%) + 9% );--tcb-skin-color-26-a:0.12;--tcb-skin-color-27:hsla(calc(var(--tcb-theme-main-master-h,210) + 10 ), calc(var(--tcb-theme-main-master-s,77%) + 6% ), calc(var(--tcb-theme-main-master-l,54%) + 17% ), 1);--tcb-skin-color-27-h:calc(var(--tcb-theme-main-master-h,210) + 10 );--tcb-skin-color-27-s:calc(var(--tcb-theme-main-master-s,77%) + 6% );--tcb-skin-color-27-l:calc(var(--tcb-theme-main-master-l,54%) + 17% );--tcb-skin-color-27-a:1;--tcb-skin-color-28:hsla(calc(var(--tcb-theme-main-master-h,210) + 2 ), calc(var(--tcb-theme-main-master-s,77%) - 34% ), calc(var(--tcb-theme-main-master-l,54%) + 27% ), 1);--tcb-skin-color-28-h:calc(var(--tcb-theme-main-master-h,210) + 2 );--tcb-skin-color-28-s:calc(var(--tcb-theme-main-master-s,77%) - 34% );--tcb-skin-color-28-l:calc(var(--tcb-theme-main-master-l,54%) + 27% );--tcb-skin-color-28-a:1;--tcb-skin-color-29:hsla(calc(var(--tcb-theme-main-master-h,210) - 0 ), calc(var(--tcb-theme-main-master-s,77%) + 6% ), calc(var(--tcb-theme-main-master-l,54%) + 10% ), 0.4);--tcb-skin-color-29-h:calc(var(--tcb-theme-main-master-h,210) - 0 );--tcb-skin-color-29-s:calc(var(--tcb-theme-main-master-s,77%) + 6% );--tcb-skin-color-29-l:calc(var(--tcb-theme-main-master-l,54%) + 10% );--tcb-skin-color-29-a:0.4;--tcb-skin-color-30:hsla(calc(var(--tcb-theme-main-master-h,210) - 1 ), calc(var(--tcb-theme-main-master-s,77%) + 5% ), calc(var(--tcb-theme-main-master-l,54%) + 8% ), 0.85);--tcb-skin-color-30-h:calc(var(--tcb-theme-main-master-h,210) - 1 );--tcb-skin-color-30-s:calc(var(--tcb-theme-main-master-s,77%) + 5% );--tcb-skin-color-30-l:calc(var(--tcb-theme-main-master-l,54%) + 8% );--tcb-skin-color-30-a:0.85;--tcb-main-master-h:210;--tcb-main-master-s:77%;--tcb-main-master-l:54%;--tcb-main-master-a:1;--tcb-theme-main-master-h:210;--tcb-theme-main-master-s:77%;--tcb-theme-main-master-l:54%;--tcb-theme-main-master-a:1;}</style><meta content="Elementor 3.35.3; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap" name="generator"/>
+<!-- End Google Tag Manager --><style id="thrive-theme-layout-css" type="text/css">@media (min-width: 300px){.thrive-layout-19 .main-container .sidebar-section{width: 28.51%;}.thrive-layout-19 .main-container .content-section{width: calc(71.49% - 80px);}}@media (max-width: 1023px){.thrive-layout-19 .main-container{flex-wrap: wrap;}.thrive-layout-19 #wrapper .main-content-background,.thrive-layout-19 #wrapper .layout-background-width .section-background,.thrive-layout-19 #wrapper .layout-background-width .symbol-section-out{width: 100%;}.thrive-layout-19 .layout-content-width.main-container{width: 100%;}.thrive-layout-19 .layout-content-width > .section-content{width: 100%;}.thrive-layout-19 .layout-content-width .symbol-section-in{width: 100%;}}</style><style id="thrive-dynamic-css" type="text/css">@media (min-width: 300px){.tve-theme-28 .bottom-section [data-css="tve-u-16ecb857f33"]{background-image: url("_external/secure.gravatar.com/avatar/0047baa95022e0117a11fdd310da4521de7ab91557a0210496da6c384c404e52/index__qb7b91a31.html") !important;}}</style><link data-perf-bundle="1" href="wp-content/cache/perf/css/b_c06c4ddc.css" rel="stylesheet" type="text/css"/><meta content="Elementor 3.35.3; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap" name="generator"/>
 <!-- Schema & Structured Data For WP v1.50 - -->
 <script class="saswp-schema-markup-output" type="application/ld+json">
 [{"@context":"https:\/\/schema.org\/","@type":"Organization","@id":"https:\/\/www.optionspa.com#Organization","name":"Options Psychiatry","url":"https:\/\/www.optionspa.com\/","sameAs":[]}]
 </script>
 <!-- Schema & Structured Data For WP Custom Markup v1.50 - -->
 <script class="saswp-custom-schema-markup-output" type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@type": "MedicalClinic",
-  "name": "Options Psychiatry and TMS",
-  "url": "https://www.optionspa.com/",
-  "logo": "wp-content/uploads/2022/04/OPTIONS-ADDICTION-RECOVERY.png",
-  "image": "wp-content/uploads/2025/12/OPTIONS-ADDICTION-RECOVERY-2.webp",
-  "description": "Options Psychiatry and TMS offers compassionate mental health care including TMS therapy, medication management, and psychiatric services in Reading, PA.",
-  "telephone": "+16107416312",
-  "email": "info@optionspa.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "2601 Keiser Blvd Suite 102",
-    "addressLocality": "Wyomissing",
-    "addressRegion": "PA",
-    "postalCode": "19610",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 40.3293,
-    "longitude": -75.9774
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      "opens": "09:00",
-      "closes": "17:00"
-    }
-  ],
-  "medicalSpecialty": [
-    "Psychiatry",
-    "Mental Health",
-    "TMS Therapy"
-  ],
-  "availableService": [
-    {
-      "@type": "MedicalTherapy",
-      "name": "TMS Therapy",
-      "description": "FDA-approved Transcranial Magnetic Stimulation for treatment-resistant depression"
-    },
-    {
-      "@type": "MedicalTherapy",
-      "name": "Medication Management",
-      "description": "Personalized psychiatric medication management services"
-    }
-  ],
-  "sameAs": [
-    "https://www.facebook.com/optionspsychiatry",
-    "https://www.linkedin.com/company/options-psychiatry"
-  ],
-  "priceRange": "$$",
-  "areaServed": {
-    "@type": "City",
-    "name": "Reading",
-    "addressRegion": "PA"
-  }
+"@context": "https://schema.org",
+"@type": "MedicalClinic",
+"name": "Options Psychiatry and TMS",
+"url": "https://www.optionspa.com/",
+"logo": "wp-content/uploads/2022/04/OPTIONS-ADDICTION-RECOVERY.png",
+"image": "wp-content/uploads/2025/12/OPTIONS-ADDICTION-RECOVERY-2.webp",
+"description": "Options Psychiatry and TMS offers compassionate mental health care including TMS therapy, medication management, and psychiatric services in Reading, PA.",
+"telephone": "+16107416312",
+"email": "info@optionspa.com",
+"address": {
+"@type": "PostalAddress",
+"streetAddress": "2601 Keiser Blvd Suite 102",
+"addressLocality": "Wyomissing",
+"addressRegion": "PA",
+"postalCode": "19610",
+"addressCountry": "US"
+},
+"geo": {
+"@type": "GeoCoordinates",
+"latitude": 40.3293,
+"longitude": -75.9774
+},
+"openingHoursSpecification": [
+{
+"@type": "OpeningHoursSpecification",
+"dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+"opens": "09:00",
+"closes": "17:00"
+}
+],
+"medicalSpecialty": [
+"Psychiatry",
+"Mental Health",
+"TMS Therapy"
+],
+"availableService": [
+{
+"@type": "MedicalTherapy",
+"name": "TMS Therapy",
+"description": "FDA-approved Transcranial Magnetic Stimulation for treatment-resistant depression"
+},
+{
+"@type": "MedicalTherapy",
+"name": "Medication Management",
+"description": "Personalized psychiatric medication management services"
+}
+],
+"sameAs": [
+"https://www.facebook.com/optionspsychiatry",
+"https://www.linkedin.com/company/options-psychiatry"
+],
+"priceRange": "$$",
+"areaServed": {
+"@type": "City",
+"name": "Reading",
+"addressRegion": "PA"
+}
 }</script>
 <style>
-				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
-				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
-					background-image: none !important;
-				}
-				@media screen and (max-height: 1024px) {
-					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
-					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
-						background-image: none !important;
-					}
-				}
-				@media screen and (max-height: 640px) {
-					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
-					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
-						background-image: none !important;
-					}
-				}
-			</style>
-<link data-perf-bundle="1" href="wp-content/cache/perf/css/b_5e0d29a2.css" rel="stylesheet" type="text/css"/><style id="thrive-default-styles" type="text/css">@media (min-width: 300px) { .tcb-style-wrap h1{ color:var(--tcb-skin-color-4);--tcb-applied-color:var$(--tcb-skin-color-4);font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);font-size:40px;background-color:rgba(0, 0, 0, 0);font-style:normal;margin:0px;padding-top:0px;padding-bottom:24px;text-decoration:rgba(10, 10, 10, 0.85);text-transform:none;border-left:0px none rgba(10, 10, 10, 0.85);line-height:1.3em;--tcb-typography-font-family:Barlow;--g-bold-weight:700;--tcb-typography-color:var(--tcb-skin-color-4);--tve-applied-color:var$(--tcb-skin-color-4);--tcb-typography-font-weight:var(--g-regular-weight, normal); }.tcb-style-wrap h2{ font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);color:var(--tcb-skin-color-4);--tcb-applied-color:var$(--tcb-skin-color-4);padding-top:0px;margin-top:0px;padding-bottom:24px;margin-bottom:0px;font-size:34px;line-height:1.4em;--tcb-typography-font-family:Barlow;--g-bold-weight:700;--tcb-typography-font-weight:var(--g-regular-weight, normal); }.tcb-style-wrap h3{ font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);color:var(--tcb-skin-color-4);--tcb-applied-color:var$(--tcb-skin-color-4);padding-top:0px;margin-top:0px;padding-bottom:24px;margin-bottom:0px;font-size:24px;line-height:1.4em;--tcb-typography-font-family:Barlow;--g-bold-weight:700;--tcb-typography-font-weight:var(--g-regular-weight, normal); }.tcb-style-wrap h4{ font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);color:var(--tcb-skin-color-4);--tcb-applied-color:var$(--tcb-skin-color-4);padding-top:0px;margin-top:0px;padding-bottom:24px;margin-bottom:0px;font-size:20px;line-height:1.4em;--tcb-typography-font-family:Barlow;--g-bold-weight:700;--tcb-typography-font-weight:var(--g-regular-weight, normal); }.tcb-style-wrap h5{ font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);color:var(--tcb-skin-color-4);--tcb-applied-color:var$(--tcb-skin-color-4);padding-top:0px;margin-top:0px;padding-bottom:24px;margin-bottom:0px;line-height:1.4em;--tcb-typography-font-family:Barlow;--g-bold-weight:700;--tcb-typography-font-weight:var(--g-regular-weight, normal); }.tcb-style-wrap h6{ font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);color:var(--tcb-skin-color-4);--tcb-applied-color:var$(--tcb-skin-color-4);padding-top:0px;margin-top:0px;padding-bottom:24px;margin-bottom:0px;line-height:1.6em;--tcb-typography-font-family:Barlow;--g-bold-weight:700;--tcb-typography-font-weight:var(--g-regular-weight, normal); }.tcb-style-wrap p{ color:rgb(42, 42, 42);--tcb-applied-color:rgb(42, 42, 42);font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);font-size:18px;padding-top:0px;margin-top:0px;padding-bottom:24px;margin-bottom:0px;--tcb-typography-font-family:Barlow;--tcb-typography-color:rgb(42, 42, 42);--tve-applied-color:rgb(42, 42, 42);--tcb-typography-font-size:18px;--g-bold-weight:700; }:not(.inc) .thrv_text_element a:not(.tcb-button-link), :not(.inc) .tcb-styled-list a, :not(.inc) .tcb-numbered-list a, .tve-input-option-text a, .tcb-post-content p a, .tcb-post-content li a, .tcb-post-content blockquote a, .tcb-post-content pre a{ --tcb-applied-color:var$(--tcb-skin-color-5);font-family:var(--tve-font-family, Barlow);--g-regular-weight:400;font-weight:var(--g-regular-weight, normal) ;font-size:18px;text-decoration-line:none;--eff:none;text-decoration-color:var(--eff-color, currentColor);color:var(--tcb-skin-color-0);--tve-font-family:Barlow; }:not(.inc) .thrv_text_element a:not(.tcb-button-link):hover, :not(.inc) .tcb-styled-list a:hover, :not(.inc) .tcb-numbered-list a:hover, .tve-input-option-text a:hover, .tcb-post-content p a:hover, .tcb-post-content li a:hover, .tcb-post-content blockquote a:hover, .tcb-post-content pre a:hover { text-decoration-line:none;--eff:none;text-decoration-color:var(--eff-color, currentColor);color:var(--tcb-skin-color-3); }.tcb-style-wrap ul:not([class*="menu"]), .tcb-style-wrap ol{ color:var(--tcb-skin-color-5);--tcb-applied-color:var$(--tcb-skin-color-5);font-family:Muli;--g-regular-weight:400;--g-bold-weight:800;font-weight:var(--g-regular-weight, normal);font-size:18px;margin-top:0px;margin-bottom:0px;padding-top:0px;padding-bottom:12px;padding-left:0px; }.tcb-style-wrap li:not([class*="menu"]){ color:rgb(42, 42, 42);--tcb-applied-color:rgb(42, 42, 42);font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);font-size:18px;line-height:1.4em;padding-bottom:16px;margin-bottom:0px;--tcb-typography-font-family:Barlow;--tcb-typography-color:rgb(42, 42, 42);--tve-applied-color:rgb(42, 42, 42); }.tcb-style-wrap blockquote{ color:var(--tcb-skin-color-5);--tcb-applied-color:var$(--tcb-skin-color-5);font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);font-size:18px;padding-top:0px;padding-bottom:0px;border-left:2px solid var(--tcb-skin-color-1);margin-top:0px;margin-bottom:24px;--tcb-typography-font-family:Barlow; }body, .tcb-plain-text{ color:var(--tcb-skin-color-5);--tcb-applied-color:var$(--tcb-skin-color-5);font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);font-size:18px;--tcb-typography-font-family:Barlow; }.tcb-style-wrap pre{ font-family:Barlow;--tcb-typography-font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal); } }@media (max-width: 1023px) { .tcb-style-wrap h1{ font-size:36px;padding-bottom:22px;margin-bottom:0px; }.tcb-style-wrap h2{ padding-bottom:22px;margin-bottom:0px;font-size:28px; }.tcb-style-wrap h3{ padding-bottom:22px;margin-bottom:0px;font-size:22px; }.tcb-style-wrap h4{ padding-bottom:22px;margin-bottom:0px; }.tcb-style-wrap h5{ padding-bottom:22px;margin-bottom:0px; }.tcb-style-wrap h6{ padding-bottom:22px;margin-bottom:0px; }.tcb-style-wrap p{ padding-bottom:22px;margin-bottom:0px;padding-top:0px;margin-top:0px; }.tcb-style-wrap ul:not([class*="menu"]), .tcb-style-wrap ol{ padding-top:0px;padding-bottom:4px; }.tcb-style-wrap li:not([class*="menu"]){ line-height:1.75em;--tcb-typography-line-height:1.75em;padding-bottom:14px;margin-bottom:0px; }.tcb-style-wrap blockquote{ margin-bottom:22px; } }@media (max-width: 767px) { .tcb-style-wrap h1{ font-size:28px;padding-bottom:20px;margin-bottom:0px; }.tcb-style-wrap h2{ font-size:24px;padding-bottom:20px;margin-bottom:0px; }.tcb-style-wrap h3{ font-size:22px;padding-bottom:20px;margin-bottom:0px; }.tcb-style-wrap h4{ font-size:20px;padding-bottom:20px;margin-bottom:0px; }.tcb-style-wrap h5{ padding-bottom:20px;margin-bottom:0px; }.tcb-style-wrap h6{ padding-bottom:20px;margin-bottom:0px; }.tcb-style-wrap p{ padding-bottom:20px;margin-bottom:0px;padding-top:0px;margin-top:0px;font-size:16px;--tcb-typography-font-size:16px; }.tcb-style-wrap ul:not([class*="menu"]), .tcb-style-wrap ol{ padding-left:0px;padding-bottom:4px;padding-top:0px; }.tcb-style-wrap li:not([class*="menu"]){ padding-bottom:10px;margin-bottom:0px;font-size:16px;--tcb-typography-font-size:16px; }.tcb-style-wrap blockquote{ margin-bottom:20px; } }</style><link href="wp-content/uploads/2025/12/OPTIONS-ADDICTION-RECOVERY-2.webp" rel="icon" sizes="32x32"/>
+.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+background-image: none !important;
+}
+@media screen and (max-height: 1024px) {
+.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+background-image: none !important;
+}
+}
+@media screen and (max-height: 640px) {
+.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+background-image: none !important;
+}
+}
+</style>
+<link data-perf-bundle="1" href="wp-content/cache/perf/css/b_5e0d29a2.css" rel="stylesheet" type="text/css"/><link data-perf-bundle="1" href="wp-content/cache/perf/css/b_ccc6a6ed.css" rel="stylesheet" type="text/css"/><link href="wp-content/uploads/2025/12/OPTIONS-ADDICTION-RECOVERY-2.webp" rel="icon" sizes="32x32"/>
 <link href="wp-content/uploads/2025/12/OPTIONS-ADDICTION-RECOVERY-2.webp" rel="icon" sizes="192x192"/>
 <link href="wp-content/uploads/2025/12/OPTIONS-ADDICTION-RECOVERY-2.webp" rel="apple-touch-icon"/>
 <meta content="wp-content/uploads/2025/12/OPTIONS-ADDICTION-RECOVERY-2.webp" name="msapplication-TileImage"/>
 <style id="wp-custom-css" type="text/css">
-			
+
 #testi button, input[type="button"], input[type="reset"], input[type="submit"] {
-    background: #ff7a14 !important;
-    color: #fff;
-   
+background: #ff7a14 !important;
+color: #fff;
+
 }
 
 
 
 
 @media (min-width: 300px) {
-    .tve-theme-2972 .top-section {
-        margin-top: 1px !important;
-    }
+.tve-theme-2972 .top-section {
+margin-top: 1px !important;
+}
 }
 
 #top-headerbaar{
-	margin-top: -125px !important;
+margin-top: -125px !important;
 }
-		</style>
+</style>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-58G8N9XX"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
 </script>
 </head>
 <body class="home wp-singular page-template page-template-elementor_header_footer page page-id-4735 wp-theme-thrive-theme ehf-header ehf-footer ehf-template-thrive-theme ehf-stylesheet-thrive-theme tve-theme-28 thrive-layout-19 thrive-no-prev-post-in-category thrive-no-next-post-in-category elementor-default elementor-template-full-width elementor-kit-4716 elementor-page elementor-page-4735">
@@ -538,21 +531,21 @@ fbq('track', 'PageView');
 <section class="opt-hero-section">
 <video class="opt-hero-video" loop="" muted="" playsinline="" poster="wp-content/uploads/2026/06/Options_Psychiatry_hero_poster.webp" preload="none" data-lazy-autoplay="1">
 <!-- <source
-                    src="assets-ext/res.cloudinary.com/de4kw1t2i/video/upload/v1767434040/25Ffaab8-Aab5-4B20-B6d1-69A01eb4a74e_r6oru8.mp4"
-                    type="video/mp4"> -->
+src="assets-ext/res.cloudinary.com/de4kw1t2i/video/upload/v1767434040/25Ffaab8-Aab5-4B20-B6d1-69A01eb4a74e_r6oru8.mp4"
+type="video/mp4"> -->
 <source src="wp-content/uploads/2026/06/Options_Psychiatry_hero_720.mp4" type="video/mp4" media="(min-width: 700px)" />
-                                <source src="wp-content/uploads/2026/06/Options_Psychiatry_hero_540.mp4" type="video/mp4" />
+<source src="wp-content/uploads/2026/06/Options_Psychiatry_hero_540.mp4" type="video/mp4" />
 </video><script>addEventListener("load",function(){setTimeout(function(){var v=document.querySelector("video[data-lazy-autoplay]");if(v&&!matchMedia("(prefers-reduced-motion: reduce)").matches){var p=v.play();if(p&&p.catch)p.catch(function(){})}},600)})</script>
 <div class="opt-hero-overlay"></div>
 <!-- <div class="opt-hero-content">
-                <h1 class="opt-hero-title">Find Your Light Again</h1>
-                <p class="opt-hero-subtitle">Break free from the weight of depression with advanced, drug-free TMS therapy.
-                </p>
-                <div class="opt-hero-buttons">
-                    <a href="https://www.optionspa.com/contact" class="opt-btn opt-btn-contact-orange">Start Your Journey Today</a>
-                    <a href="tel:6107416567" class="opt-btn opt-btn-hero-secondary">Call (610) 741-6567</a>
-                </div>
-            </div> -->
+<h1 class="opt-hero-title">Find Your Light Again</h1>
+<p class="opt-hero-subtitle">Break free from the weight of depression with advanced, drug-free TMS therapy.
+</p>
+<div class="opt-hero-buttons">
+<a href="https://www.optionspa.com/contact" class="opt-btn opt-btn-contact-orange">Start Your Journey Today</a>
+<a href="tel:6107416567" class="opt-btn opt-btn-hero-secondary">Call (610) 741-6567</a>
+</div>
+</div> -->
 </section>
 <section class="opt-cta-contact-strip">
 <div class="opt-container">
@@ -560,11 +553,11 @@ fbq('track', 'PageView');
 <div class="opt-cta-contact-text">
 <h3>Could TMS Therapy Help You?</h3>
 <p>Take our quick 2-minute quiz to find out if TMS therapy could be the key to your mental
-                            wellness journey.</p>
+wellness journey.</p>
 </div>
 <div class="cta-contact-action">
 <a class="opt-btn opt-btn-contact-orange" href="tms-quiz">Take TMS
-                            Quiz</a>
+Quiz</a>
 </div>
 </div>
 </div>
@@ -577,11 +570,11 @@ fbq('track', 'PageView');
 <span class="opt-section-label">Innovative Brain Stimulation</span>
 <h1 style="font-size: 40px;">Trusted Psychiatrists in Pennsylvania</h1>
 <p class="opt-intro-text">Standard treatments often focus on managing symptoms, but at our clinic in Reading, PA, our trusted psychiatrists take a more advanced approach. <a href="tms-therapy-reading" style="color: blue;">TMS therapy</a> goes
-                            further
-                            by
-                            physically stimulating the mood-regulating circuits in your brain. Through neuroplasticity,
-                            we help your brain relearn healthy activity patterns, providing lasting relief where
-                            medication couldn't.</p>
+further
+by
+physically stimulating the mood-regulating circuits in your brain. Through neuroplasticity,
+we help your brain relearn healthy activity patterns, providing lasting relief where
+medication couldn't.</p>
 <div class="opt-doctor-credentials">
 <div class="opt-credential-badge opt-orange">
 <div class="opt-credential-text">
@@ -593,16 +586,16 @@ fbq('track', 'PageView');
 <div class="opt-credential-text">
 <strong>Precision Pulsing</strong>
 <p>Uses gentle magnetic pulses to reach the specific areas responsible for mood
-                                        regulation.</p>
+regulation.</p>
 </div>
 </div>
 </div>
 <a class="opt-btn opt-btn-primary" href="contact">Start Your
-                            Transformation</a>
+Transformation</a>
 </div>
 <div class="opt-tms-intro-stats">
 <div class="opt-tms-image-container">
-<img height="800" width="1200" alt="TMS Therapy Session" class="opt-tms-main-image" decoding="async" src="wp-content/uploads/2026/06/neurocare-tms-person-photo_mt2k5v.webp"/>
+<img loading="lazy" height="800" width="1200" alt="TMS Therapy Session" class="opt-tms-main-image" decoding="async" src="wp-content/uploads/2026/06/neurocare-tms-person-photo_mt2k5v.webp"/>
 <div class="opt-stats-boxes-row">
 <div class="opt-small-stat-box">
 <span class="opt-stat-num">10+</span>
@@ -638,11 +631,11 @@ fbq('track', 'PageView');
 <div class="opt-services-collage">
 <!-- Depression -->
 <div class="opt-service-item opt-big">
-<img alt="Depression Treatment" decoding="async" src="wp-content/uploads/2026/06/depressed_vbewsi.webp"/>
+<img loading="lazy" alt="Depression Treatment" decoding="async" src="wp-content/uploads/2026/06/depressed_vbewsi.webp"/>
 <div class="opt-service-overlay">
 <h3>Depression</h3>
 <p>Comprehensive treatment for major depressive disorder and treatment-resistant depression
-                                using evidence-based therapies.</p>
+using evidence-based therapies.</p>
 <a class="opt-service-link" href="depression">Learn More <i class="fa fa-arrow-right"></i></a>
 </div>
 </div>
@@ -688,7 +681,7 @@ fbq('track', 'PageView');
 <div class="opt-service-overlay">
 <h3>ADHD</h3>
 <p>Professional diagnosis and treatment for attention-deficit hyperactivity disorder in
-                                adults.</p>
+adults.</p>
 <a class="opt-service-link" href="adhd">Learn More <i class="fa fa-arrow-right"></i></a>
 </div>
 </div>
@@ -707,40 +700,40 @@ fbq('track', 'PageView');
 <div class="opt-process-card">
 <div class="opt-process-card-content">
 <div class="step-number" style="color: #FF7A15; font-size: 3rem; font-weight: 800; line-height: 1; margin-bottom: 16px;">
-                                01</div>
+01</div>
 <h3>Consultation &amp; Diagnosis</h3>
 <p>Meet with Dr. Crawford for a comprehensive evaluation to discuss your symptoms, medical
-                                history, and determine if TMS therapy is right for you.</p>
+history, and determine if TMS therapy is right for you.</p>
 </div>
 </div>
 <!-- Step 2 -->
 <div class="opt-process-card">
 <div class="opt-process-card-content">
 <div class="step-number" style="color: #FF7A15; font-size: 3rem; font-weight: 800; line-height: 1; margin-bottom: 16px;">
-                                02</div>
+02</div>
 <h3>Treatment Planning</h3>
 <p>Our team creates a personalized treatment plan and works with your insurance provider to
-                                obtain pre-authorization and verify coverage.</p>
+obtain pre-authorization and verify coverage.</p>
 </div>
 </div>
 <!-- Step 3 -->
 <div class="opt-process-card">
 <div class="opt-process-card-content">
 <div class="step-number" style="color: #FF7A15; font-size: 3rem; font-weight: 800; line-height: 1; margin-bottom: 16px;">
-                                03</div>
+03</div>
 <h3>Treatment Delivery</h3>
 <p>Receive comfortable 20-30 minute TMS sessions, 5 days a week for 4-6 weeks. No
-                                downtime return to your daily activities immediately.</p>
+downtime return to your daily activities immediately.</p>
 </div>
 </div>
 <!-- Step 4 -->
 <div class="opt-process-card">
 <div class="opt-process-card-content">
 <div class="step-number" style="color: #FF7A15; font-size: 3rem; font-weight: 800; line-height: 1; margin-bottom: 16px;">
-                                04</div>
+04</div>
 <h3>Follow-up Care</h3>
 <p>Regular monitoring and ongoing support to track your progress, ensure optimal results,
-                                and maintain your mental wellness long-term.</p>
+and maintain your mental wellness long-term.</p>
 </div>
 </div>
 </div>
@@ -761,7 +754,7 @@ fbq('track', 'PageView');
 </div>
 <div class="opt-cta-button-wrapper">
 <a class="opt-btn opt-btn-cta-appointment" href="contact">Schedule An
-                            Appointment</a>
+Appointment</a>
 </div>
 </div>
 </div>
@@ -780,23 +773,23 @@ fbq('track', 'PageView');
 <p class="opt-doctor-subtitle">Chief Medical Officer &amp; Founder</p>
 <div class="opt-doctor-badges-row">
 <span class="opt-doc-badge opt-doc-badge-orange"><i class="fas fa-brain"></i> TMS
-                                Specialist</span>
+Specialist</span>
 <span class="opt-doc-badge opt-doc-badge-green"><i class="fas fa-leaf"></i> Integrative
-                                Medicine</span>
+Medicine</span>
 <span class="opt-doc-badge opt-doc-badge-blue"><i class="fas fa-history"></i> 10+ Years
-                                Experience</span>
+Experience</span>
 </div>
 <p class="opt-doctor-bio">Dr. Crawford is a compassionate, Chief Medical Officer &amp; Founder
-                            with
-                            over 10 years of experience treating complex mental health conditions. She founded Options
-                            Psychiatry to provide a judgment-free, supportive environment where patients feel truly
-                            heard and valued.</p>
+with
+over 10 years of experience treating complex mental health conditions. She founded Options
+Psychiatry to provide a judgment-free, supportive environment where patients feel truly
+heard and valued.</p>
 <p class="opt-doctor-bio">Specializing in <a href="tms-therapy-reading" style="color: blue;">TMS Therapy</a>, <a href="medication-management-options" style="color: blue;">medication management</a>, and addiction
-                            psychiatry, Dr. Crawford combines evidence-based medicine with a personalized approach to
-                            help each patient find their unique path to recovery.</p>
+psychiatry, Dr. Crawford combines evidence-based medicine with a personalized approach to
+help each patient find their unique path to recovery.</p>
 <div class="opt-doctor-actions">
 <a class="opt-btn opt-btn-primary" href="contact">Schedule A
-                                Consultation</a>
+Consultation</a>
 </div>
 </div>
 </div>
@@ -809,7 +802,7 @@ fbq('track', 'PageView');
 <span class="opt-section-label">Celebrating Excellence</span>
 <h2>Options Psychiatry Grand Opening</h2>
 <p>Experience our state-of-the-art facility and witness the beginning of a new era in mental health
-                        care</p>
+care</p>
 </div>
 <!-- First Row: 2 YouTube Videos -->
 <div class="opt-grand-opening-videos">
@@ -912,320 +905,14 @@ fbq('track', 'PageView');
 <button class="opt-lightbox-prev" onclick="changeSlide(-1)">
 <i class="fa fa-chevron-left"></i>
 </button>
-<img alt="Gallery Image" decoding="async" id="lightboxImage" src=""/>
+<img loading="lazy" alt="Gallery Image" decoding="async" id="lightboxImage" src=""/>
 <button class="opt-lightbox-next" onclick="changeSlide(1)">
 <i class="fa fa-chevron-right"></i>
 </button>
 </div>
 <div class="opt-lightbox-caption" id="lightboxCaption"></div>
 </div>
-<style>
-            .opt-iot-testimonials-wrapper * {
-                margin: 0;
-                padding: 0;
-                box-sizing: border-box;
-            }
-
-            .opt-iot-testimonials-wrapper {
-                background-color: #FAFBFC;
-                padding: 40px 20px;
-            }
-
-            .opt-iot-testimonials-section {
-                max-width: 1200px;
-                margin: 0 auto;
-            }
-
-            .opt-iot-section-header {
-                display: flex;
-                justify-content: space-between;
-                align-items: center;
-                margin-bottom: 30px;
-            }
-
-            .opt-iot-section-header h2 {
-                font-size: 2.5rem;
-                color: #0F2C3A;
-            }
-
-            .opt-iot-section-header h2 span {
-                color: #FF7A15;
-            }
-
-            .opt-iot-section-header p {
-                color: #5A6B7C;
-                margin-top: 8px;
-            }
-
-            .opt-iot-view-all-btn {
-                display: inline-flex;
-                align-items: center;
-                gap: 8px;
-                color: #FF7A15;
-                font-weight: 600;
-                text-decoration: none;
-                transition: color 0.3s;
-            }
-
-            .opt-iot-view-all-btn:hover {
-                color: #0F2C3A;
-            }
-
-            .opt-iot-content-grid {
-                display: grid;
-                grid-template-columns: 2fr 1fr;
-                gap: 24px;
-            }
-
-            .opt-iot-main-video {
-                background: white;
-                border-radius: 16px;
-                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-                overflow: hidden;
-            }
-
-            .opt-iot-video-container {
-                position: relative;
-                padding-bottom: 56.25%;
-                height: 0;
-                background: #000;
-            }
-
-            .opt-iot-video-container iframe {
-                position: absolute;
-                top: 0;
-                left: 0;
-                width: 100%;
-                height: 100%;
-                border: none;
-            }
-
-            .opt-iot-main-thumbnail {
-                position: absolute;
-                top: 0;
-                left: 0;
-                width: 100%;
-                height: 100%;
-                cursor: pointer;
-                transition: transform 0.3s ease;
-                z-index: 5;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                background: #000;
-            }
-
-            .opt-iot-main-thumbnail img {
-                width: 100%;
-                height: 100%;
-                object-fit: cover;
-                transition: filter 0.3s ease;
-            }
-
-            .opt-iot-main-thumbnail:hover img {
-                filter: brightness(0.8);
-            }
-
-            .opt-iot-main-play-btn {
-                position: absolute;
-                width: 80px;
-                height: 80px;
-                background: rgba(255, 122, 21, 0.95);
-                border-radius: 50%;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
-                transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-                z-index: 6;
-            }
-
-            .opt-iot-main-thumbnail:hover .opt-iot-main-play-btn {
-                transform: scale(1.1);
-                background: #FF7A15;
-            }
-
-            .opt-iot-main-play-icon {
-                width: 0;
-                height: 0;
-                border-left: 20px solid white;
-                border-top: 13px solid transparent;
-                border-bottom: 13px solid transparent;
-                margin-left: 5px;
-            }
-
-            .opt-iot-video-info {
-                padding: 24px;
-            }
-
-            .opt-iot-video-info h3 {
-                font-size: 1.25rem;
-                color: #0F2C3A;
-                margin-bottom: 12px;
-            }
-
-            .opt-iot-video-meta {
-                display: flex;
-                align-items: center;
-                gap: 16px;
-                font-size: 0.875rem;
-                color: #5A6B7C;
-            }
-
-            .opt-iot-video-duration {
-                display: flex;
-                align-items: center;
-                gap: 4px;
-            }
-
-            .opt-iot-video-hospital {
-                color: #FF7A15;
-                font-weight: 600;
-            }
-
-            .opt-iot-video-list {
-                background: white;
-                border-radius: 16px;
-                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-                padding: 16px;
-                max-height: 600px;
-                overflow-y: auto;
-            }
-
-            .opt-iot-video-list::-webkit-scrollbar {
-                width: 8px;
-            }
-
-            .opt-iot-video-list::-webkit-scrollbar-track {
-                background: #f1f1f1;
-                border-radius: 4px;
-            }
-
-            .opt-iot-video-list::-webkit-scrollbar-thumb {
-                background: #FF7A15;
-                border-radius: 4px;
-            }
-
-            .opt-iot-video-item {
-                display: flex;
-                gap: 20px;
-                padding: 12px;
-                border-radius: 12px;
-                cursor: pointer;
-                transition: all 0.3s;
-                margin-bottom: 12px;
-            }
-
-            .opt-iot-video-item:hover {
-                background: #f9f9f9;
-                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-            }
-
-            .opt-iot-video-item.opt-iot-active {
-                background: #FFF5EC;
-                border: 2px solid #FF7A15;
-            }
-
-            .opt-iot-video-thumbnail {
-                position: relative;
-                width: 120px;
-                height: 68px;
-                border-radius: 8px;
-                overflow: hidden;
-                flex-shrink: 0;
-            }
-
-            .opt-iot-video-thumbnail img {
-                width: 100%;
-                height: 100%;
-                object-fit: cover;
-            }
-
-            .opt-iot-thumbnail-overlay {
-                position: absolute;
-                top: 0;
-                left: 0;
-                right: 0;
-                bottom: 0;
-                background: rgba(0, 0, 0, 0.3);
-                display: flex;
-                align-items: center;
-                justify-content: center;
-            }
-
-            .opt-iot-play-icon {
-                width: 32px;
-                height: 32px;
-                background: rgba(255, 255, 255, 0.9);
-                border-radius: 50%;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-            }
-
-            .opt-iot-play-icon::after {
-                content: '';
-                width: 0;
-                height: 0;
-                border-left: 8px solid #FF7A15;
-                border-top: 5px solid transparent;
-                border-bottom: 5px solid transparent;
-                margin-left: 2px;
-            }
-
-            .opt-iot-duration-badge {
-                position: absolute;
-                bottom: 6px;
-                right: 6px;
-                background: rgba(0, 0, 0, 0.8);
-                color: white;
-                padding: 2px 6px;
-                border-radius: 4px;
-                font-size: 0.75rem;
-                font-weight: 600;
-            }
-
-            .opt-iot-video-details {
-                flex: 1;
-                min-width: 0;
-            }
-
-            .opt-iot-video-number {
-                color: #999;
-                font-size: 1.25rem;
-                font-weight: 700;
-                margin-bottom: 4px;
-            }
-
-            .opt-iot-video-item.opt-iot-active .opt-iot-video-number {
-                color: #FF7A15;
-            }
-
-            .opt-iot-video-title {
-                font-size: 0.875rem;
-                color: #333;
-                font-weight: 600;
-                line-height: 1.4;
-                margin-bottom: 4px;
-            }
-
-            .opt-iot-video-source {
-                font-size: 0.75rem;
-                color: #666;
-            }
-
-            @media (max-width: 1024px) {
-                .opt-iot-content-grid {
-                    grid-template-columns: 1fr;
-                }
-            }
-
-            @media (max-width: 768px) {
-                .opt-iot-section-header h2 {
-                    font-size: 2rem;
-                }
-            }
-        </style>
+<link data-perf-bundle="1" href="wp-content/cache/perf/css/b_736bc27d.css" rel="stylesheet" type="text/css"/>
 <div class="opt-iot-testimonials-wrapper">
 <section class="opt-iot-testimonials-section">
 <div class="opt-iot-section-header">
@@ -1248,7 +935,7 @@ fbq('track', 'PageView');
 </div>
 <div class="opt-iot-video-info">
 <h3 id="iotMainVideoTitle">Dr. Cyntrell Crawford's Addiction Master Class in Acapulco,
-                                Mexico. Discuss on Addiction and Recovery</h3>
+Mexico. Discuss on Addiction and Recovery</h3>
 <div class="opt-iot-video-meta">
 <span class="opt-iot-video-duration">â±ï¸ <span id="iotMainVideoDuration">23:52</span></span>
 </div>
@@ -1259,103 +946,103 @@ fbq('track', 'PageView');
 </section>
 </div>
 <script>
-            (function () {
-                const iotTestimonials = [
-                    {
-                        id: 1,
-                        title: "Dr. Cyntrell Crawford's Addiction Master Class in Acapulco, Mexico. Discuss on Addiction and Recovery",
-                        duration: "23:52",
-                        videoId: "T0BVvr9W_68",
-                        thumbnail: "assets-ext/img.youtube.com/vi/T0BVvr9W_68/mqdefault.jpg"
-                    },
-                    {
-                        id: 2,
-                        title: "Dr. Cyntrell Crawford on WFLA Bloom TV discussion on Breaking Bad Habits",
-                        duration: "5:08",
-                        videoId: "X0yDwXrwXwY",
-                        thumbnail: "assets-ext/img.youtube.com/vi/X0yDwXrwXwY/mqdefault.jpg"
-                    },
-                    {
-                        id: 3,
-                        title: "Dr. Cyntrell Crawford discussion with Nigel Farage at LSE about addiction and recovery in UK",
-                        duration: "0:56",
-                        videoId: "kOAdXPm7YMI",
-                        thumbnail: "assets-ext/img.youtube.com/vi/kOAdXPm7YMI/mqdefault.jpg"
-                    },
-                    {
-                        id: 4,
-                        title: "Dr. Cyntrell Crawford discussion with Dog the Bounty Hunter while playing pool about the impact of family in recovery",
-                        duration: "1:32",
-                        videoId: "CV_7_HlqtrY",
-                        thumbnail: "assets-ext/img.youtube.com/vi/CV_7_HlqtrY/mqdefault.jpg"
-                    },
-                    {
-                        id: 5,
-                        title: "Dr Cyntrell Crawford discussion with Dr. Oz about Addiction and Mental Health Treatment in US particularly in Pennsylvania",
-                        duration: "1:33",
-                        videoId: "CNpNLsoMU3w",
-                        thumbnail: "assets-ext/img.youtube.com/vi/CNpNLsoMU3w/mqdefault.jpg"
-                    },
-                    {
-                        id: 6,
-                        title: "Mrs. Sunita D. | Arthritis Pain Relief Story Dr Cyntrell Crawford, MD at Temple University",
-                        duration: "5:33",
-                        videoId: "YmhMBlXU8wY",
-                        thumbnail: "assets-ext/img.youtube.com/vi/YmhMBlXU8wY/mqdefault.jpg"
-                    }
-                ];
+(function () {
+const iotTestimonials = [
+{
+id: 1,
+title: "Dr. Cyntrell Crawford's Addiction Master Class in Acapulco, Mexico. Discuss on Addiction and Recovery",
+duration: "23:52",
+videoId: "T0BVvr9W_68",
+thumbnail: "assets-ext/img.youtube.com/vi/T0BVvr9W_68/mqdefault.jpg"
+},
+{
+id: 2,
+title: "Dr. Cyntrell Crawford on WFLA Bloom TV discussion on Breaking Bad Habits",
+duration: "5:08",
+videoId: "X0yDwXrwXwY",
+thumbnail: "assets-ext/img.youtube.com/vi/X0yDwXrwXwY/mqdefault.jpg"
+},
+{
+id: 3,
+title: "Dr. Cyntrell Crawford discussion with Nigel Farage at LSE about addiction and recovery in UK",
+duration: "0:56",
+videoId: "kOAdXPm7YMI",
+thumbnail: "assets-ext/img.youtube.com/vi/kOAdXPm7YMI/mqdefault.jpg"
+},
+{
+id: 4,
+title: "Dr. Cyntrell Crawford discussion with Dog the Bounty Hunter while playing pool about the impact of family in recovery",
+duration: "1:32",
+videoId: "CV_7_HlqtrY",
+thumbnail: "assets-ext/img.youtube.com/vi/CV_7_HlqtrY/mqdefault.jpg"
+},
+{
+id: 5,
+title: "Dr Cyntrell Crawford discussion with Dr. Oz about Addiction and Mental Health Treatment in US particularly in Pennsylvania",
+duration: "1:33",
+videoId: "CNpNLsoMU3w",
+thumbnail: "assets-ext/img.youtube.com/vi/CNpNLsoMU3w/mqdefault.jpg"
+},
+{
+id: 6,
+title: "Mrs. Sunita D. | Arthritis Pain Relief Story Dr Cyntrell Crawford, MD at Temple University",
+duration: "5:33",
+videoId: "YmhMBlXU8wY",
+thumbnail: "assets-ext/img.youtube.com/vi/YmhMBlXU8wY/mqdefault.jpg"
+}
+];
 
-                let iotActiveVideoId = 1;
+let iotActiveVideoId = 1;
 
-                function iotRenderVideoList() {
-                    const container = document.getElementById('iotVideoList');
-                    container.innerHTML = iotTestimonials.map((video, index) => `
-                    <div class="opt-iot-video-item ${video.id === iotActiveVideoId ? 'iot-active' : ''}" onclick="iotLoadVideo(${video.id})">
-                        <div class="opt-iot-video-thumbnail">
-                            <img loading="lazy" decoding="async" src="${video.thumbnail}" alt="${video.title}">
-                            <div class="opt-iot-thumbnail-overlay">
-                                <div class="opt-iot-play-icon"></div>
-                            </div>
-                            <span class="opt-iot-duration-badge">${video.duration}</span>
-                        </div>
-                        <div class="opt-iot-video-details">                           
-                            <div class="opt-iot-video-title">${video.title}</div>                           
-                        </div>
-                    </div>
-                `).join('');
-                }
+function iotRenderVideoList() {
+const container = document.getElementById('iotVideoList');
+container.innerHTML = iotTestimonials.map((video, index) => `
+<div class="opt-iot-video-item ${video.id === iotActiveVideoId ? 'iot-active' : ''}" onclick="iotLoadVideo(${video.id})">
+<div class="opt-iot-video-thumbnail">
+<img loading="lazy" decoding="async" src="${video.thumbnail}" alt="${video.title}">
+<div class="opt-iot-thumbnail-overlay">
+<div class="opt-iot-play-icon"></div>
+</div>
+<span class="opt-iot-duration-badge">${video.duration}</span>
+</div>
+<div class="opt-iot-video-details">
+<div class="opt-iot-video-title">${video.title}</div>
+</div>
+</div>
+`).join('');
+}
 
-                window.iotLoadVideo = function (videoId) {
-                    const video = iotTestimonials.find(v => v.id === videoId);
-                    if (!video) return;
+window.iotLoadVideo = function (videoId) {
+const video = iotTestimonials.find(v => v.id === videoId);
+if (!video) return;
 
-                    iotActiveVideoId = videoId;
+iotActiveVideoId = videoId;
 
-                    const mainThumbnail = document.getElementById('iotMainThumbnail');
-                    const mainThumbnailImg = document.getElementById('iotMainThumbnailImg');
-                    const videoPlayer = document.getElementById('iotMainVideoPlayer');
+const mainThumbnail = document.getElementById('iotMainThumbnail');
+const mainThumbnailImg = document.getElementById('iotMainThumbnailImg');
+const videoPlayer = document.getElementById('iotMainVideoPlayer');
 
-                    // Reset to show thumbnail and update sources
-                    mainThumbnail.style.display = 'flex';
-                    mainThumbnailImg.src = `https://img.youtube.com/vi/${video.videoId}/hqdefault.jpg`;
-                    videoPlayer.src = `https://www.youtube.com/embed/${video.videoId}?rel=0&modestbranding=1`;
+// Reset to show thumbnail and update sources
+mainThumbnail.style.display = 'flex';
+mainThumbnailImg.src = `https://img.youtube.com/vi/${video.videoId}/hqdefault.jpg`;
+videoPlayer.src = `https://www.youtube.com/embed/${video.videoId}?rel=0&modestbranding=1`;
 
-                    document.getElementById('iotMainVideoTitle').textContent = video.title;
-                    document.getElementById('iotMainVideoDuration').textContent = video.duration;
-                    iotRenderVideoList();
-                };
+document.getElementById('iotMainVideoTitle').textContent = video.title;
+document.getElementById('iotMainVideoDuration').textContent = video.duration;
+iotRenderVideoList();
+};
 
-                // Add play listener to main thumbnail
-                document.getElementById('iotMainThumbnail').addEventListener('click', function () {
-                    const video = iotTestimonials.find(v => v.id === iotActiveVideoId);
-                    const videoPlayer = document.getElementById('iotMainVideoPlayer');
-                    this.style.display = 'none';
-                    videoPlayer.src = `https://www.youtube.com/embed/${video.videoId}?rel=0&modestbranding=1&autoplay=1`;
-                });
+// Add play listener to main thumbnail
+document.getElementById('iotMainThumbnail').addEventListener('click', function () {
+const video = iotTestimonials.find(v => v.id === iotActiveVideoId);
+const videoPlayer = document.getElementById('iotMainVideoPlayer');
+this.style.display = 'none';
+videoPlayer.src = `https://www.youtube.com/embed/${video.videoId}?rel=0&modestbranding=1&autoplay=1`;
+});
 
-                iotRenderVideoList();
-            })();
-        </script>
+iotRenderVideoList();
+})();
+</script>
 <!-- Section 5: Why Choose Options Psychiatry -->
 <section class="opt-section-why-choose" id="why-choose" style="background-color: linear-gradient(135deg, rgb(255, 245, 238) 0%, rgb(255, 223, 204) 100%) !important;">
 <div class="opt-container">
@@ -1363,7 +1050,7 @@ fbq('track', 'PageView');
 <span class="opt-section-label">The Options Psychiatry Difference</span>
 <h2>Why Choose Options for TMS?</h2>
 <p>Choosing the right provider is crucial. We combine clinical expertise with compassionate care to
-                        ensure the best possible outcomes.</p>
+ensure the best possible outcomes.</p>
 </div>
 <div class="opt-why-choose-grid">
 <!--<div class="opt-why-card">-->
@@ -1374,36 +1061,36 @@ fbq('track', 'PageView');
 <div class="opt-why-card">
 <h3>FDA-Cleared TMS Technology</h3>
 <p>We use the latest medical-grade TMS systems, a leading advancement in non-invasive depression
-                            treatment, renowned for precision and safety.</p>
+treatment, renowned for precision and safety.</p>
 </div>
 <div class="opt-why-card">
 <h3>Holistic Treatment Plans</h3>
 <p>We don't just treat the brain; we treat the person. We integrate TMS with psychotherapy and
-                            medication management for comprehensive healing.</p>
+medication management for comprehensive healing.</p>
 </div>
 <div class="opt-why-card">
 <h3>Comfortable, Spa-Like Care</h3>
 <p>Our treatment rooms are designed for relaxation. Enjoy a comfortable recliner and calming
-                            atmosphere during your 20-minute sessions.</p>
+atmosphere during your 20-minute sessions.</p>
 </div>
 <div class="opt-why-card">
 <h3>Dedicated Insurance Support</h3>
 <p>Navigating coverage can be stressful. Our dedicated coordinators handle all prior
-                            authorizations and claims with your insurance provider.</p>
+authorizations and claims with your insurance provider.</p>
 </div>
 <div class="opt-why-card">
 <h3>Proven Clinical Outcomes</h3>
 <p>We track your progress with validated clinical scales. Our remission rates consistently meet
-                            or exceed national benchmarks for success.</p>
+or exceed national benchmarks for success.</p>
 </div>
 </div>
 </div>
 </section>
 <style>
-            .opt-insurance-logo-item img{
-                height: 40px !important;
-            }
-        </style>
+.opt-insurance-logo-item img{
+height: 40px !important;
+}
+</style>
 <!-- Insurance Providers Section -->
 <section class="opt-section-insurance">
 <div class="opt-container">
@@ -1412,28 +1099,28 @@ fbq('track', 'PageView');
 </div>
 <div class="opt-insurance-logos">
 <div class="opt-insurance-logo-item">
-<img height="60" width="235" alt="Insurance Provider" decoding="async" src="wp-content/uploads/2026/06/capital-blue-cross-logo.png"/>
+<img loading="lazy" height="60" width="235" alt="Insurance Provider" decoding="async" src="wp-content/uploads/2026/06/capital-blue-cross-logo.png"/>
 </div>
 <div class="opt-insurance-logo-item">
-<img height="38" width="180" alt="Insurance Provider" decoding="async" src="wp-content/uploads/2026/06/wellcarelogo180.png"/>
+<img loading="lazy" height="38" width="180" alt="Insurance Provider" decoding="async" src="wp-content/uploads/2026/06/wellcarelogo180.png"/>
 </div>
 <div class="opt-insurance-logo-item">
-<img height="80" width="80" alt="Insurance Provider" decoding="async" src="wp-content/uploads/2026/06/AmbetterHealth-PrimaryLogox80.png"/>
+<img loading="lazy" height="80" width="80" alt="Insurance Provider" decoding="async" src="wp-content/uploads/2026/06/AmbetterHealth-PrimaryLogox80.png"/>
 </div>
 <div class="opt-insurance-logo-item">
-<img height="164" width="800" alt="UPMC" decoding="async" src="wp-content/uploads/2026/06/Humana_Logo_1.png"/>
+<img loading="lazy" height="164" width="800" alt="UPMC" decoding="async" src="wp-content/uploads/2026/06/Humana_Logo_1.png"/>
 </div>
 <div class="opt-insurance-logo-item">
-<img height="475" width="2400" alt="Highmark" decoding="async" src="wp-content/uploads/2026/06/Aetna_logo_reg_rgb_vio.png"/>
+<img loading="lazy" height="475" width="2400" alt="Highmark" decoding="async" src="wp-content/uploads/2026/06/Aetna_logo_reg_rgb_vio.png"/>
 </div>
 <div class="opt-insurance-logo-item">
 <img loading="lazy" height="278" width="1011" alt="UPMC" decoding="async" src="wp-content/uploads/2026/06/CCBH-Berks.png"/>
 </div>
 <div class="opt-insurance-logo-item">
-<img height="184" width="722" alt="Aetna" decoding="async" src="wp-content/uploads/2026/06/amerihealth-consd-logo.jpg"/>
+<img loading="lazy" height="184" width="722" alt="Aetna" decoding="async" src="wp-content/uploads/2026/06/amerihealth-consd-logo.jpg"/>
 </div>
 <div class="opt-insurance-logo-item">
-<img height="361" width="2560" alt="UPMC" decoding="async" src="wp-content/uploads/2026/06/Medicare.gov_Logo-scaled.png"/>
+<img loading="lazy" height="361" width="2560" alt="UPMC" decoding="async" src="wp-content/uploads/2026/06/Medicare.gov_Logo-scaled.png"/>
 </div>
 <div class="opt-insurance-logo-item">
 <img loading="lazy" height="85" width="371" alt="Aetna" decoding="async" src="wp-content/uploads/2026/06/HMTC-color.png"/>
@@ -1442,7 +1129,7 @@ fbq('track', 'PageView');
 <img loading="lazy" height="152" width="1200" alt="Insurance Provider" decoding="async" src="wp-content/uploads/2026/06/Img-IBC_PMS_Blue.png"/>
 </div>
 <div class="opt-insurance-logo-item">
-<img height="221" width="266" alt="UPMC" decoding="async" src="wp-content/uploads/2026/06/UMPC-Logo.jpeg"/>
+<img loading="lazy" height="221" width="266" alt="UPMC" decoding="async" src="wp-content/uploads/2026/06/UMPC-Logo.jpeg"/>
 </div>
 <div class="opt-insurance-logo-item">
 <img loading="lazy" height="44" width="201" alt="Insurance Provider" decoding="async" src="wp-content/uploads/2026/06/united.png"/>
@@ -1474,9 +1161,9 @@ fbq('track', 'PageView');
 <div class="opt-relax-cta-content">
 <h2>Take the First Step Toward a Better Tomorrow</h2>
 <p>You don't have to face depression alone. Our compassionate team is here to help you
-                        find relief
-                        and
-                        reclaim your life.</p>
+find relief
+and
+reclaim your life.</p>
 <div class="opt-cta-buttons">
 <a class="opt-btn opt-btn-primary opt-btn-large" href="contact">Schedule A Consultation</a>
 <a class="opt-btn opt-btn-glass opt-btn-large" href="tel:6107416567">Call (610) 741-6567</a>
@@ -1539,7 +1226,7 @@ Victoria Brown</h4>
 </div>
 </div>
 <p class="opt-testimonial-text">"Working with Dr. Crawford is like speaking with a knowledgeable friend. She was able to help me get over my fears of speaking to a Doctor and get to the bottom of my concerns which got me a solid diagnosis. I am a better me!
-                                    </p>
+</p>
 </div>
 </div>
 <!-- Testimonial 4 -->
@@ -1576,8 +1263,8 @@ Victoria Brown</h4>
 <div class="opt-contact-info-wrapper">
 <h2>Get in Touch</h2>
 <p class="opt-contact-subtitle">Ready to take the next step? Fill out the form or give
-                            us a call.
-                            We're here to help.</p>
+us a call.
+We're here to help.</p>
 <div class="opt-contact-info-items">
 <div class="opt-contact-info-item">
 <div class="opt-contact-icon"><i class="fa fa-map-marker"></i></div>
@@ -1631,7 +1318,7 @@ Victoria Brown</h4>
 </div>
 <button class="opt-btn opt-btn-submit" type="submit">Send Message</button>
 <p class="opt-form-helper-text">Our team will contact you within 1 business day to
-                                discuss next steps.</p>
+discuss next steps.</p>
 </form>
 </div>
 </div>
@@ -1684,15 +1371,15 @@ Victoria Brown</h4>
 </button>
 <div class="opt-faq-answer">
 <p>TMS is generally well-tolerated. Most patients experience only mild
-                                discomfort during the
-                                session, such as a tapping sensation on the scalp. The most common side
-                                effect is a mild
-                                headache or scalp discomfort, which typically improves after the first few
-                                sessions.
-                                Unlike
-                                medications, TMS has no systemic side effects like weight gain, sexual
-                                dysfunction, or
-                                drowsiness.</p>
+discomfort during the
+session, such as a tapping sensation on the scalp. The most common side
+effect is a mild
+headache or scalp discomfort, which typically improves after the first few
+sessions.
+Unlike
+medications, TMS has no systemic side effects like weight gain, sexual
+dysfunction, or
+drowsiness.</p>
 </div>
 </div>
 <div class="opt-faq-item">
@@ -1702,7 +1389,7 @@ Victoria Brown</h4>
 </button>
 <div class="opt-faq-answer">
 <p>Options Psychiatry provides comprehensive <a href="./" style="color: blue;">mental health services in Reading, PA</a>, including psychiatric evaluations, medication management, and advanced TMS therapy. Dr. Crawford focuses on individualized treatment to help patients improve their mental well-being and daily functioning.
-                            </p>
+</p>
 </div>
 </div>
 <div class="opt-faq-item">
@@ -1720,13 +1407,13 @@ Victoria Brown</h4>
 <!-- Footer -->
 </main>
 <script>
-        // Close mobile menu when clicking outside
-        document.addEventListener('click', (e) => {
-            const navMenu = document.querySelector('.nav-menu');
-            if (navMenu && !e.target.closest('.header')) {
-                navMenu.classList.remove('active');
-            }
-        });
+// Close mobile menu when clicking outside
+document.addEventListener('click', (e) => {
+const navMenu = document.querySelector('.nav-menu');
+if (navMenu && !e.target.closest('.header')) {
+navMenu.classList.remove('active');
+}
+});
 
 
 
@@ -1738,105 +1425,105 @@ Victoria Brown</h4>
 
 
 
-        // Gallery Lightbox Functionality
-        const galleryImages = [
-            { src: 'wp-content/uploads/2026/06/machine-1_yubnw6.webp', alt: 'Gallery Image 1' },
-            { src: 'wp-content/uploads/2026/06/machine-2_mjhvda.webp', alt: 'Gallery Image 2' },
-            { src: 'wp-content/uploads/2026/06/gallery-3_obgduh.webp', alt: 'Gallery Image 3' },
-            { src: 'wp-content/uploads/2026/06/gallery-4_l260ve.webp', alt: 'Gallery Image 4' },
-            { src: 'wp-content/uploads/2026/06/gallery-5_wm7adf.webp', alt: 'Gallery Image 5' },
-            { src: 'wp-content/uploads/2026/06/gallery-6_xyqkws.webp', alt: 'Gallery Image 6' },
-        ];
+// Gallery Lightbox Functionality
+const galleryImages = [
+{ src: 'wp-content/uploads/2026/06/machine-1_yubnw6.webp', alt: 'Gallery Image 1' },
+{ src: 'wp-content/uploads/2026/06/machine-2_mjhvda.webp', alt: 'Gallery Image 2' },
+{ src: 'wp-content/uploads/2026/06/gallery-3_obgduh.webp', alt: 'Gallery Image 3' },
+{ src: 'wp-content/uploads/2026/06/gallery-4_l260ve.webp', alt: 'Gallery Image 4' },
+{ src: 'wp-content/uploads/2026/06/gallery-5_wm7adf.webp', alt: 'Gallery Image 5' },
+{ src: 'wp-content/uploads/2026/06/gallery-6_xyqkws.webp', alt: 'Gallery Image 6' },
+];
 
-        let currentImageIndex = 0;
+let currentImageIndex = 0;
 
-        window.openLightbox = function (index) {
-            currentImageIndex = index;
-            const lightbox = document.getElementById('galleryLightbox');
-            const lightboxImage = document.getElementById('lightboxImage');
-            const lightboxCaption = document.getElementById('lightboxCaption');
+window.openLightbox = function (index) {
+currentImageIndex = index;
+const lightbox = document.getElementById('galleryLightbox');
+const lightboxImage = document.getElementById('lightboxImage');
+const lightboxCaption = document.getElementById('lightboxCaption');
 
-            lightbox.classList.add('active');
-            lightboxImage.src = galleryImages[index].src;
-            lightboxCaption.textContent = galleryImages[index].alt;
-            document.body.style.overflow = 'hidden'; // Prevent scrolling
-        };
+lightbox.classList.add('active');
+lightboxImage.src = galleryImages[index].src;
+lightboxCaption.textContent = galleryImages[index].alt;
+document.body.style.overflow = 'hidden'; // Prevent scrolling
+};
 
-        window.closeLightbox = function () {
-            const lightbox = document.getElementById('galleryLightbox');
-            lightbox.classList.remove('active');
-            document.body.style.overflow = 'auto'; // Restore scrolling
-        };
+window.closeLightbox = function () {
+const lightbox = document.getElementById('galleryLightbox');
+lightbox.classList.remove('active');
+document.body.style.overflow = 'auto'; // Restore scrolling
+};
 
-        window.changeSlide = function (direction) {
-            currentImageIndex += direction;
+window.changeSlide = function (direction) {
+currentImageIndex += direction;
 
-            // Loop around
-            if (currentImageIndex >= galleryImages.length) {
-                currentImageIndex = 0;
-            } else if (currentImageIndex < 0) {
-                currentImageIndex = galleryImages.length - 1;
-            }
+// Loop around
+if (currentImageIndex >= galleryImages.length) {
+currentImageIndex = 0;
+} else if (currentImageIndex < 0) {
+currentImageIndex = galleryImages.length - 1;
+}
 
-            const lightboxImage = document.getElementById('lightboxImage');
-            const lightboxCaption = document.getElementById('lightboxCaption');
+const lightboxImage = document.getElementById('lightboxImage');
+const lightboxCaption = document.getElementById('lightboxCaption');
 
-            lightboxImage.src = galleryImages[currentImageIndex].src;
-            lightboxCaption.textContent = galleryImages[currentImageIndex].alt;
-        };
+lightboxImage.src = galleryImages[currentImageIndex].src;
+lightboxCaption.textContent = galleryImages[currentImageIndex].alt;
+};
 
-        // Keyboard navigation
-        document.addEventListener('keydown', function (e) {
-            const lightbox = document.getElementById('galleryLightbox');
-            if (lightbox.classList.contains('active')) {
-                if (e.key === 'ArrowLeft') {
-                    changeSlide(-1);
-                } else if (e.key === 'ArrowRight') {
-                    changeSlide(1);
-                } else if (e.key === 'Escape') {
-                    closeLightbox();
-                }
-            }
-        });
+// Keyboard navigation
+document.addEventListener('keydown', function (e) {
+const lightbox = document.getElementById('galleryLightbox');
+if (lightbox.classList.contains('active')) {
+if (e.key === 'ArrowLeft') {
+changeSlide(-1);
+} else if (e.key === 'ArrowRight') {
+changeSlide(1);
+} else if (e.key === 'Escape') {
+closeLightbox();
+}
+}
+});
 
-        // Close lightbox when clicking outside the image
-        document.getElementById('galleryLightbox')?.addEventListener('click', function (e) {
-            if (e.target === this) {
-                closeLightbox();
-            }
-        });
+// Close lightbox when clicking outside the image
+document.getElementById('galleryLightbox')?.addEventListener('click', function (e) {
+if (e.target === this) {
+closeLightbox();
+}
+});
 
-        // Form submission (placeholder)
+// Form submission (placeholder)
 
-    </script>
+</script>
 <script>
-        // Mobile Menu Toggle
-        document.addEventListener('DOMContentLoaded', () => {
-            const menuToggle = document.querySelector('.mobile-menu-toggle');
-            const navMenu = document.querySelector('.nav-menu');
+// Mobile Menu Toggle
+document.addEventListener('DOMContentLoaded', () => {
+const menuToggle = document.querySelector('.mobile-menu-toggle');
+const navMenu = document.querySelector('.nav-menu');
 
-            if (menuToggle && navMenu) {
-                // Mark as initialized to prevent animations.js from adding duplicate listeners
-                menuToggle.setAttribute('data-menu-initialized', 'true');
+if (menuToggle && navMenu) {
+// Mark as initialized to prevent animations.js from adding duplicate listeners
+menuToggle.setAttribute('data-menu-initialized', 'true');
 
-                menuToggle.addEventListener('click', function () {
-                    navMenu.classList.toggle('active');
-                    this.classList.toggle('active');
-                });
-            }
+menuToggle.addEventListener('click', function () {
+navMenu.classList.toggle('active');
+this.classList.toggle('active');
+});
+}
 
-            // Handle Dropdowns in Mobile
-            document.querySelectorAll('.nav-item.dropdown > a').forEach(dropdownToggle => {
-                dropdownToggle.addEventListener('click', function (e) {
-                    if (window.innerWidth <= 991) {
-                        e.preventDefault();
-                        const parent = this.parentElement;
-                        parent.classList.toggle('active');
-                    }
-                });
-            });
-        });
-    </script>
+// Handle Dropdowns in Mobile
+document.querySelectorAll('.nav-item.dropdown > a').forEach(dropdownToggle => {
+dropdownToggle.addEventListener('click', function (e) {
+if (window.innerWidth <= 991) {
+e.preventDefault();
+const parent = this.parentElement;
+parent.classList.toggle('active');
+}
+});
+});
+});
+</script>
 <div class="opt-lightbox" id="galleryLightbox">
 <div class="opt-lightbox-close" onclick="closeLightbox()">Ã—</div>
 <div class="opt-lightbox-nav opt-lightbox-prev" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i>
@@ -1844,7 +1531,7 @@ Victoria Brown</h4>
 <div class="opt-lightbox-nav opt-lightbox-next" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i>
 </div>
 <div class="opt-lightbox-content">
-<img alt="Enlarged gallery image" class="opt-lightbox-img" decoding="async" id="lightboxImage" src=""/>
+<img loading="lazy" alt="Enlarged gallery image" class="opt-lightbox-img" decoding="async" id="lightboxImage" src=""/>
 <div class="opt-lightbox-caption" id="lightboxCaption"></div>
 </div>
 </div>
@@ -1867,132 +1554,132 @@ Victoria Brown</h4>
 <symbol id="tcm-reply" viewbox="0 0 100 100">
 <g>
 <path d="M69.9,38.1L69.9,38.1c-1.5-3.7-4.7-6.4-7.4-9.2c-2.8-2.8-6.3-4.7-9.9-6.3c-3.7-1.6-7.7-2.4-11.7-2.4h-11
-					l4.7-4.8c3.4-3.4,3.4-9,0-12.4c-3.4-3.4-8.9-3.4-12.2,0L2.8,22.7c-3.4,3.4-3.4,9,0,12.4l19.4,19.7c1.7,1.7,3.9,2.6,6.1,2.6
-					c2.2,0,4.4-0.9,6.1-2.6c3.4-3.4,3.4-9,0-12.4l-4.6-4.6h10.9c3.4,0,6.6,1.4,9.1,3.8l4.8,4.8c1.2,2,3,3.4,5.1,4.1
-					c2.1,0.6,4.5,0.4,6.6-0.7C70.5,47.5,72,42.3,69.9,38.1z"></path>
+l4.7-4.8c3.4-3.4,3.4-9,0-12.4c-3.4-3.4-8.9-3.4-12.2,0L2.8,22.7c-3.4,3.4-3.4,9,0,12.4l19.4,19.7c1.7,1.7,3.9,2.6,6.1,2.6
+c2.2,0,4.4-0.9,6.1-2.6c3.4-3.4,3.4-9,0-12.4l-4.6-4.6h10.9c3.4,0,6.6,1.4,9.1,3.8l4.8,4.8c1.2,2,3,3.4,5.1,4.1
+c2.1,0.6,4.5,0.4,6.6-0.7C70.5,47.5,72,42.3,69.9,38.1z"></path>
 <ellipse cx="81.1" cy="60.8" rx="8.5" ry="8.6"></ellipse>
 </g>
 </symbol>
 <symbol id="tcm-icon-thumb_down" viewbox="0 0 24 24">
 <g>
 <path d="M18.984 3h4.031v12h-4.031v-12zM15 3c1.078 0 2.016 0.938 2.016 2.016v9.984c0 0.563-0.234 1.031-0.609
-			1.406l-6.563 6.609-1.078-1.078c-0.281-0.281-0.422-0.609-0.422-1.031v-0.328l0.984-4.594h-6.328c-1.078 0-2.016-0.891-2.016-1.969l0.047-0.094h-0.047v-1.922c0-0.281
-			0.047-0.516 0.141-0.75l3.047-7.031c0.281-0.703 0.984-1.219 1.828-1.219h9z"></path>
+1.406l-6.563 6.609-1.078-1.078c-0.281-0.281-0.422-0.609-0.422-1.031v-0.328l0.984-4.594h-6.328c-1.078 0-2.016-0.891-2.016-1.969l0.047-0.094h-0.047v-1.922c0-0.281
+0.047-0.516 0.141-0.75l3.047-7.031c0.281-0.703 0.984-1.219 1.828-1.219h9z"></path>
 </g>
 </symbol>
 <symbol id="tcm-icon-thumb_up" viewbox="0 0 24 24">
 <g>
 <path d="M23.016 9.984l-0.047 0.094h0.047v1.922c0 0.281-0.047 0.516-0.141 0.75l-3.047 7.031c-0.281 0.703-0.984
-			1.219-1.828 1.219h-9c-1.078 0-2.016-0.938-2.016-2.016v-9.984c0-0.563 0.234-1.031 0.609-1.406l6.563-6.609 1.078
-			1.078c0.281 0.281 0.422 0.609 0.422 1.031v0.328l-0.984 4.594h6.328c1.078 0 2.016 0.891 2.016 1.969zM0.984 21v-12h4.031v12h-4.031z"></path>
+1.219-1.828 1.219h-9c-1.078 0-2.016-0.938-2.016-2.016v-9.984c0-0.563 0.234-1.031 0.609-1.406l6.563-6.609 1.078
+1.078c0.281 0.281 0.422 0.609 0.422 1.031v0.328l-0.984 4.594h6.328c1.078 0 2.016 0.891 2.016 1.969zM0.984 21v-12h4.031v12h-4.031z"></path>
 </g>&gt;
 
-	</symbol>
+</symbol>
 <symbol id="tcm-add-comment" viewbox="0 0 267.3 245">
 <path class="st0" d="M265.7,61C259.6,27.5,230.3,2,195.1,2H72.5C33,2,0.8,34.2,0.8,73.8v77c0,0.1,0,0.1,0,0.2v81.6
-			c0,0-1.8,11.1,9.7,11.1c0,0,4.2,1,13.1-4.6l46.8-43.2h124.6c39.5,0,71.7-32.2,71.7-71.7V83.8L265.7,61z M78.4,114
-			c-8.1,0-14.6-6.5-14.6-14.6c0-8.1,6.5-14.6,14.6-14.6S93,91.4,93,99.5C93,107.5,86.5,114,78.4,114z M137.5,114
-			c-8.1,0-14.6-6.5-14.6-14.6c0-8.1,6.5-14.6,14.6-14.6c8.1,0,14.6,6.5,14.6,14.6C152.1,107.5,145.5,114,137.5,114z M196.5,114
-			c-8.1,0-14.6-6.5-14.6-14.6c0-8.1,6.5-14.6,14.6-14.6c8.1,0,14.6,6.5,14.6,14.6C211.1,107.5,204.6,114,196.5,114z" style="fill:#FFFFFF;"></path>
+c0,0-1.8,11.1,9.7,11.1c0,0,4.2,1,13.1-4.6l46.8-43.2h124.6c39.5,0,71.7-32.2,71.7-71.7V83.8L265.7,61z M78.4,114
+c-8.1,0-14.6-6.5-14.6-14.6c0-8.1,6.5-14.6,14.6-14.6S93,91.4,93,99.5C93,107.5,86.5,114,78.4,114z M137.5,114
+c-8.1,0-14.6-6.5-14.6-14.6c0-8.1,6.5-14.6,14.6-14.6c8.1,0,14.6,6.5,14.6,14.6C152.1,107.5,145.5,114,137.5,114z M196.5,114
+c-8.1,0-14.6-6.5-14.6-14.6c0-8.1,6.5-14.6,14.6-14.6c8.1,0,14.6,6.5,14.6,14.6C211.1,107.5,204.6,114,196.5,114z" style="fill:#FFFFFF;"></path>
 </symbol>
 <symbol id="tcm-logo-footer" viewbox="0 0 130 100">
 <path class="st0" d="M108.8,26.5C106.7,14.9,96.5,6.1,84.4,6.1H41.9C28.2,6.1,17,17.2,17,30.9v26.7c0,0,0,0,0,0.1v28.2
-			c0,0-0.6,3.8,3.4,3.8c0,0,1.5,0.4,4.6-1.6l16.2-14.9h12.1c0.1-0.2,0.3-0.4,0.4-0.6l2.2-3.1c0.4-0.6,1.9-2.3,3.1-3.6H37.6
-			c-1.1,0-2.1,0.6-2.8,1.4l0,0L24.1,78.6V58.2c0-0.2,0.1-0.4,0.1-0.6V30.9c0-9.7,7.9-17.6,17.6-17.6h42.5c9.7,0,17.6,7.9,17.6,17.6
-			v16.9c2.6-0.4,5.3-0.6,7.2-0.7V34.4L108.8,26.5z" style="fill:#434343;"></path>
+c0,0-0.6,3.8,3.4,3.8c0,0,1.5,0.4,4.6-1.6l16.2-14.9h12.1c0.1-0.2,0.3-0.4,0.4-0.6l2.2-3.1c0.4-0.6,1.9-2.3,3.1-3.6H37.6
+c-1.1,0-2.1,0.6-2.8,1.4l0,0L24.1,78.6V58.2c0-0.2,0.1-0.4,0.1-0.6V30.9c0-9.7,7.9-17.6,17.6-17.6h42.5c9.7,0,17.6,7.9,17.6,17.6
+v16.9c2.6-0.4,5.3-0.6,7.2-0.7V34.4L108.8,26.5z" style="fill:#434343;"></path>
 <path class="st1" d="M43.7,39.9c-3.3,0-6-2.7-6-6c0-3.3,2.7-6,6-6h38.9c3.3,0,6,2.7,6,6c0,3.3-2.7,6-6,6H43.7z" style="fill:#57A245;"></path>
 <path class="st0" d="M43.7,52.2h38.9c2.4,0,4.3-1.9,4.3-4.3s-1.9-4.3-4.3-4.3H43.7c-2.4,0-4.3,1.9-4.3,4.3S41.3,52.2,43.7,52.2" style="fill:#434343;"></path>
 <path class="st2" d="M118.2,52.4c-1.2,0-1.6,0.2-2.4,0.5c-0.9,0.3-1.9,1-2.6,1.7l-1.8,1.7c-0.2,0.2-0.2,0.2-0.3,0.4
-			c-3.4,4.2-4.1,4.9-6.8,10.2c-1.2,2.5-2.7,4.8-4.2,7.1c-1,1.6-2,3.2-3.2,4.6c-0.1,0.2-0.2,0.2-0.3,0.4c-0.7,0.9-1.7,1.7-2.5,2.5
-			c-0.6,0.5-1.3,1-1.9,1.5c-0.6,0.4-1.1,0.8-1.7,1.1l-0.9,0.5c-0.2,0.1-0.3,0.2-0.5,0.3c-0.1,0-0.3,0.2-0.4,0.2
-			c-0.2,0.1-0.4,0.2-0.5,0.2c-3.7,1.8-8.5,3-12.7,3.4L72.7,89c-0.8,0.1-2.8,0.2-4.7,0.2c-1.6,0-3,0-3.5-0.2l0.3-0.7
-			c0.6-1.4,1.3-2.8,2.1-4.1c0.1-0.2,0.2-0.4,0.4-0.6l1.5-2.6l3.9-5.3l3.5-3.6l0.2-0.2c0.2-0.1,0.2-0.1,0.3-0.2l0.8-0.7
-			c0.1-0.1,0.2-0.1,0.3-0.2c0.2-0.2,0.3-0.3,0.5-0.4l3.7-2.5c1.3-0.8,2.6-1.6,3.8-2.3l4-2.1c1.5-0.8,4-2.1,5.5-2.7l4.1-1.9
-			c-0.6,0.1-1.4,0.4-1.9,0.6c-0.6,0.2-1.3,0.4-1.9,0.6l-3.8,1.3c-1.8,0.6-3.6,1.4-5.5,2.1l-3.5,1.5c-1.3,0.5-3.3,1.6-4.7,2.3
-			c-1.5,0.8-2.9,1.8-4.3,2.6l-4.8,3.4c-0.1,0.1-0.2,0.2-0.4,0.3l-2.7,2.3c-0.8,0.8-1.8,1.7-2.5,2.5c-0.2,0.2-0.2,0.2-0.3,0.4
-			c-0.7,0.7-1.3,1.6-1.9,2.4c-0.9,1.2-1.8,2.5-2.5,3.8l-1.3,2.5c-0.5,1-2.7,6-2.8,7.4h-0.2c0-0.2-0.5-2.5-0.7-4.4v-1.6
-			c0-0.1,0-0.1,0-0.2c0.2-1.1,0.1-1.8,0.3-3.1c0.6-3.6,2.2-7.4,4.2-10.4l2.1-3c0.6-0.8,2.8-3.4,3.5-3.8c0.6-0.5,1.2-1.3,1.9-1.8
-			c0.3-0.2,0.6-0.5,0.9-0.8c0.4-0.2,0.6-0.5,1-0.8l2-1.5c2-1.5,4.2-2.8,6.4-3.8c2.4-1.2,4.7-2.1,7.2-3.1c3.2-1.3,7.6-2.2,10.9-2.9
-			c3.5-0.7,12.3-2.3,16.6-2.3h0.9C114,51.2,117.4,51.2,118.2,52.4z" style="fill-rule:evenodd;clip-rule:evenodd;fill:#57A245;"></path>
+c-3.4,4.2-4.1,4.9-6.8,10.2c-1.2,2.5-2.7,4.8-4.2,7.1c-1,1.6-2,3.2-3.2,4.6c-0.1,0.2-0.2,0.2-0.3,0.4c-0.7,0.9-1.7,1.7-2.5,2.5
+c-0.6,0.5-1.3,1-1.9,1.5c-0.6,0.4-1.1,0.8-1.7,1.1l-0.9,0.5c-0.2,0.1-0.3,0.2-0.5,0.3c-0.1,0-0.3,0.2-0.4,0.2
+c-0.2,0.1-0.4,0.2-0.5,0.2c-3.7,1.8-8.5,3-12.7,3.4L72.7,89c-0.8,0.1-2.8,0.2-4.7,0.2c-1.6,0-3,0-3.5-0.2l0.3-0.7
+c0.6-1.4,1.3-2.8,2.1-4.1c0.1-0.2,0.2-0.4,0.4-0.6l1.5-2.6l3.9-5.3l3.5-3.6l0.2-0.2c0.2-0.1,0.2-0.1,0.3-0.2l0.8-0.7
+c0.1-0.1,0.2-0.1,0.3-0.2c0.2-0.2,0.3-0.3,0.5-0.4l3.7-2.5c1.3-0.8,2.6-1.6,3.8-2.3l4-2.1c1.5-0.8,4-2.1,5.5-2.7l4.1-1.9
+c-0.6,0.1-1.4,0.4-1.9,0.6c-0.6,0.2-1.3,0.4-1.9,0.6l-3.8,1.3c-1.8,0.6-3.6,1.4-5.5,2.1l-3.5,1.5c-1.3,0.5-3.3,1.6-4.7,2.3
+c-1.5,0.8-2.9,1.8-4.3,2.6l-4.8,3.4c-0.1,0.1-0.2,0.2-0.4,0.3l-2.7,2.3c-0.8,0.8-1.8,1.7-2.5,2.5c-0.2,0.2-0.2,0.2-0.3,0.4
+c-0.7,0.7-1.3,1.6-1.9,2.4c-0.9,1.2-1.8,2.5-2.5,3.8l-1.3,2.5c-0.5,1-2.7,6-2.8,7.4h-0.2c0-0.2-0.5-2.5-0.7-4.4v-1.6
+c0-0.1,0-0.1,0-0.2c0.2-1.1,0.1-1.8,0.3-3.1c0.6-3.6,2.2-7.4,4.2-10.4l2.1-3c0.6-0.8,2.8-3.4,3.5-3.8c0.6-0.5,1.2-1.3,1.9-1.8
+c0.3-0.2,0.6-0.5,0.9-0.8c0.4-0.2,0.6-0.5,1-0.8l2-1.5c2-1.5,4.2-2.8,6.4-3.8c2.4-1.2,4.7-2.1,7.2-3.1c3.2-1.3,7.6-2.2,10.9-2.9
+c3.5-0.7,12.3-2.3,16.6-2.3h0.9C114,51.2,117.4,51.2,118.2,52.4z" style="fill-rule:evenodd;clip-rule:evenodd;fill:#57A245;"></path>
 <path class="st3" d="M99.5,58.5c0.4,0,0.2,0,0.2-0.1C99.4,58.4,99.6,58.4,99.5,58.5z M99.5,58.5c0.1-0.1-0.1-0.1,0.2-0.1
-			C99.7,58.5,99.9,58.5,99.5,58.5 M99.9,58.3l-0.1,0.1 M99.5,58.5c-0.6,0.1-1.4,0.4-1.9,0.6c-0.6,0.2-1.3,0.4-1.9,0.6l-3.8,1.3
-			c-1.8,0.6-3.6,1.4-5.5,2.1l-3.5,1.5c-1.3,0.5-3.3,1.6-4.7,2.3c-1.5,0.8-2.9,1.8-4.3,2.6l-4.8,3.4c-0.1,0.1-0.2,0.2-0.4,0.3l-2.7,2.3
-			c-0.8,0.8-1.8,1.7-2.5,2.5c-0.2,0.2-0.2,0.2-0.3,0.4c-0.7,0.7-1.3,1.6-1.9,2.4c-0.9,1.2-1.8,2.5-2.5,3.8l-1.3,2.5
-			c-0.5,1-2.7,6-2.8,7.4h-0.2c0-0.2-0.5-2.5-0.7-4.4v-1.6c0-0.1,0-0.1,0-0.2c0.2-1.1,0.1-1.8,0.3-3.1c0.6-3.6,2.2-7.4,4.2-10.4l2.1-3
-			c0.6-0.8,2.8-3.4,3.5-3.8c0.6-0.5,1.2-1.3,1.9-1.8c0.3-0.2,0.6-0.5,0.9-0.8c0.4-0.2,0.6-0.5,1-0.8l2-1.5c2-1.5,4.2-2.8,6.4-3.8
-			c2.4-1.2,4.7-2.1,7.2-3.1c3.2-1.3,7.6-2.2,10.9-2.9c3.5-0.7,12.3-2.3,16.6-2.3h0h0.2h0.6c2.2,0,5.6,0.1,6.4,1.3
-			c-1.2,0-1.6,0.2-2.4,0.5c-0.9,0.3-1.9,1-2.6,1.7l-1.8,1.7c-0.2,0.2-0.2,0.2-0.3,0.4c-3.4,4.2-4.1,4.9-6.8,10.2
-			c-1.2,2.5-2.7,4.8-4.2,7.1c-1,1.6-2,3.2-3.2,4.6c-0.1,0.2-0.2,0.2-0.3,0.4c-0.7,0.9-1.7,1.7-2.5,2.5c-0.6,0.5-1.3,1-1.9,1.5
-			c-0.6,0.4-1.1,0.8-1.7,1.1l-0.9,0.5c-0.2,0.1-0.3,0.2-0.5,0.3c-0.1,0-0.3,0.2-0.4,0.2c-0.2,0.1-0.4,0.2-0.5,0.2
-			c-3.7,1.8-8.5,3-12.7,3.4L72.7,89c-0.8,0.1-2.8,0.2-4.7,0.2c-1.6,0-3,0-3.5-0.2l0.3-0.7c0.6-1.4,1.3-2.8,2.1-4.1
-			c0.1-0.2,0.2-0.4,0.4-0.6l1.5-2.6l3.9-5.3l3.5-3.6c0.1-0.1,0.2-0.2,0.2-0.2c0.2-0.1,0.2-0.1,0.3-0.2l0.8-0.7
-			c0.1-0.1,0.2-0.1,0.3-0.2c0.2-0.2,0.3-0.3,0.5-0.4l3.7-2.5c1.3-0.8,2.6-1.6,3.8-2.3l4-2.1c1.5-0.8,4-2.1,5.5-2.7L99.5,58.5" style="fill:none;"></path>
+C99.7,58.5,99.9,58.5,99.5,58.5 M99.9,58.3l-0.1,0.1 M99.5,58.5c-0.6,0.1-1.4,0.4-1.9,0.6c-0.6,0.2-1.3,0.4-1.9,0.6l-3.8,1.3
+c-1.8,0.6-3.6,1.4-5.5,2.1l-3.5,1.5c-1.3,0.5-3.3,1.6-4.7,2.3c-1.5,0.8-2.9,1.8-4.3,2.6l-4.8,3.4c-0.1,0.1-0.2,0.2-0.4,0.3l-2.7,2.3
+c-0.8,0.8-1.8,1.7-2.5,2.5c-0.2,0.2-0.2,0.2-0.3,0.4c-0.7,0.7-1.3,1.6-1.9,2.4c-0.9,1.2-1.8,2.5-2.5,3.8l-1.3,2.5
+c-0.5,1-2.7,6-2.8,7.4h-0.2c0-0.2-0.5-2.5-0.7-4.4v-1.6c0-0.1,0-0.1,0-0.2c0.2-1.1,0.1-1.8,0.3-3.1c0.6-3.6,2.2-7.4,4.2-10.4l2.1-3
+c0.6-0.8,2.8-3.4,3.5-3.8c0.6-0.5,1.2-1.3,1.9-1.8c0.3-0.2,0.6-0.5,0.9-0.8c0.4-0.2,0.6-0.5,1-0.8l2-1.5c2-1.5,4.2-2.8,6.4-3.8
+c2.4-1.2,4.7-2.1,7.2-3.1c3.2-1.3,7.6-2.2,10.9-2.9c3.5-0.7,12.3-2.3,16.6-2.3h0h0.2h0.6c2.2,0,5.6,0.1,6.4,1.3
+c-1.2,0-1.6,0.2-2.4,0.5c-0.9,0.3-1.9,1-2.6,1.7l-1.8,1.7c-0.2,0.2-0.2,0.2-0.3,0.4c-3.4,4.2-4.1,4.9-6.8,10.2
+c-1.2,2.5-2.7,4.8-4.2,7.1c-1,1.6-2,3.2-3.2,4.6c-0.1,0.2-0.2,0.2-0.3,0.4c-0.7,0.9-1.7,1.7-2.5,2.5c-0.6,0.5-1.3,1-1.9,1.5
+c-0.6,0.4-1.1,0.8-1.7,1.1l-0.9,0.5c-0.2,0.1-0.3,0.2-0.5,0.3c-0.1,0-0.3,0.2-0.4,0.2c-0.2,0.1-0.4,0.2-0.5,0.2
+c-3.7,1.8-8.5,3-12.7,3.4L72.7,89c-0.8,0.1-2.8,0.2-4.7,0.2c-1.6,0-3,0-3.5-0.2l0.3-0.7c0.6-1.4,1.3-2.8,2.1-4.1
+c0.1-0.2,0.2-0.4,0.4-0.6l1.5-2.6l3.9-5.3l3.5-3.6c0.1-0.1,0.2-0.2,0.2-0.2c0.2-0.1,0.2-0.1,0.3-0.2l0.8-0.7
+c0.1-0.1,0.2-0.1,0.3-0.2c0.2-0.2,0.3-0.3,0.5-0.4l3.7-2.5c1.3-0.8,2.6-1.6,3.8-2.3l4-2.1c1.5-0.8,4-2.1,5.5-2.7L99.5,58.5" style="fill:none;"></path>
 </symbol>
 <symbol id="tcm-related-posts-arrow" viewbox="0 0 16 16">
 <path class="st0" d="M8,15.9c-4.4,0-7.9-3.5-7.9-7.9S3.6,0.1,8,0.1s7.9,3.5,7.9,7.9S12.4,15.9,8,15.9z M8,2.4C4.9,2.4,2.4,4.9,2.4,8
-			s2.5,5.6,5.6,5.6s5.6-2.5,5.6-5.6S11.1,2.4,8,2.4z M11.9,8.3l-3.3,3.3c-0.1,0.1-0.2,0.1-0.2,0.1c-0.2,0-0.3-0.2-0.3-0.3v-2H4.4
-			C4.2,9.3,4.1,9.2,4.1,9V7c0-0.2,0.2-0.3,0.3-0.3H8v-2c0-0.2,0.1-0.3,0.3-0.3c0.1,0,0.2,0,0.2,0.1l3.3,3.3C11.9,7.9,12,7.9,12,8
-			S11.9,8.2,11.9,8.3z"></path>
+s2.5,5.6,5.6,5.6s5.6-2.5,5.6-5.6S11.1,2.4,8,2.4z M11.9,8.3l-3.3,3.3c-0.1,0.1-0.2,0.1-0.2,0.1c-0.2,0-0.3-0.2-0.3-0.3v-2H4.4
+C4.2,9.3,4.1,9.2,4.1,9V7c0-0.2,0.2-0.3,0.3-0.3H8v-2c0-0.2,0.1-0.3,0.3-0.3c0.1,0,0.2,0,0.2,0.1l3.3,3.3C11.9,7.9,12,7.9,12,8
+S11.9,8.2,11.9,8.3z"></path>
 </symbol>
 <symbol id="tcm-sort-by-dropdown" viewbox="0 0 12 7">
 <path class="st0" d="M0.3,1.5l5.2,5.2c0,0,0.5,0.5,1.1,0l5.2-5.2c0,0,0.4-0.4,0.2-0.9c0,0-0.1-0.4-0.7-0.4H0.8c0,0-0.5,0-0.7,0.4
-			C0.1,0.5-0.2,1,0.3,1.5z" style="fill:#6E767D;"></path>
+C0.1,0.5-0.2,1,0.3,1.5z" style="fill:#6E767D;"></path>
 </symbol>
 <symbol id="tcm-author-icon" viewbox="0 0 1020 1080">
 <polygon class="st0" points="44.5,882.9 251.4,1081 251.4,889.8 " style="fill:#474F57"></polygon>
 <path class="st1" d="M937.8,891.8H81.2c-44.3,0-80.6-36.3-80.6-80.6V82.7c0-44.3,36.3-80.6,80.6-80.6h856.6
-			c44.3,0,80.6,36.3,80.6,80.6v728.5C1018.4,855.5,982.1,891.8,937.8,891.8z" style="fill:#6E767D"></path>
+c44.3,0,80.6,36.3,80.6,80.6v728.5C1018.4,855.5,982.1,891.8,937.8,891.8z" style="fill:#6E767D"></path>
 <g>
 <path class="st2" d="M732,688.3c-0.5,0.1-2.7,0.5-6.3,1.1c-142.4,25.4-168.6,29.8-171.6,30.1c-7,0.8-12.3,0.4-16-1.3
-				c-2.4-1-3.6-2.3-4-2.8c0.2-1,1.4-3.3,2.2-4.7c0.7-1.4,1.6-3,2.3-4.6c4.9-11.1,1.5-22.4-8.9-29.5c-7.8-5.3-18.1-7.4-30.6-6.3
-				c-7.5,0.6-138.9,22.6-211.1,34.7l-35.4,27.7c82.6-13.9,240.1-40.2,248.4-41c7.4-0.6,13.2,0.3,16.7,2.7c2,1.4,1.8,1.8,1.3,3.1
-				c-0.4,0.9-1,2-1.6,3.2c-2.4,4.4-5.6,10.5-4.5,18c1.2,8.2,7.3,15.3,16.7,19.4c5.3,2.3,11.4,3.5,18.4,3.5c2.8,0,5.7-0.2,8.8-0.5
-				c5.7-0.7,63.8-10.9,172.9-30.3c3.6-0.6,5.8-1,6.3-1.1c5.9-1,9.8-6.6,8.7-12.5C743.4,691.2,737.8,687.3,732,688.3L732,688.3z
-				 M732,688.3" style="fill:#6E767D"></path>
+c-2.4-1-3.6-2.3-4-2.8c0.2-1,1.4-3.3,2.2-4.7c0.7-1.4,1.6-3,2.3-4.6c4.9-11.1,1.5-22.4-8.9-29.5c-7.8-5.3-18.1-7.4-30.6-6.3
+c-7.5,0.6-138.9,22.6-211.1,34.7l-35.4,27.7c82.6-13.9,240.1-40.2,248.4-41c7.4-0.6,13.2,0.3,16.7,2.7c2,1.4,1.8,1.8,1.3,3.1
+c-0.4,0.9-1,2-1.6,3.2c-2.4,4.4-5.6,10.5-4.5,18c1.2,8.2,7.3,15.3,16.7,19.4c5.3,2.3,11.4,3.5,18.4,3.5c2.8,0,5.7-0.2,8.8-0.5
+c5.7-0.7,63.8-10.9,172.9-30.3c3.6-0.6,5.8-1,6.3-1.1c5.9-1,9.8-6.6,8.7-12.5C743.4,691.2,737.8,687.3,732,688.3L732,688.3z
+M732,688.3" style="fill:#6E767D"></path>
 <path class="st2" d="M349.8,583.9l-91.7,95.5c-10.1,10.5-17.2,23.5-20.6,37.7l130.2-102c40.8,18,73.3,23.7,98.3,23.7
-				c43.8,0,64.2-17.7,64.2-17.7c-40.8-21.2-46.6-60.6-46.6-60.6c31.3,13.2,96.4,28.7,96.4,28.7c86.5-57.5,131.7-181.9,131.7-181.9
-				c-9,2.5-17.5,3.5-25.6,3.5c-40.6,0-68.5-25.9-68.5-25.9l113-24.5c37.6-76.7,41.2-211.1,41.2-211.1L428.2,453.5
-				C389.2,487.9,361.9,533.4,349.8,583.9L349.8,583.9z M349.8,583.9" style="fill:#FFFFFF"></path>
+c43.8,0,64.2-17.7,64.2-17.7c-40.8-21.2-46.6-60.6-46.6-60.6c31.3,13.2,96.4,28.7,96.4,28.7c86.5-57.5,131.7-181.9,131.7-181.9
+c-9,2.5-17.5,3.5-25.6,3.5c-40.6,0-68.5-25.9-68.5-25.9l113-24.5c37.6-76.7,41.2-211.1,41.2-211.1L428.2,453.5
+C389.2,487.9,361.9,533.4,349.8,583.9L349.8,583.9z M349.8,583.9" style="fill:#FFFFFF"></path>
 </g>
 </symbol>
 <symbol id="tcm-bulk-action-arrow" viewbox="0 0 12 7">
 <path class="st0" d="M0.3,1.5l5.2,5.2c0,0,0.5,0.5,1.1,0l5.2-5.2c0,0,0.4-0.4,0.2-0.9c0,0-0.1-0.4-0.7-0.4H0.8c0,0-0.5,0-0.7,0.4
-			C0.1,0.5-0.2,1,0.3,1.5z" style="fill:#6E767D"></path>
+C0.1,0.5-0.2,1,0.3,1.5z" style="fill:#6E767D"></path>
 </symbol>
 </defs>
 </svg>
 </div><script type="text/javascript">document.addEventListener('DOMContentLoaded',function(){( $ => {
-	/**
-	 * Displays toast message from storage, it is used when the user is redirected after login
-	 */
-	if ( window.sessionStorage ) {
-		$( window ).on( 'tcb_after_dom_ready', () => {
-			const message = sessionStorage.getItem( 'tcb_toast_message' );
+/**
+* Displays toast message from storage, it is used when the user is redirected after login
+*/
+if ( window.sessionStorage ) {
+$( window ).on( 'tcb_after_dom_ready', () => {
+const message = sessionStorage.getItem( 'tcb_toast_message' );
 
-			if ( message ) {
-				tcbToast( sessionStorage.getItem( 'tcb_toast_message' ), false );
-				sessionStorage.removeItem( 'tcb_toast_message' );
-			}
-		} );
-	}
+if ( message ) {
+tcbToast( sessionStorage.getItem( 'tcb_toast_message' ), false );
+sessionStorage.removeItem( 'tcb_toast_message' );
+}
+} );
+}
 
-	/**
-	 * Displays toast message
-	 *
-	 * @param {string}   message  - message to display
-	 * @param {Boolean}  error    - whether the message is an error or not
-	 * @param {Function} callback - callback function to be called after the message is closed
-	 */
-	function tcbToast( message, error, callback ) {
-		/* Also allow "message" objects */
-		if ( typeof message !== 'string' ) {
-			message = message.message || message.error || message.success;
-		}
-		if ( ! error ) {
-			error = false;
-		}
-		TCB_Front.notificationElement.toggle( message, error ? 'error' : 'success', callback );
-	}
+/**
+* Displays toast message
+*
+* @param {string}   message  - message to display
+* @param {Boolean}  error    - whether the message is an error or not
+* @param {Function} callback - callback function to be called after the message is closed
+*/
+function tcbToast( message, error, callback ) {
+/* Also allow "message" objects */
+if ( typeof message !== 'string' ) {
+message = message.message || message.error || message.success;
+}
+if ( ! error ) {
+error = false;
+}
+TCB_Front.notificationElement.toggle( message, error ? 'error' : 'success', callback );
+}
 } )( typeof ThriveGlobal === 'undefined' ? jQuery : ThriveGlobal.$j );
 
 });</script><style id="tve_notification_styles" type="text/css"></style>
@@ -2004,31 +1691,31 @@ Victoria Brown</h4>
 <div class="tve-toast-message-container"></div>
 </div>
 </div> <script>
-				const lazyloadRunObserver = () => {
-					const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
-					const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
-						entries.forEach( ( entry ) => {
-							if ( entry.isIntersecting ) {
-								let lazyloadBackground = entry.target;
-								if( lazyloadBackground ) {
-									lazyloadBackground.classList.add( 'e-lazyloaded' );
-								}
-								lazyloadBackgroundObserver.unobserve( entry.target );
-							}
-						});
-					}, { rootMargin: '200px 0px 200px 0px' } );
-					lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
-						lazyloadBackgroundObserver.observe( lazyloadBackground );
-					} );
-				};
-				const events = [
-					'DOMContentLoaded',
-					'elementor/lazyload/observe',
-				];
-				events.forEach( ( event ) => {
-					document.addEventListener( event, lazyloadRunObserver );
-				} );
-			</script>
+const lazyloadRunObserver = () => {
+const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+entries.forEach( ( entry ) => {
+if ( entry.isIntersecting ) {
+let lazyloadBackground = entry.target;
+if( lazyloadBackground ) {
+lazyloadBackground.classList.add( 'e-lazyloaded' );
+}
+lazyloadBackgroundObserver.unobserve( entry.target );
+}
+});
+}, { rootMargin: '200px 0px 200px 0px' } );
+lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+lazyloadBackgroundObserver.observe( lazyloadBackground );
+} );
+};
+const events = [
+'DOMContentLoaded',
+'elementor/lazyload/observe',
+];
+events.forEach( ( event ) => {
+document.addEventListener( event, lazyloadRunObserver );
+} );
+</script>
 <script id="kk-star-ratings-js-extra" type="text/javascript">
 /* <![CDATA[ */
 var kk_star_ratings = {"action":"kk-star-ratings","endpoint":"https://www.optionspa.com/wp-admin/admin-ajax.php","nonce":"5a73145632"};
@@ -2077,58 +1764,58 @@ or the following one for loading the Bootstrap library from jsDelivr:
 
 -- End of the comment -->
 <script>
-	
+
 function addScrollAnimations() {
-    const observerOptions = {
-        threshold: 0.15,
-        rootMargin: '0px 0px -50px 0px'
-    };
+const observerOptions = {
+threshold: 0.15,
+rootMargin: '0px 0px -50px 0px'
+};
 
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('aos-animate');
-            }
-        });
-    }, observerOptions);
+const observer = new IntersectionObserver((entries) => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+entry.target.classList.add('aos-animate');
+}
+});
+}, observerOptions);
 
-    // Add animation classes to elements
-    const animateElements = document.querySelectorAll(`
-        .opt-section-tms-intro,
-        .opt-section-conditions,
-        .opt-section-process,
-        .opt-section-why-choose,
-        .opt-section-testimonials,
-        .opt-section-faq,
-        .opt-process-card,
-        .opt-why-card,
-        .stat-card,
-        .opt-doctor-profile-wrapper,
-        .opt-credential-badge,
-        .opt-testimonial-card,
-        .opt-faq-item
-    `);
+// Add animation classes to elements
+const animateElements = document.querySelectorAll(`
+.opt-section-tms-intro,
+.opt-section-conditions,
+.opt-section-process,
+.opt-section-why-choose,
+.opt-section-testimonials,
+.opt-section-faq,
+.opt-process-card,
+.opt-why-card,
+.stat-card,
+.opt-doctor-profile-wrapper,
+.opt-credential-badge,
+.opt-testimonial-card,
+.opt-faq-item
+`);
 
-    animateElements.forEach((el, index) => {
-        // If already has active class, don't hide it
-        if (el.classList.contains('opt-active')) {
-            el.classList.add('aos-animate');
-            return;
-        }
-        // el.style.opacity = '0';
-        // el.style.transform = 'translateY(30px)';
-        el.style.transition = `opacity 0.6s ease ${index * 0.1}s, transform 0.6s ease ${index * 0.1}s`;
-        observer.observe(el);
-    });
+animateElements.forEach((el, index) => {
+// If already has active class, don't hide it
+if (el.classList.contains('opt-active')) {
+el.classList.add('aos-animate');
+return;
+}
+// el.style.opacity = '0';
+// el.style.transform = 'translateY(30px)';
+el.style.transition = `opacity 0.6s ease ${index * 0.1}s, transform 0.6s ease ${index * 0.1}s`;
+observer.observe(el);
+});
 }
 
 // Add animation trigger class
 const style = document.createElement('style');
 style.textContent = `
-    .aos-animate {
-        opacity: 1 !important;
-        transform: translateY(0) !important;
-    }
+.aos-animate {
+opacity: 1 !important;
+transform: translateY(0) !important;
+}
 `;
 document.head.appendChild(style);
 
@@ -2136,49 +1823,49 @@ document.head.appendChild(style);
 // 2. ENHANCED BUTTON RIPPLE EFFECT
 // ============================================
 function addRippleEffect() {
-    const buttons = document.querySelectorAll('.opt-btn, .opt-btn-primary, .opt-btn-submit, .opt-condition-tab');
+const buttons = document.querySelectorAll('.opt-btn, .opt-btn-primary, .opt-btn-submit, .opt-condition-tab');
 
-    buttons.forEach(button => {
-        button.addEventListener('click', function (e) {
-            const ripple = document.createElement('span');
-            const rect = this.getBoundingClientRect();
-            const size = Math.max(rect.width, rect.height);
-            const x = e.clientX - rect.left - size / 2;
-            const y = e.clientY - rect.top - size / 2;
+buttons.forEach(button => {
+button.addEventListener('click', function (e) {
+const ripple = document.createElement('span');
+const rect = this.getBoundingClientRect();
+const size = Math.max(rect.width, rect.height);
+const x = e.clientX - rect.left - size / 2;
+const y = e.clientY - rect.top - size / 2;
 
-            ripple.style.width = ripple.style.height = size + 'px';
-            ripple.style.left = x + 'px';
-            ripple.style.top = y + 'px';
-            ripple.classList.add('ripple');
+ripple.style.width = ripple.style.height = size + 'px';
+ripple.style.left = x + 'px';
+ripple.style.top = y + 'px';
+ripple.classList.add('ripple');
 
-            this.appendChild(ripple);
+this.appendChild(ripple);
 
-            setTimeout(() => ripple.remove(), 600);
-        });
-    });
+setTimeout(() => ripple.remove(), 600);
+});
+});
 }
 
 // Ripple CSS
 const rippleStyle = document.createElement('style');
 rippleStyle.textContent = `
-    .opt-btn, .opt-btn-primary, .opt-btn-submit, .opt-condition-tab {
-        position: relative;
-        overflow: hidden;
-    }
-    .ripple {
-        position: absolute;
-        border-radius: 50%;
-        background: rgba(255, 255, 255, 0.6);
-        transform: scale(0);
-        animation: rippleEffect 0.6s ease-out;
-        pointer-events: none;
-    }
-    @keyframes rippleEffect {
-        to {
-            transform: scale(4);
-            opacity: 0;
-        }
-    }
+.opt-btn, .opt-btn-primary, .opt-btn-submit, .opt-condition-tab {
+position: relative;
+overflow: hidden;
+}
+.ripple {
+position: absolute;
+border-radius: 50%;
+background: rgba(255, 255, 255, 0.6);
+transform: scale(0);
+animation: rippleEffect 0.6s ease-out;
+pointer-events: none;
+}
+@keyframes rippleEffect {
+to {
+transform: scale(4);
+opacity: 0;
+}
+}
 `;
 document.head.appendChild(rippleStyle);
 
@@ -2186,264 +1873,264 @@ document.head.appendChild(rippleStyle);
 // 3. PARALLAX EFFECT FOR HERO SECTION
 // ============================================
 function addParallaxEffect() {
-    const hero = document.querySelector('.opt-hero-section');
-    if (!hero) return;
+const hero = document.querySelector('.opt-hero-section');
+if (!hero) return;
 
-    window.addEventListener('scroll', () => {
-        const scroll = window.pageYOffset;
-        hero.style.transform = `translateY(${scroll * 0.5}px)`;
-    });
+window.addEventListener('scroll', () => {
+const scroll = window.pageYOffset;
+hero.style.transform = `translateY(${scroll * 0.5}px)`;
+});
 }
 
 // ============================================
 // 4. COUNTER ANIMATION FOR STATS
 // ============================================
 function animateCounters() {
-    const counters = document.querySelectorAll('.opt-stat-number');
-    const speed = 200;
+const counters = document.querySelectorAll('.opt-stat-number');
+const speed = 200;
 
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting && !entry.target.classList.contains('counted')) {
-                const target = entry.target;
-                const text = target.innerText;
-                const hasPlus = text.includes('+');
-                const hasPercent = text.includes('%');
-                const num = parseInt(text.replace(/[^0-9]/g, ''));
+const observer = new IntersectionObserver((entries) => {
+entries.forEach(entry => {
+if (entry.isIntersecting && !entry.target.classList.contains('counted')) {
+const target = entry.target;
+const text = target.innerText;
+const hasPlus = text.includes('+');
+const hasPercent = text.includes('%');
+const num = parseInt(text.replace(/[^0-9]/g, ''));
 
-                let count = 0;
-                const increment = num / speed;
+let count = 0;
+const increment = num / speed;
 
-                const updateCount = () => {
-                    count += increment;
-                    if (count < num) {
-                        let displayValue = Math.ceil(count);
-                        if (hasPlus) displayValue += '+';
-                        if (hasPercent) displayValue += '%';
-                        target.innerText = displayValue;
-                        requestAnimationFrame(updateCount);
-                    } else {
-                        target.innerText = text;
-                        target.classList.add('counted');
-                    }
-                };
-                updateCount();
-            }
-        });
-    }, { threshold: 0.5 });
+const updateCount = () => {
+count += increment;
+if (count < num) {
+let displayValue = Math.ceil(count);
+if (hasPlus) displayValue += '+';
+if (hasPercent) displayValue += '%';
+target.innerText = displayValue;
+requestAnimationFrame(updateCount);
+} else {
+target.innerText = text;
+target.classList.add('counted');
+}
+};
+updateCount();
+}
+});
+}, { threshold: 0.5 });
 
-    counters.forEach(counter => observer.observe(counter));
+counters.forEach(counter => observer.observe(counter));
 }
 
 // ============================================
 // 5. SMOOTH SCROLL FOR ANCHOR LINKS
 // ============================================
 function addSmoothScroll() {
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            const href = this.getAttribute('href');
-            if (href === '#' || href === '') return;
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+anchor.addEventListener('click', function (e) {
+const href = this.getAttribute('href');
+if (href === '#' || href === '') return;
 
-            e.preventDefault();
-            const target = document.querySelector(href);
-            if (target) {
-                target.scrollIntoView({
-                    behavior: 'smooth',
-                    block: 'start'
-                });
-            }
-        });
-    });
+e.preventDefault();
+const target = document.querySelector(href);
+if (target) {
+target.scrollIntoView({
+behavior: 'smooth',
+block: 'start'
+});
+}
+});
+});
 }
 
 // ============================================
 // 6. FAQ ACCORDION FUNCTIONALITY
 // ============================================
 function initFAQ() {
-    // Use event delegation on the document to handle all FAQ clicks
-    // This avoids issues with DOM readiness or dynamic elements
-    if (document.body.hasAttribute('data-faq-delegated')) return; // Prevent double delegation
+// Use event delegation on the document to handle all FAQ clicks
+// This avoids issues with DOM readiness or dynamic elements
+if (document.body.hasAttribute('data-faq-delegated')) return; // Prevent double delegation
 
-    document.body.addEventListener('click', function (e) {
-        // Check if the clicked element or its parent is a faq-question
-        const questionBtn = e.target.closest('.opt-faq-question');
+document.body.addEventListener('click', function (e) {
+// Check if the clicked element or its parent is a faq-question
+const questionBtn = e.target.closest('.opt-faq-question');
 
-        if (questionBtn) {
-            e.preventDefault();
+if (questionBtn) {
+e.preventDefault();
 
-            const item = questionBtn.closest('.opt-faq-item');
-            if (!item) return;
+const item = questionBtn.closest('.opt-faq-item');
+if (!item) return;
 
-            const isActive = item.classList.contains('opt-active');
-            const accordion = item.closest('.opt-faq-accordion');
+const isActive = item.classList.contains('opt-active');
+const accordion = item.closest('.opt-faq-accordion');
 
-            // If inside an accordion container, close siblings
-            if (accordion) {
-                const siblings = accordion.querySelectorAll('.opt-faq-item');
-                siblings.forEach(el => {
-                    if (el !== item) {
-                        el.classList.remove('opt-active');
-                    }
-                });
-            }
+// If inside an accordion container, close siblings
+if (accordion) {
+const siblings = accordion.querySelectorAll('.opt-faq-item');
+siblings.forEach(el => {
+if (el !== item) {
+el.classList.remove('opt-active');
+}
+});
+}
 
-            // Toggle current item
-            if (isActive) {
-                item.classList.remove('opt-active');
-            } else {
-                item.classList.add('opt-active');
-            }
-        }
-    });
+// Toggle current item
+if (isActive) {
+item.classList.remove('opt-active');
+} else {
+item.classList.add('opt-active');
+}
+}
+});
 
-    document.body.setAttribute('data-faq-delegated', 'true');
-    console.log('âœ… FAQ Event Delegation Initialized');
+document.body.setAttribute('data-faq-delegated', 'true');
+console.log('âœ… FAQ Event Delegation Initialized');
 }
 
 // ============================================
 // 7. HEADER SCROLL EFFECT
 // ============================================
 function initHeaderScroll() {
-    const header = document.querySelector('.opt-header');
-    if (!header) return;
+const header = document.querySelector('.opt-header');
+if (!header) return;
 
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 20) {
-            header.classList.add('opt-scrolled');
-        } else {
-            header.classList.remove('opt-scrolled');
-        }
-    });
+window.addEventListener('scroll', () => {
+if (window.scrollY > 20) {
+header.classList.add('opt-scrolled');
+} else {
+header.classList.remove('opt-scrolled');
+}
+});
 }
 
 // ============================================
 // 8. MOBILE MENU TOGGLE
 // ============================================
 function initMobileMenu() {
-    const menuToggle = document.querySelector('.opt-mobile-menu-toggle');
-    const navMenu = document.querySelector('.opt-nav-menu');
-    const dropdownToggles = document.querySelectorAll('.opt-dropdown > .opt-nav-link');
+const menuToggle = document.querySelector('.opt-mobile-menu-toggle');
+const navMenu = document.querySelector('.opt-nav-menu');
+const dropdownToggles = document.querySelectorAll('.opt-dropdown > .opt-nav-link');
 
-    console.log('ðŸ” Mobile Menu Init:', {
-        menuToggle: menuToggle,
-        navMenu: navMenu,
-        dropdowns: dropdownToggles.length
-    });
+console.log('ðŸ” Mobile Menu Init:', {
+menuToggle: menuToggle,
+navMenu: navMenu,
+dropdowns: dropdownToggles.length
+});
 
-    if (menuToggle && navMenu) {
-        // Check if inline script has already attached listeners
-        // by checking if the elements already have a data attribute
-        if (!menuToggle.hasAttribute('data-menu-initialized')) {
-            console.log('âœ… Adding menu event listeners from animations.js');
-            menuToggle.addEventListener('click', (e) => {
-                console.log('ðŸ”¥ HAMBURGER CLICKED (from animations.js)!');
-                navMenu.classList.toggle('opt-active');
-                menuToggle.classList.toggle('opt-active');
-                console.log('Menu active:', navMenu.classList.contains('opt-active'));
-            });
-            menuToggle.setAttribute('data-menu-initialized', 'true');
-        } else {
-            console.log('â„¹ï¸ Menu already initialized by inline script, skipping animations.js listeners');
-        }
-    } else {
-        console.error('âŒ Menu elements NOT found!', {
-            toggle: !!menuToggle,
-            menu: !!navMenu
-        });
-    }
+if (menuToggle && navMenu) {
+// Check if inline script has already attached listeners
+// by checking if the elements already have a data attribute
+if (!menuToggle.hasAttribute('data-menu-initialized')) {
+console.log('âœ… Adding menu event listeners from animations.js');
+menuToggle.addEventListener('click', (e) => {
+console.log('ðŸ”¥ HAMBURGER CLICKED (from animations.js)!');
+navMenu.classList.toggle('opt-active');
+menuToggle.classList.toggle('opt-active');
+console.log('Menu active:', navMenu.classList.contains('opt-active'));
+});
+menuToggle.setAttribute('data-menu-initialized', 'true');
+} else {
+console.log('â„¹ï¸ Menu already initialized by inline script, skipping animations.js listeners');
+}
+} else {
+console.error('âŒ Menu elements NOT found!', {
+toggle: !!menuToggle,
+menu: !!navMenu
+});
+}
 
-    // Mobile dropdown functionality  
-    dropdownToggles.forEach(toggle => {
-        toggle.addEventListener('click', (e) => {
-            if (window.innerWidth <= 768) {
-                e.preventDefault();
-                const dropdown = toggle.parentElement;
-                dropdown.classList.toggle('opt-active');
-            }
-        });
-    });
+// Mobile dropdown functionality
+dropdownToggles.forEach(toggle => {
+toggle.addEventListener('click', (e) => {
+if (window.innerWidth <= 768) {
+e.preventDefault();
+const dropdown = toggle.parentElement;
+dropdown.classList.toggle('opt-active');
+}
+});
+});
 }
 
 // ============================================
 // 9. TESTIMONIALS SLIDER
 // ============================================
 function initTestimonialsSlider() {
-    const track = document.querySelector('.opt-testimonial-track');
-    if (!track) return;
+const track = document.querySelector('.opt-testimonial-track');
+if (!track) return;
 
-    const cards = Array.from(track.children);
-    const nextBtn = document.querySelector('.opt-testimonial-next');
-    const prevBtn = document.querySelector('.opt-testimonial-prev');
-    const dotsContainer = document.querySelector('.opt-testimonial-dots');
+const cards = Array.from(track.children);
+const nextBtn = document.querySelector('.opt-testimonial-next');
+const prevBtn = document.querySelector('.opt-testimonial-prev');
+const dotsContainer = document.querySelector('.opt-testimonial-dots');
 
-    if (!cards.length) return;
+if (!cards.length) return;
 
-    let currentIndex = 0;
+let currentIndex = 0;
 
-    // Clear existing dots if any
-    if (dotsContainer) {
-        dotsContainer.innerHTML = '';
+// Clear existing dots if any
+if (dotsContainer) {
+dotsContainer.innerHTML = '';
 
-        cards.forEach((_, index) => {
-            const dot = document.createElement('button');
-            dot.classList.add('opt-testimonial-dot');
-            if (index === 0) dot.classList.add('opt-active');
-            dot.setAttribute('aria-label', `Go to slide ${index + 1}`);
-            dot.addEventListener('click', () => {
-                goToSlide(index);
-            });
-            dotsContainer.appendChild(dot);
-        });
-    }
+cards.forEach((_, index) => {
+const dot = document.createElement('button');
+dot.classList.add('opt-testimonial-dot');
+if (index === 0) dot.classList.add('opt-active');
+dot.setAttribute('aria-label', `Go to slide ${index + 1}`);
+dot.addEventListener('click', () => {
+goToSlide(index);
+});
+dotsContainer.appendChild(dot);
+});
+}
 
-    const dots = dotsContainer ? Array.from(dotsContainer.children) : [];
+const dots = dotsContainer ? Array.from(dotsContainer.children) : [];
 
-    function goToSlide(index) {
-        if (index < 0) index = cards.length - 1;
-        if (index >= cards.length) index = 0;
+function goToSlide(index) {
+if (index < 0) index = cards.length - 1;
+if (index >= cards.length) index = 0;
 
-        currentIndex = index;
+currentIndex = index;
 
-        const offset = index * 100;
-        track.style.transform = `translateX(-${offset}%)`;
+const offset = index * 100;
+track.style.transform = `translateX(-${offset}%)`;
 
-        dots.forEach(d => d.classList.remove('opt-active'));
-        if (dots[currentIndex]) {
-            dots[currentIndex].classList.add('opt-active');
-        }
-    }
+dots.forEach(d => d.classList.remove('opt-active'));
+if (dots[currentIndex]) {
+dots[currentIndex].classList.add('opt-active');
+}
+}
 
-    if (nextBtn) {
-        nextBtn.addEventListener('click', () => {
-            goToSlide(currentIndex + 1);
-        });
-    }
+if (nextBtn) {
+nextBtn.addEventListener('click', () => {
+goToSlide(currentIndex + 1);
+});
+}
 
-    if (prevBtn) {
-        prevBtn.addEventListener('click', () => {
-            goToSlide(currentIndex - 1);
-        });
-    }
+if (prevBtn) {
+prevBtn.addEventListener('click', () => {
+goToSlide(currentIndex - 1);
+});
+}
 
-    // Initialize first slide
-    goToSlide(0);
+// Initialize first slide
+goToSlide(0);
 }
 
 // ============================================
 // INITIALIZE ALL EFFECTS
 // ============================================
 document.addEventListener('DOMContentLoaded', () => {
-    addScrollAnimations();
-    addRippleEffect();
-    // addParallaxEffect(); // Removed per user request
-    animateCounters();
-    addSmoothScroll();
-    initFAQ();
-    initMobileMenu();
-    initHeaderScroll();
-    initTestimonialsSlider();
+addScrollAnimations();
+addRippleEffect();
+// addParallaxEffect(); // Removed per user request
+animateCounters();
+addSmoothScroll();
+initFAQ();
+initMobileMenu();
+initHeaderScroll();
+initTestimonialsSlider();
 
-    console.log('Modern animations and interactions loaded');
+console.log('Modern animations and interactions loaded');
 });
 
 
@@ -2453,12 +2140,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
 
-	
-	
+
+
 </script><!-- end Simple Custom CSS and JS -->
 <!-- start Simple Custom CSS and JS -->
 <script type="text/javascript">
-/* Default comment here */ 
+/* Default comment here */
 
 </script>
 <!-- end Simple Custom CSS and JS -->

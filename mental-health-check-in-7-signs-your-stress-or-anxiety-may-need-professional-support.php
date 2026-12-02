@@ -8,80 +8,80 @@
 <link href="_external/gmpg.org/xfn/11/index.html" rel="profile"/>
 
 <script type="text/javascript">
-			window.flatStyles = window.flatStyles || ''
+window.flatStyles = window.flatStyles || ''
 
-			window.lightspeedOptimizeStylesheet = function () {
-				const currentStylesheet = document.querySelector( '.tcb-lightspeed-style:not([data-ls-optimized])' )
+window.lightspeedOptimizeStylesheet = function () {
+const currentStylesheet = document.querySelector( '.tcb-lightspeed-style:not([data-ls-optimized])' )
 
-				if ( currentStylesheet ) {
-					try {
-						if ( currentStylesheet.sheet && currentStylesheet.sheet.cssRules ) {
-							if ( window.flatStyles ) {
-								if ( this.optimizing ) {
-									setTimeout( window.lightspeedOptimizeStylesheet.bind( this ), 24 )
-								} else {
-									this.optimizing = true;
+if ( currentStylesheet ) {
+try {
+if ( currentStylesheet.sheet && currentStylesheet.sheet.cssRules ) {
+if ( window.flatStyles ) {
+if ( this.optimizing ) {
+setTimeout( window.lightspeedOptimizeStylesheet.bind( this ), 24 )
+} else {
+this.optimizing = true;
 
-									let rulesIndex = 0;
+let rulesIndex = 0;
 
-									while ( rulesIndex < currentStylesheet.sheet.cssRules.length ) {
-										const rule = currentStylesheet.sheet.cssRules[ rulesIndex ]
-										/* remove rules that already exist in the page */
-										if ( rule.type === CSSRule.STYLE_RULE && window.flatStyles.includes( `${rule.selectorText}{` ) ) {
-											currentStylesheet.sheet.deleteRule( rulesIndex )
-										} else {
-											rulesIndex ++
-										}
-									}
-									/* optimize, mark it such, move to the next file, append the styles we have until now */
-									currentStylesheet.setAttribute( 'data-ls-optimized', '1' )
+while ( rulesIndex < currentStylesheet.sheet.cssRules.length ) {
+const rule = currentStylesheet.sheet.cssRules[ rulesIndex ]
+/* remove rules that already exist in the page */
+if ( rule.type === CSSRule.STYLE_RULE && window.flatStyles.includes( `${rule.selectorText}{` ) ) {
+currentStylesheet.sheet.deleteRule( rulesIndex )
+} else {
+rulesIndex ++
+}
+}
+/* optimize, mark it such, move to the next file, append the styles we have until now */
+currentStylesheet.setAttribute( 'data-ls-optimized', '1' )
 
-									window.flatStyles += currentStylesheet.innerHTML
+window.flatStyles += currentStylesheet.innerHTML
 
-									this.optimizing = false
-								}
-							} else {
-								window.flatStyles = currentStylesheet.innerHTML
-								currentStylesheet.setAttribute( 'data-ls-optimized', '1' )
-							}
-						}
-					} catch ( error ) {
-						console.warn( error )
-					}
+this.optimizing = false
+}
+} else {
+window.flatStyles = currentStylesheet.innerHTML
+currentStylesheet.setAttribute( 'data-ls-optimized', '1' )
+}
+}
+} catch ( error ) {
+console.warn( error )
+}
 
-					if ( currentStylesheet.parentElement.tagName !== 'HEAD' ) {
-						/* always make sure that those styles end up in the head */
-						const stylesheetID = currentStylesheet.id;
-						/**
-						 * make sure that there is only one copy of the css
-						 * e.g display CSS
-						 */
-						if ( ( ! stylesheetID || ( stylesheetID && ! document.querySelector( `head #${stylesheetID}` ) ) ) ) {
-							document.head.prepend( currentStylesheet )
-						} else {
-							currentStylesheet.remove();
-						}
-					}
-				}
-			}
+if ( currentStylesheet.parentElement.tagName !== 'HEAD' ) {
+/* always make sure that those styles end up in the head */
+const stylesheetID = currentStylesheet.id;
+/**
+* make sure that there is only one copy of the css
+* e.g display CSS
+*/
+if ( ( ! stylesheetID || ( stylesheetID && ! document.querySelector( `head #${stylesheetID}` ) ) ) ) {
+document.head.prepend( currentStylesheet )
+} else {
+currentStylesheet.remove();
+}
+}
+}
+}
 
-			window.lightspeedOptimizeFlat = function ( styleSheetElement ) {
-				if ( document.querySelectorAll( 'link[href*="thrive_flat.css"]' ).length > 1 ) {
-					/* disable this flat if we already have one */
-					styleSheetElement.setAttribute( 'disabled', true )
-				} else {
-					/* if this is the first one, make sure he's in head */
-					if ( styleSheetElement.parentElement.tagName !== 'HEAD' ) {
-						document.head.append( styleSheetElement )
-					}
-				}
-			}
-		</script>
+window.lightspeedOptimizeFlat = function ( styleSheetElement ) {
+if ( document.querySelectorAll( 'link[href*="thrive_flat.css"]' ).length > 1 ) {
+/* disable this flat if we already have one */
+styleSheetElement.setAttribute( 'disabled', true )
+} else {
+/* if this is the first one, make sure he's in head */
+if ( styleSheetElement.parentElement.tagName !== 'HEAD' ) {
+document.head.append( styleSheetElement )
+}
+}
+}
+</script>
 <link href="wp-content/uploads/thrive/tcb-base-css-2972-1755248066.css" id="tcb-style-base-thrive_template-2972" media="all" rel="stylesheet" type="text/css"/><style class="tcb-lightspeed-style" id="tcb-style-template-thrive_template-2972" onload="typeof window.lightspeedOptimizeStylesheet === 'function' &amp;&amp; window.lightspeedOptimizeStylesheet()" type="text/css">@media (min-width: 300px){.tve-theme-2972 #wrapper{--footer-background-width: 100%;--top-background-width: 100%;--header-background-width: 100%;}.tve-theme-2972 .content-section [data-css="tve-u-16f89c22ba3"]{margin-top: 0px !important;margin-bottom: 0px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f89c2ebc1"]{top: 28px;left: 10px;float: left;z-index: 3;max-width: 673px;position: absolute !important;padding: 4px 10px 4px 0px !important;margin-top: 0px !important;margin-bottom: 0px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f89c467df"]{border-right: 2px solid var(--tcb-skin-color-1) !important;}.tve-theme-2972 .content-section .section-content{padding: 20px 40px 20px 80px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f89c805e8"]{text-align: right;--tve-line-height: 1.35em;min-height: 22px;--tve-font-weight: var(--g-bold-weight,bold);--tve-font-size: 68px;}.tve-theme-2972 .content-section .section-background{background-color: transparent !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-16f89e87f26"]{letter-spacing: 2px;text-transform: uppercase !important;font-size: 10px !important;font-weight: var(--g-bold-weight,bold) !important;color: rgba(0,0,0,0.4) !important;--tcb-applied-color: rgba(0,0,0,0.4) !important;padding-top: 0px !important;margin-top: 0px !important;padding-bottom: 0px !important;margin-bottom: 0px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f89e8f368"]{margin-top: 0px !important;margin-bottom: 0px !important;padding: 0px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f89e8f368"] .tve_social_items{font-size: 12px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f89e98101"]{padding: 0px !important;margin-bottom: 12px !important;position: relative !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f89eb68c9"]{font-size: 14px;width: 14px;height: 14px;position: relative;float: left;z-index: 3;margin-top: 0px !important;margin-bottom: 0px !important;margin-right: 8px !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-16f89eb68c9"] > :first-child{color: rgba(0,0,0,0.25);}.tve-theme-2972 .content-section [data-css="tve-u-16f89edb649"]{padding: 20px 0px !important;margin-bottom: 20px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f89ef6441"]::after{clear: both;}.tve-theme-2972 .content-section .tcb-post-list[data-css="tve-u-16f8a014a2f"] .post-wrapper.thrv_wrapper{width: calc(33.3333% - 13.3333px);}.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a37"] .tcb-button-link{border: none;background-color: transparent !important;padding-right: 24px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a33"]{margin-left: 0px;padding: 0px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a32"]{margin: 0px 0px 10px !important;background-color: rgb(248,248,248) !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a33"] > .tcb-flex-col > .tcb-col{justify-content: center;min-height: 70px;}.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a37"]{--tve-color: rgb(37,37,39);min-width: 100% !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a33"] > .tcb-flex-col{padding-left: 0px;}.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a38"]{margin: 0px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list .tcb-post-title[data-css="tve-u-16f8a014a38"] a,.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list .tcb-post-title[data-css="tve-u-16f8a014a38"]{font-size: 16px !important;font-weight: normal !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"]{border-top: 1px solid rgba(0,0,0,0.18);border-bottom: 1px solid rgba(0,0,0,0.18);padding-top: 20px !important;padding-bottom: 20px !important;margin-top: 15px !important;margin-bottom: 0px !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list .tcb-post-title[data-css="tve-u-16f8a014a38"]:hover a,:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list .tcb-post-title[data-css="tve-u-16f8a014a38"]:hover{color: rgb(0,143,255) !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a34"]{margin-top: 0px !important;margin-bottom: 0px !important;padding: 0px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a35"]{background-image: url("wp-content/uploads/2026/10/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support.webp") !important;background-size: cover !important;background-position: 50% 50% !important;background-attachment: scroll !important;background-repeat: no-repeat !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list .thrv-content-box [data-css="tve-u-16f8a014a36"]{min-height: 75px !important;}.tve-theme-2972 .content-section .tcb-post-list[data-css="tve-u-16f8a014a2f"] .post-wrapper.thrv_wrapper:not(:nth-child(n+4)){margin-top: 0px !important;}.tve-theme-2972 .content-section .tcb-post-list[data-css="tve-u-16f8a014a2f"] .post-wrapper.thrv_wrapper:not(:nth-child(3n)){margin-right: 20px !important;}.tve-theme-2972 .content-section .tcb-post-list[data-css="tve-u-16f8a014a2f"] .post-wrapper.thrv_wrapper:nth-child(3n){margin-right: 0px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f8a030d58"]{padding: 0px !important;background-image: none !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-16f8a0331a3"]{padding-top: 0px !important;margin-top: 0px !important;padding-bottom: 0px !important;margin-bottom: 0px !important;font-weight: var(--g-bold-weight,bold) !important;color: var(--tcb-skin-color-3) !important;--tcb-applied-color: var$(--tcb-skin-color-3) !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a37"] .tcb-button-link span{color: var(--tve-color,rgb(37,37,39));--tcb-applied-color: rgb(37,37,39);}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a37"]:hover .tcb-button-link span{color: var(--tve-color,var(--tcb-skin-color-0)) !important;--tcb-applied-color: var$(--tcb-skin-color-0) !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a37"]:hover{--tve-color: var(--tcb-skin-color-0) !important;}.tve-theme-2972 .content-section [data-css="tve-u-171303f9e88"]{margin-bottom: 0px !important;}.tve-theme-2972 .content-section [data-css="tve-u-17130612c5d"]{border-top: 1px solid rgba(0,0,0,0.12) !important;}.tve-theme-2972 .content-section [data-css="tve-u-172dc113ef3"]{float: none;padding: 0px !important;margin: 0px auto 40px !important;}.tve-theme-2972 .content-section [data-css="tve-u-1746d2d48e9"]{margin-top: 0px !important;margin-bottom: 0px !important;}.tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ea"]{padding-top: 0px !important;padding-bottom: 0px !important;}.tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ea"] > .tcb-flex-col > .tcb-col{justify-content: center;}.tve-theme-2972 .content-section [data-css="tve-u-1746d2d48eb"]::after{clear: both;}.tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ee"]::after{clear: both;}.tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ec"] .tcb-button-link{letter-spacing: 2px;border-radius: 100px;overflow: hidden;box-shadow: rgba(203,203,203,0.18) 0px 3px 12px 0px;--tve-applied-box-shadow: 0px 3px 12px 0px rgba(203,203,203,0.18);background-image: linear-gradient(rgb(255,255,255),rgb(255,255,255)) !important;--tve-applied-background-image: linear-gradient(rgb(255,255,255),rgb(255,255,255)) !important;background-size: auto !important;background-attachment: scroll !important;padding: 25px 40px !important;background-position: 50% 50% !important;background-repeat: no-repeat !important;}.tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ec"] .tcb-button-link span{color: rgb(255,255,255);--tcb-applied-color: #fff;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ec"] .tcb-button-link{font-size: var(--tve-font-size,13px) !important;}.tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ec"]{--tve-font-size: 13px;--tve-text-transform: uppercase;--tve-color: var(--tcb-local-color-804be);--tve-applied---tve-color: var$(--tcb-local-color-804be);--tcb-local-color-804be: var(--tcb-skin-color-0);--tcb-local-color-63c2f: rgb(34,46,62);float: left;z-index: 3;position: relative;min-width: 250px;--tcb-local-color-62516: var(--tcb-local-color-804be) !important;margin-bottom: 0px !important;margin-top: 0px !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ec"] .tcb-button-link span{text-transform: var(--tve-text-transform,uppercase);color: var(--tve-color,var(--tcb-local-color-804be));--tve-applied-color: var$(--tve-color,var$(--tcb-local-color-804be));--tcb-applied-color: var$(--tcb-local-color-804be);}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ec"]:hover .tcb-button-link span{color: var(--tve-color,var(--tcb-local-color-63c2f) ) !important;--tve-applied-color: var$(--tve-color,var$(--tcb-local-color-63c2f) ) !important;--tcb-applied-color: var$(--tcb-local-color-63c2f) !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ec"]:hover{--tve-color: var(--tcb-local-color-63c2f) !important;--tve-applied---tve-color: var$(--tcb-local-color-63c2f) !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ec"]:hover .tcb-button-link{box-shadow: rgba(203,203,203,0.18) 0px 14px 40px 0px !important;--tve-applied-box-shadow: 0px 14px 40px 0px rgba(203,203,203,0.18) !important;}.tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ef"] .tcb-button-link{letter-spacing: 2px;border-radius: 100px;overflow: hidden;box-shadow: rgba(203,203,203,0.18) 0px 3px 12px 0px;--tve-applied-box-shadow: 0px 3px 12px 0px rgba(203,203,203,0.18);background-image: linear-gradient(rgb(255,255,255),rgb(255,255,255)) !important;--tve-applied-background-image: linear-gradient(rgb(255,255,255),rgb(255,255,255)) !important;background-size: auto !important;background-attachment: scroll !important;padding: 25px 40px !important;background-position: 50% 50% !important;background-repeat: no-repeat !important;}.tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ef"] .tcb-button-link span{color: rgb(255,255,255);--tcb-applied-color: #fff;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ef"] .tcb-button-link{font-size: var(--tve-font-size,13px) !important;}.tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ef"]{--tve-font-size: 13px;--tve-text-transform: uppercase;--tve-color: var(--tcb-local-color-804be);--tve-applied---tve-color: var$(--tcb-local-color-804be);--tcb-local-color-804be: var(--tcb-skin-color-0);--tcb-local-color-63c2f: rgb(34,46,62);float: right;z-index: 3;position: relative;min-width: 250px;--tcb-local-color-62516: var(--tcb-local-color-804be) !important;margin-bottom: 0px !important;margin-top: 0px !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ef"] .tcb-button-link span{text-transform: var(--tve-text-transform,uppercase);color: var(--tve-color,var(--tcb-local-color-804be));--tve-applied-color: var$(--tve-color,var$(--tcb-local-color-804be));--tcb-applied-color: var$(--tcb-local-color-804be);}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ef"]:hover .tcb-button-link span{color: var(--tve-color,var(--tcb-local-color-63c2f) ) !important;--tve-applied-color: var$(--tve-color,var$(--tcb-local-color-63c2f) ) !important;--tcb-applied-color: var$(--tcb-local-color-63c2f) !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ef"]:hover{--tve-color: var(--tcb-local-color-63c2f) !important;--tve-applied---tve-color: var$(--tcb-local-color-63c2f) !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ef"]:hover .tcb-button-link{box-shadow: rgba(203,203,203,0.18) 0px 14px 40px 0px !important;--tve-applied-box-shadow: 0px 14px 40px 0px rgba(203,203,203,0.18) !important;}.tve-theme-2972 .content-section [data-css="tve-u-1746d2d48f0"]{--tcb-local-color-icon: rgb(34,46,62);--tcb-local-color-var: rgb(34,46,62);--tve-icon-size: 13px;}.tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ed"]{--tcb-local-color-icon: rgb(34,46,62);--tcb-local-color-var: rgb(34,46,62);--tve-icon-size: 13px;}.tve-theme-2972 .content-section .tcb-post-list[data-css="tve-u-16f8a014a2f"] .post-wrapper.thrv_wrapper:nth-child(n+4){margin-top: 20px !important;}.tve-theme-2972 .top-section .section-background{background-size: auto,cover !important;background-position: 50% 50%,50% 50% !important;background-attachment: scroll,scroll !important;background-repeat: no-repeat,no-repeat !important;background-image: linear-gradient(rgba(2,3,4,0.18) 22%,rgba(2,3,4,0.72) 100%),url("wp-content/uploads/2026/10/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support.webp") !important;}.tve-theme-2972 .top-section .section-content{display: flex;text-align: center;--tve-color: rgb(255,255,255);justify-content: flex-end;flex-direction: column;min-height: 528px !important;padding: 40px 20px 60px !important;}.tve-theme-2972 .top-section [data-css="tve-u-16ed08ce675"]{padding: 0px 0px 100px !important;margin-bottom: 0px !important;}:not(#tve) .tve-theme-2972 .top-section [data-css="tve-u-16f7f4f617e"]{color: rgb(255,255,255) !important;--tcb-applied-color: rgb(255,255,255) !important;padding-bottom: 0px !important;margin-bottom: 0px !important;font-size: 42px !important;font-weight: var(--g-bold-weight,bold) !important;}.tve-theme-2972 .top-section [data-css="tve-u-1707d75f09d"]{height: 75px;bottom: 0px;fill: rgb(255,255,255);}:not(#layout) .tve-theme-2972 #wrapper{--layout-content-width: 1320px;--layout-background-width: 1320px;}.tve-theme-2972 .top-section [data-css="tve-u-18016f87742"]{max-width: 1320px;min-height: 1px !important;}.tve-theme-2972 .top-section [data-css="tve-u-18016f87741"]{--tcb-local-color-1763d: var(--tcb-skin-color-1);--tcb-local-related-1763d: --tcb-skin-color-1;--tcb-local-default-1763d: rgba(47,139,231,0.5);--tcb-local-color-d62ff: var(--tcb-skin-color-0);--tcb-local-related-d62ff: --tcb-skin-color-0;--tcb-local-default-d62ff: rgb(47,138,231);padding: 20px 40px 10px !important;}.tve-theme-2972 .top-section [data-css="tve-u-18016f95704"]{float: left;z-index: 3;position: relative;--tve-alignment: left;margin-top: 0px !important;margin-bottom: 0px !important;padding: 0px !important;}.tve-theme-2972 .top-section [data-css="tve-u-18016f95709"]::after{clear: both;}.tve-theme-2972 .top-section [data-css="tve-u-18016f95d3a"]{max-width: 79.7%;}.tve-theme-2972 .top-section [data-css="tve-u-18016f95d5f"]{max-width: 20.3%;}.tve-theme-2972 .top-section [data-css="tve-u-18016fd96a6"]{background-color: rgb(22,60,99) !important;--background-color: rgb(22,60,99) !important;--tve-applied-background-color: rgb(22,60,99) !important;}.tve-theme-2972 .top-section [data-css="tve-u-18016fdcc48"]{padding-top: 0px !important;padding-bottom: 0px !important;}.tve-theme-2972 .top-section{margin-top: -125px !important;}.tve-theme-2972 .top-section [data-css="tve-u-18016fedd95"]{float: right;z-index: 3;position: relative;--tve-alignment: right;--tcb-local-color-f3080: rgb(255,255,255) !important;--tcb-local-color-f2bba: rgba(255,255,255,0.5) !important;--tcb-local-color-trewq: rgba(255,255,255,0.7) !important;--tcb-local-color-poiuy: rgba(255,255,255,0.35) !important;--tcb-local-color-f83d7: rgba(255,255,255,0.4) !important;--tcb-local-color-frty6: rgba(255,255,255,0.2) !important;--tcb-local-color-flktr: rgba(255,255,255,0.8) !important;margin-top: 5px !important;}.tve-theme-2972 .top-section [data-css="tve-u-18016ff5240"]::after{clear: both;}.tve-theme-2972 .top-section [data-css="tve-u-18016fedd95"] .tve_social_items{font-size: 13px !important;}.tve-theme-2972 .top-section [data-css="tve-u-18016ff74d3"]{font-size: 13px !important;}:not(#tve) .tve-theme-2972 .top-section :not(#tve) [data-css="tve-u-18017074da8"]:hover svg.tcb-icon,:not(#tve) .tve-theme-2972 .top-section :not(#tve) [data-css="tve-u-18017074da8"]:hover .tve_s_icon .tve_sc_icon{color: rgb(255,179,121) !important;--tve-applied-color: rgb(255,179,121) !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-180216a551b"]{font-weight: var(--g-bold-weight,bold) !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-198aceccf90"]{font-weight: var(--g-bold-weight,bold) !important;font-size: 15px !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-198acecd92e"]{font-weight: var(--g-bold-weight,bold) !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-198acf15da0"]{font-size: 15px !important;}}@media (max-width: 1023px){.tve-theme-2972 .content-section .tcb-post-list[data-css="tve-u-16f8a014a2f"] .post-wrapper.thrv_wrapper{width: calc(33.3333% - 13.3333px);}.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a32"]{margin-bottom: 10px !important;}.tve-theme-2972 .content-section .section-content{padding: 20px !important;}.tve-theme-2972 .content-section .tcb-post-list[data-css="tve-u-16f8a014a2f"] .post-wrapper.thrv_wrapper:not(:nth-child(n+4)){margin-top: 0px !important;}.tve-theme-2972 .content-section .tcb-post-list[data-css="tve-u-16f8a014a2f"] .post-wrapper.thrv_wrapper:not(:nth-child(3n)){margin-right: 20px !important;}.tve-theme-2972 .content-section .tcb-post-list[data-css="tve-u-16f8a014a2f"] .post-wrapper.thrv_wrapper:nth-child(3n){margin-right: 0px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f89c2ebc1"]{float: none;top: 0px;left: 0px;max-width: 100%;padding-left: 14px !important;margin-top: 0px !important;position: relative !important;margin-bottom: 15px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f89ef6441"]::after{clear: both;}.tve-theme-2972 .content-section [data-css="tve-u-16f89c467df"]{border-right: none !important;border-left: 2px solid var(--tcb-skin-color-1) !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f89c22ba3"]{max-width: 100%;margin-top: 0px !important;}.tve-theme-2972 .content-section [data-css="tve-u-171303f9e88"]{max-width: 100%;float: left;z-index: 3;position: relative;margin-bottom: 0px !important;}.tve-theme-2972 .content-section [data-css="tve-u-17130439c0e"]::after{clear: both;}.tve-theme-2972 .top-section .section-content{min-height: 487px !important;padding: 40px 40px 60px !important;}.tve-theme-2972 .top-section [data-css="tve-u-18016f87741"]{padding: 40px !important;}}@media (max-width: 767px){.tve-theme-2972 .content-section .tcb-post-list[data-css="tve-u-16f8a014a2f"] .post-wrapper.thrv_wrapper{width: calc(100% + 0px);}.tve-theme-2972 .content-section .tcb-post-list[data-css="tve-u-16f8a014a2f"] .post-wrapper.thrv_wrapper:nth-child(n+2){margin-top: 30px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a33"]{flex-wrap: nowrap !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list .post-wrapper{min-width: 100%;}.tve-theme-2972 .content-section .tcb-post-list[data-css="tve-u-16f8a014a2f"] .post-wrapper.thrv_wrapper:not(:nth-child(n+2)){margin-top: 0px !important;}.tve-theme-2972 .content-section .tcb-post-list[data-css="tve-u-16f8a014a2f"] .post-wrapper.thrv_wrapper:nth-child(n){margin-right: 0px !important;}.tve-theme-2972 .content-section .section-content{padding: 20px 10px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f89c22ba3"]{margin-top: 0px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f89c2ebc1"]{float: left;z-index: 3;position: relative;margin-left: auto !important;margin-right: auto !important;padding-top: 2px !important;padding-bottom: 2px !important;}.tve-theme-2972 .content-section [data-css="tve-u-16f89ef6441"]::after{clear: both;}.tve-theme-2972 .content-section [data-css="tve-u-171303f9e88"]{margin-bottom: 0px !important;}.tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ec"]{float: none;--tve-font-size: 11px;min-width: 100% !important;}.tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ef"]{float: none;--tve-font-size: 11px;min-width: 100% !important;margin-top: 10px !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ec"] .tcb-button-link{font-size: var(--tve-font-size,11px) !important;}:not(#tve) .tve-theme-2972 .content-section [data-css="tve-u-1746d2d48ef"] .tcb-button-link{font-size: var(--tve-font-size,11px) !important;}.tve-theme-2972 .top-section .section-content{justify-content: flex-end;display: flex;flex-direction: column;padding: 20px 20px 40px !important;min-height: 329px !important;}.tve-theme-2972 .top-section [data-css="tve-u-18016f87741"]{padding: 30px 20px !important;}.tve-theme-2972 .top-section [data-css="tve-u-16ed08ce675"]{padding-bottom: 50px !important;}:not(#tve) .tve-theme-2972 .top-section [data-css="tve-u-18017085d9b"]{font-size: 24px !important;}:not(#tve) .tve-theme-2972 .top-section [data-css="tve-u-16f7f4f617e"]{font-size: 38px !important;}}</style>
 <!-- Google Tag Manager for WordPress by gtm4wp.com -->
 <script data-cfasync="false" data-pagespeed-no-defer="">
-	var gtm4wp_datalayer_name = "dataLayer";
-	var dataLayer = dataLayer || [];
+var gtm4wp_datalayer_name = "dataLayer";
+var dataLayer = dataLayer || [];
 </script>
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
@@ -140,7 +140,7 @@
 <link data-perf-bundle="1" href="wp-content/cache/perf/css/b_3be575df.css" rel="stylesheet" type="text/css"/>
 
 
-<style id="thrive-default-styles" type="text/css">@media (min-width: 300px) { .tcb-style-wrap h1{ color:var(--tcb-skin-color-4);--tcb-applied-color:var$(--tcb-skin-color-4);font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);font-size:40px;background-color:rgba(0, 0, 0, 0);font-style:normal;margin:0px;padding-top:0px;padding-bottom:24px;text-decoration:rgba(10, 10, 10, 0.85);text-transform:none;border-left:0px none rgba(10, 10, 10, 0.85);line-height:1.3em;--tcb-typography-font-family:Barlow;--g-bold-weight:700;--tcb-typography-color:var(--tcb-skin-color-4);--tve-applied-color:var$(--tcb-skin-color-4);--tcb-typography-font-weight:var(--g-regular-weight, normal); }.tcb-style-wrap h2{ font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);color:var(--tcb-skin-color-4);--tcb-applied-color:var$(--tcb-skin-color-4);padding-top:0px;margin-top:0px;padding-bottom:24px;margin-bottom:0px;font-size:34px;line-height:1.4em;--tcb-typography-font-family:Barlow;--g-bold-weight:700;--tcb-typography-font-weight:var(--g-regular-weight, normal); }.tcb-style-wrap h3{ font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);color:var(--tcb-skin-color-4);--tcb-applied-color:var$(--tcb-skin-color-4);padding-top:0px;margin-top:0px;padding-bottom:24px;margin-bottom:0px;font-size:24px;line-height:1.4em;--tcb-typography-font-family:Barlow;--g-bold-weight:700;--tcb-typography-font-weight:var(--g-regular-weight, normal); }.tcb-style-wrap h4{ font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);color:var(--tcb-skin-color-4);--tcb-applied-color:var$(--tcb-skin-color-4);padding-top:0px;margin-top:0px;padding-bottom:24px;margin-bottom:0px;font-size:20px;line-height:1.4em;--tcb-typography-font-family:Barlow;--g-bold-weight:700;--tcb-typography-font-weight:var(--g-regular-weight, normal); }.tcb-style-wrap h5{ font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);color:var(--tcb-skin-color-4);--tcb-applied-color:var$(--tcb-skin-color-4);padding-top:0px;margin-top:0px;padding-bottom:24px;margin-bottom:0px;line-height:1.4em;--tcb-typography-font-family:Barlow;--g-bold-weight:700;--tcb-typography-font-weight:var(--g-regular-weight, normal); }.tcb-style-wrap h6{ font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);color:var(--tcb-skin-color-4);--tcb-applied-color:var$(--tcb-skin-color-4);padding-top:0px;margin-top:0px;padding-bottom:24px;margin-bottom:0px;line-height:1.6em;--tcb-typography-font-family:Barlow;--g-bold-weight:700;--tcb-typography-font-weight:var(--g-regular-weight, normal); }.tcb-style-wrap p{ color:rgb(42, 42, 42);--tcb-applied-color:rgb(42, 42, 42);font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);font-size:18px;padding-top:0px;margin-top:0px;padding-bottom:24px;margin-bottom:0px;--tcb-typography-font-family:Barlow;--tcb-typography-color:rgb(42, 42, 42);--tve-applied-color:rgb(42, 42, 42);--tcb-typography-font-size:18px;--g-bold-weight:700; }:not(.inc) .thrv_text_element a:not(.tcb-button-link), :not(.inc) .tcb-styled-list a, :not(.inc) .tcb-numbered-list a, .tve-input-option-text a, .tcb-post-content p a, .tcb-post-content li a, .tcb-post-content blockquote a, .tcb-post-content pre a{ --tcb-applied-color:var$(--tcb-skin-color-5);font-family:var(--tve-font-family, Barlow);--g-regular-weight:400;font-weight:var(--g-regular-weight, normal) ;font-size:18px;text-decoration-line:none;--eff:none;text-decoration-color:var(--eff-color, currentColor);color:var(--tcb-skin-color-0);--tve-font-family:Barlow; }:not(.inc) .thrv_text_element a:not(.tcb-button-link):hover, :not(.inc) .tcb-styled-list a:hover, :not(.inc) .tcb-numbered-list a:hover, .tve-input-option-text a:hover, .tcb-post-content p a:hover, .tcb-post-content li a:hover, .tcb-post-content blockquote a:hover, .tcb-post-content pre a:hover { text-decoration-line:none;--eff:none;text-decoration-color:var(--eff-color, currentColor);color:var(--tcb-skin-color-3); }.tcb-style-wrap ul:not([class*="menu"]), .tcb-style-wrap ol{ color:var(--tcb-skin-color-5);--tcb-applied-color:var$(--tcb-skin-color-5);font-family:Muli;--g-regular-weight:400;--g-bold-weight:800;font-weight:var(--g-regular-weight, normal);font-size:18px;margin-top:0px;margin-bottom:0px;padding-top:0px;padding-bottom:12px;padding-left:0px; }.tcb-style-wrap li:not([class*="menu"]){ color:rgb(42, 42, 42);--tcb-applied-color:rgb(42, 42, 42);font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);font-size:18px;line-height:1.4em;padding-bottom:16px;margin-bottom:0px;--tcb-typography-font-family:Barlow;--tcb-typography-color:rgb(42, 42, 42);--tve-applied-color:rgb(42, 42, 42); }.tcb-style-wrap blockquote{ color:var(--tcb-skin-color-5);--tcb-applied-color:var$(--tcb-skin-color-5);font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);font-size:18px;padding-top:0px;padding-bottom:0px;border-left:2px solid var(--tcb-skin-color-1);margin-top:0px;margin-bottom:24px;--tcb-typography-font-family:Barlow; }body, .tcb-plain-text{ color:var(--tcb-skin-color-5);--tcb-applied-color:var$(--tcb-skin-color-5);font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal);font-size:18px;--tcb-typography-font-family:Barlow; }.tcb-style-wrap pre{ font-family:Barlow;--tcb-typography-font-family:Barlow;--g-regular-weight:400;font-weight:var(--g-regular-weight, normal); } }@media (max-width: 1023px) { .tcb-style-wrap h1{ font-size:36px;padding-bottom:22px;margin-bottom:0px; }.tcb-style-wrap h2{ padding-bottom:22px;margin-bottom:0px;font-size:28px; }.tcb-style-wrap h3{ padding-bottom:22px;margin-bottom:0px;font-size:22px; }.tcb-style-wrap h4{ padding-bottom:22px;margin-bottom:0px; }.tcb-style-wrap h5{ padding-bottom:22px;margin-bottom:0px; }.tcb-style-wrap h6{ padding-bottom:22px;margin-bottom:0px; }.tcb-style-wrap p{ padding-bottom:22px;margin-bottom:0px;padding-top:0px;margin-top:0px; }.tcb-style-wrap ul:not([class*="menu"]), .tcb-style-wrap ol{ padding-top:0px;padding-bottom:4px; }.tcb-style-wrap li:not([class*="menu"]){ line-height:1.75em;--tcb-typography-line-height:1.75em;padding-bottom:14px;margin-bottom:0px; }.tcb-style-wrap blockquote{ margin-bottom:22px; } }@media (max-width: 767px) { .tcb-style-wrap h1{ font-size:28px;padding-bottom:20px;margin-bottom:0px; }.tcb-style-wrap h2{ font-size:24px;padding-bottom:20px;margin-bottom:0px; }.tcb-style-wrap h3{ font-size:22px;padding-bottom:20px;margin-bottom:0px; }.tcb-style-wrap h4{ font-size:20px;padding-bottom:20px;margin-bottom:0px; }.tcb-style-wrap h5{ padding-bottom:20px;margin-bottom:0px; }.tcb-style-wrap h6{ padding-bottom:20px;margin-bottom:0px; }.tcb-style-wrap p{ padding-bottom:20px;margin-bottom:0px;padding-top:0px;margin-top:0px;font-size:16px;--tcb-typography-font-size:16px; }.tcb-style-wrap ul:not([class*="menu"]), .tcb-style-wrap ol{ padding-left:0px;padding-bottom:4px;padding-top:0px; }.tcb-style-wrap li:not([class*="menu"]){ padding-bottom:10px;margin-bottom:0px;font-size:16px;--tcb-typography-font-size:16px; }.tcb-style-wrap blockquote{ margin-bottom:20px; } }</style>
+<link data-perf-bundle="1" href="wp-content/cache/perf/css/b_ccc6a6ed.css" rel="stylesheet" type="text/css"/>
 <link href="wp-content/uploads/2025/12/OPTIONS-ADDICTION-RECOVERY-2.webp" rel="icon" sizes="32x32"/>
 <link href="wp-content/uploads/2025/12/OPTIONS-ADDICTION-RECOVERY-2.webp" rel="icon" sizes="192x192"/>
 <link href="wp-content/uploads/2025/12/OPTIONS-ADDICTION-RECOVERY-2.webp" rel="apple-touch-icon"/>
@@ -148,422 +148,422 @@
 
 <style id="wp-custom-css" type="text/css">
 #testi button, input[type="button"], input[type="reset"], input[type="submit"] {
-    background: #ff7a14 !important;
-    color: #fff;
+background: #ff7a14 !important;
+color: #fff;
 }
 @media (min-width: 300px) {
-    .tve-theme-2972 .top-section {
-        margin-top: 1px !important;
-    }
+.tve-theme-2972 .top-section {
+margin-top: 1px !important;
+}
 }
 #top-headerbaar{
-	margin-top: -125px !important;
+margin-top: -125px !important;
 }
 
 /* Typography & Layout Matched with Previous Blogs */
 body, .tcb-style-wrap, .main-container, .tcb-post-content {
-    font-family: 'Barlow', sans-serif !important;
+font-family: 'Barlow', sans-serif !important;
 }
 .tve-theme-2972 .top-section .section-content {
-    text-shadow: 0 2px 8px rgba(0,0,0,0.7) !important;
+text-shadow: 0 2px 8px rgba(0,0,0,0.7) !important;
 }
 .tcb-post-content p {
-    font-family: 'Barlow', sans-serif !important;
-    font-size: 18px !important;
-    line-height: 1.6em !important;
-    color: rgb(42, 42, 42) !important;
-    margin-top: 0 !important;
-    margin-bottom: 24px !important;
-    padding: 0 !important;
+font-family: 'Barlow', sans-serif !important;
+font-size: 18px !important;
+line-height: 1.6em !important;
+color: rgb(42, 42, 42) !important;
+margin-top: 0 !important;
+margin-bottom: 24px !important;
+padding: 0 !important;
 }
 .tcb-post-content h2, .tcb-post-content .wp-block-heading:is(h2) {
-    font-family: 'Barlow', sans-serif !important;
-    font-size: 24px !important;
-    font-weight: 400 !important;
-    color: var(--tcb-skin-color-4, #0c1115) !important;
-    line-height: 1.4em !important;
-    margin-top: 32px !important;
-    margin-bottom: 16px !important;
-    padding-bottom: 0px !important;
-    letter-spacing: -0.24px !important;
+font-family: 'Barlow', sans-serif !important;
+font-size: 24px !important;
+font-weight: 400 !important;
+color: var(--tcb-skin-color-4, #0c1115) !important;
+line-height: 1.4em !important;
+margin-top: 32px !important;
+margin-bottom: 16px !important;
+padding-bottom: 0px !important;
+letter-spacing: -0.24px !important;
 }
 .tcb-post-content h3, .tcb-post-content .wp-block-heading:is(h3) {
-    font-family: 'Barlow', sans-serif !important;
-    font-size: 20px !important;
-    font-weight: 400 !important;
-    color: var(--tcb-skin-color-4, #0c1115) !important;
-    line-height: 1.4em !important;
-    margin-top: 26px !important;
-    margin-bottom: 14px !important;
-    padding-bottom: 0px !important;
+font-family: 'Barlow', sans-serif !important;
+font-size: 20px !important;
+font-weight: 400 !important;
+color: var(--tcb-skin-color-4, #0c1115) !important;
+line-height: 1.4em !important;
+margin-top: 26px !important;
+margin-bottom: 14px !important;
+padding-bottom: 0px !important;
 }
 .tcb-post-content h4, .tcb-post-content .wp-block-heading:is(h4) {
-    font-family: 'Barlow', sans-serif !important;
-    font-size: 18px !important;
-    font-weight: 400 !important;
-    color: var(--tcb-skin-color-4, #0c1115) !important;
-    line-height: 1.4em !important;
-    margin-top: 20px !important;
-    margin-bottom: 12px !important;
-    padding-bottom: 0px !important;
+font-family: 'Barlow', sans-serif !important;
+font-size: 18px !important;
+font-weight: 400 !important;
+color: var(--tcb-skin-color-4, #0c1115) !important;
+line-height: 1.4em !important;
+margin-top: 20px !important;
+margin-bottom: 12px !important;
+padding-bottom: 0px !important;
 }
 .tcb-post-content h2 strong, .tcb-post-content h3 strong, .tcb-post-content h4 strong,
 .tcb-post-content h2 b, .tcb-post-content h3 b, .tcb-post-content h4 b {
-    font-weight: 400 !important;
+font-weight: 400 !important;
 }
 .tcb-post-content ul.wp-block-list, .tcb-post-content ol.wp-block-list {
-    margin-top: 0 !important;
-    margin-bottom: 24px !important;
-    padding-left: 24px !important;
+margin-top: 0 !important;
+margin-bottom: 24px !important;
+padding-left: 24px !important;
 }
 .tcb-post-content li {
-    font-family: 'Barlow', sans-serif !important;
-    font-size: 18px !important;
-    color: rgb(42, 42, 42) !important;
-    line-height: 1.6em !important;
-    padding-bottom: 10px !important;
+font-family: 'Barlow', sans-serif !important;
+font-size: 18px !important;
+color: rgb(42, 42, 42) !important;
+line-height: 1.6em !important;
+padding-bottom: 10px !important;
 }
 .tcb-post-content p a, .tcb-post-content li a, .tcb-post-content a {
-    color: #2f8be7 !important;
-    text-decoration: none !important;
-    font-weight: 400 !important;
-    transition: color 0.2s ease;
+color: #2f8be7 !important;
+text-decoration: none !important;
+font-weight: 400 !important;
+transition: color 0.2s ease;
 }
 .tcb-post-content p a strong, .tcb-post-content li a strong, .tcb-post-content a strong,
 .tcb-post-content p a b, .tcb-post-content li a b, .tcb-post-content a b {
-    font-weight: 400 !important;
+font-weight: 400 !important;
 }
 .tcb-post-content p a:hover, .tcb-post-content li a:hover, .tcb-post-content a:hover {
-    color: #163c63 !important;
-    text-decoration: underline !important;
+color: #163c63 !important;
+text-decoration: underline !important;
 }
 .direct-answer-callout p {
-    color: #163c63 !important;
-    font-size: 17px !important;
-    line-height: 1.6 !important;
-    margin: 0 !important;
+color: #163c63 !important;
+font-size: 17px !important;
+line-height: 1.6 !important;
+margin: 0 !important;
 }
 .toc-block {
-    border-color: #e0e0e0 !important;
-    border-style: solid !important;
-    border-width: 1px !important;
-    background-color: #f8f9fa !important;
-    padding: 20px !important;
-    border-radius: 8px !important;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.04) !important;
-    margin-bottom: 25px !important;
+border-color: #e0e0e0 !important;
+border-style: solid !important;
+border-width: 1px !important;
+background-color: #f8f9fa !important;
+padding: 20px !important;
+border-radius: 8px !important;
+box-shadow: 0 2px 8px rgba(0,0,0,0.04) !important;
+margin-bottom: 25px !important;
 }
 .toc-block h3 {
-    margin-bottom: 12px !important;
-    font-size: 18px !important;
-    color: #163c63 !important;
-    font-weight: 600 !important;
+margin-bottom: 12px !important;
+font-size: 18px !important;
+color: #163c63 !important;
+font-weight: 600 !important;
 }
 .toc-block ul {
-    line-height: 1.7 !important;
+line-height: 1.7 !important;
 }
 .toc-block ul li a {
-    font-size: 16px !important;
-    color: #2f8be7 !important;
-    font-weight: 400 !important;
+font-size: 16px !important;
+color: #2f8be7 !important;
+font-weight: 400 !important;
 }
 .toc-block ul li a:hover {
-    color: #163c63 !important;
-    text-decoration: underline !important;
+color: #163c63 !important;
+text-decoration: underline !important;
 }
 .article-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 25px 0;
-    font-size: 16px;
-    background-color: #ffffff;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-    border-radius: 6px;
-    overflow: hidden;
+width: 100%;
+border-collapse: collapse;
+margin: 25px 0;
+font-size: 16px;
+background-color: #ffffff;
+box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+border-radius: 6px;
+overflow: hidden;
 }
 .article-table th {
-    background: #173c63;
-    color: #ffffff;
-    padding: 14px 16px;
-    text-align: left;
-    font-weight: 600;
+background: #173c63;
+color: #ffffff;
+padding: 14px 16px;
+text-align: left;
+font-weight: 600;
 }
 .article-table td {
-    padding: 13px 16px;
-    border-bottom: 1px solid #eef2f7;
-    color: #333333;
-    vertical-align: top;
+padding: 13px 16px;
+border-bottom: 1px solid #eef2f7;
+color: #333333;
+vertical-align: top;
 }
 .article-table tr:nth-child(even) {
-    background-color: #f8fafc;
+background-color: #f8fafc;
 }
 .article-table tr:hover {
-    background-color: #f0f7ff;
+background-color: #f0f7ff;
 }
 .in-content-cta {
-    background: #f8fafc;
-    border: 1px solid #dbeafe;
-    border-left: 5px solid #2f8be7;
-    padding: 24px;
-    border-radius: 8px;
-    margin: 32px 0;
-    box-shadow: 0 4px 14px rgba(47,139,231,0.08);
+background: #f8fafc;
+border: 1px solid #dbeafe;
+border-left: 5px solid #2f8be7;
+padding: 24px;
+border-radius: 8px;
+margin: 32px 0;
+box-shadow: 0 4px 14px rgba(47,139,231,0.08);
 }
 .in-content-cta h3 {
-    color: #173c63 !important;
-    margin-top: 0 !important;
-    margin-bottom: 10px !important;
-    font-size: 20px !important;
-    font-weight: 600 !important;
+color: #173c63 !important;
+margin-top: 0 !important;
+margin-bottom: 10px !important;
+font-size: 20px !important;
+font-weight: 600 !important;
 }
 .in-content-cta p {
-    color: #334155 !important;
-    font-size: 16px !important;
-    line-height: 1.6 !important;
-    margin-bottom: 18px !important;
+color: #334155 !important;
+font-size: 16px !important;
+line-height: 1.6 !important;
+margin-bottom: 18px !important;
 }
 .in-content-cta a.cta-link-btn {
-    display: inline-block;
-    background: #2f8be7 !important;
-    color: #ffffff !important;
-    font-weight: 600 !important;
-    font-size: 15px !important;
-    padding: 12px 26px !important;
-    border-radius: 6px !important;
-    text-decoration: none !important;
-    transition: background 0.2s ease;
+display: inline-block;
+background: #2f8be7 !important;
+color: #ffffff !important;
+font-weight: 600 !important;
+font-size: 15px !important;
+padding: 12px 26px !important;
+border-radius: 6px !important;
+text-decoration: none !important;
+transition: background 0.2s ease;
 }
 .in-content-cta a.cta-link-btn:hover {
-    background: #173c63 !important;
-    color: #ffffff !important;
+background: #173c63 !important;
+color: #ffffff !important;
 }
 .final-cta-card {
-    background: linear-gradient(135deg, #173c63 0%, #1e528a 100%) !important;
-    color: #ffffff !important;
-    padding: 38px 30px !important;
-    border-radius: 10px !important;
-    margin: 40px 0 !important;
-    text-align: center !important;
-    box-shadow: 0 10px 28px rgba(23,60,99,0.22) !important;
+background: linear-gradient(135deg, #173c63 0%, #1e528a 100%) !important;
+color: #ffffff !important;
+padding: 38px 30px !important;
+border-radius: 10px !important;
+margin: 40px 0 !important;
+text-align: center !important;
+box-shadow: 0 10px 28px rgba(23,60,99,0.22) !important;
 }
 .final-cta-card h3 {
-    color: #ffffff !important;
-    font-size: 24px !important;
-    font-weight: 600 !important;
-    margin-top: 0 !important;
-    margin-bottom: 14px !important;
+color: #ffffff !important;
+font-size: 24px !important;
+font-weight: 600 !important;
+margin-top: 0 !important;
+margin-bottom: 14px !important;
 }
 .final-cta-card p, .final-cta-card p.subtext {
-    color: #eaf2ff !important;
-    font-size: 17px !important;
-    line-height: 1.65 !important;
-    max-width: 720px !important;
-    margin: 0 auto 22px auto !important;
+color: #eaf2ff !important;
+font-size: 17px !important;
+line-height: 1.65 !important;
+max-width: 720px !important;
+margin: 0 auto 22px auto !important;
 }
 .final-cta-card a.main-cta-btn {
-    display: inline-block !important;
-    background-color: #ff7a14 !important;
-    color: #ffffff !important;
-    font-size: 16px !important;
-    font-weight: 700 !important;
-    letter-spacing: 0.8px !important;
-    text-transform: uppercase !important;
-    padding: 15px 36px !important;
-    border-radius: 50px !important;
-    text-decoration: none !important;
-    box-shadow: 0 4px 14px rgba(255,122,21,0.35) !important;
-    transition: all 0.2s ease;
+display: inline-block !important;
+background-color: #ff7a14 !important;
+color: #ffffff !important;
+font-size: 16px !important;
+font-weight: 700 !important;
+letter-spacing: 0.8px !important;
+text-transform: uppercase !important;
+padding: 15px 36px !important;
+border-radius: 50px !important;
+text-decoration: none !important;
+box-shadow: 0 4px 14px rgba(255,122,21,0.35) !important;
+transition: all 0.2s ease;
 }
 .final-cta-card a.main-cta-btn:hover {
-    background-color: #e6680a !important;
-    transform: translateY(-2px) !important;
-    box-shadow: 0 6px 18px rgba(255,122,21,0.45) !important;
+background-color: #e6680a !important;
+transform: translateY(-2px) !important;
+box-shadow: 0 6px 18px rgba(255,122,21,0.45) !important;
 }
 .final-cta-card .contact-meta, .final-cta-card .contact-meta p {
-    font-size: 15px !important;
-    color: #d0e3ff !important;
-    margin-top: 20px !important;
-    margin-bottom: 0 !important;
+font-size: 15px !important;
+color: #d0e3ff !important;
+margin-top: 20px !important;
+margin-bottom: 0 !important;
 }
 .final-cta-card .contact-meta a {
-    color: #ffffff !important;
-    font-weight: 600 !important;
-    text-decoration: underline !important;
+color: #ffffff !important;
+font-weight: 600 !important;
+text-decoration: underline !important;
 }
 .emergency-callout {
-    background: #fff5f5 !important;
-    border-left: 4px solid #e53e3e !important;
-    padding: 18px 22px !important;
-    border-radius: 6px !important;
-    margin: 28px 0 !important;
+background: #fff5f5 !important;
+border-left: 4px solid #e53e3e !important;
+padding: 18px 22px !important;
+border-radius: 6px !important;
+margin: 28px 0 !important;
 }
 .emergency-callout p {
-    color: #9b2c2c !important;
-    font-size: 16px !important;
-    margin: 0 !important;
-    line-height: 1.6 !important;
+color: #9b2c2c !important;
+font-size: 16px !important;
+margin: 0 !important;
+line-height: 1.6 !important;
 }
 .emergency-callout a {
-    color: #c53030 !important;
-    font-weight: 600 !important;
-    text-decoration: underline !important;
+color: #c53030 !important;
+font-weight: 600 !important;
+text-decoration: underline !important;
 }
 .rank-math-block {
-    margin: 25px 0 35px 0 !important;
+margin: 25px 0 35px 0 !important;
 }
 .rank-math-list-item {
-    margin-bottom: 22px !important;
+margin-bottom: 22px !important;
 }
 .rank-math-question {
-    font-size: 19px !important;
-    font-weight: 600 !important;
-    color: #163c63 !important;
-    line-height: 1.4em !important;
-    margin-top: 0 !important;
-    margin-bottom: 8px !important;
+font-size: 19px !important;
+font-weight: 600 !important;
+color: #163c63 !important;
+line-height: 1.4em !important;
+margin-top: 0 !important;
+margin-bottom: 8px !important;
 }
 .rank-math-answer p {
-    font-size: 17px !important;
-    line-height: 1.55em !important;
-    color: rgb(55, 65, 81) !important;
-    margin-bottom: 0 !important;
+font-size: 17px !important;
+line-height: 1.55em !important;
+color: rgb(55, 65, 81) !important;
+margin-bottom: 0 !important;
 }
 
 /* FAQ Section - Exact Index.php Matching Floating Style */
 .opt-section-faq {
-    padding: 50px 30px !important;
-    margin: 45px 0 !important;
-    background: linear-gradient(135deg, rgb(255, 245, 238) 0%, rgb(255, 223, 204) 100%) !important;
-    border-radius: 20px !important;
-    box-sizing: border-box !important;
+padding: 50px 30px !important;
+margin: 45px 0 !important;
+background: linear-gradient(135deg, rgb(255, 245, 238) 0%, rgb(255, 223, 204) 100%) !important;
+border-radius: 20px !important;
+box-sizing: border-box !important;
 }
 .opt-section-faq .opt-section-header {
-    text-align: center !important;
-    margin-bottom: 35px !important;
+text-align: center !important;
+margin-bottom: 35px !important;
 }
 .opt-section-faq .opt-section-header h2 {
-    font-family: 'Barlow', sans-serif !important;
-    font-size: 32px !important;
-    font-weight: 700 !important;
-    color: #0F2C3A !important;
-    margin: 0 0 10px 0 !important;
-    line-height: 1.3 !important;
-    text-align: center !important;
+font-family: 'Barlow', sans-serif !important;
+font-size: 32px !important;
+font-weight: 700 !important;
+color: #0F2C3A !important;
+margin: 0 0 10px 0 !important;
+line-height: 1.3 !important;
+text-align: center !important;
 }
 .opt-section-faq .opt-section-header p {
-    font-family: 'Barlow', sans-serif !important;
-    font-size: 16px !important;
-    color: #5A6B7C !important;
-    margin: 0 auto !important;
-    max-width: 650px !important;
-    line-height: 1.6 !important;
-    text-align: center !important;
-    padding: 0 !important;
+font-family: 'Barlow', sans-serif !important;
+font-size: 16px !important;
+color: #5A6B7C !important;
+margin: 0 auto !important;
+max-width: 650px !important;
+line-height: 1.6 !important;
+text-align: center !important;
+padding: 0 !important;
 }
 .opt-faq-accordion {
-    max-width: 950px !important;
-    margin: 0 auto !important;
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 20px !important;
+max-width: 950px !important;
+margin: 0 auto !important;
+display: flex !important;
+flex-direction: column !important;
+gap: 20px !important;
 }
 .opt-faq-item {
-    background: #ffffff !important;
-    border-radius: 16px !important;
-    border: 1px solid rgba(15, 44, 58, 0.1) !important;
-    overflow: hidden !important;
-    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
-    margin-bottom: 0 !important;
+background: #ffffff !important;
+border-radius: 16px !important;
+border: 1px solid rgba(15, 44, 58, 0.1) !important;
+overflow: hidden !important;
+transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
+margin-bottom: 0 !important;
 }
 .opt-faq-item:hover {
-    border-color: #FF7A15 !important;
-    box-shadow: 0 10px 30px rgba(15, 44, 58, 0.08) !important;
-    transform: translateY(-2px) !important;
+border-color: #FF7A15 !important;
+box-shadow: 0 10px 30px rgba(15, 44, 58, 0.08) !important;
+transform: translateY(-2px) !important;
 }
 .opt-faq-item.opt-active {
-    border-color: #FF7A15 !important;
-    box-shadow: 0 15px 45px rgba(255, 122, 21, 0.12) !important;
+border-color: #FF7A15 !important;
+box-shadow: 0 15px 45px rgba(255, 122, 21, 0.12) !important;
 }
 .opt-faq-question {
-    width: 100% !important;
-    padding: 24px 32px !important;
-    background: none !important;
-    border: none !important;
-    text-align: left !important;
-    cursor: pointer !important;
-    display: flex !important;
-    justify-content: space-between !important;
-    align-items: center !important;
-    font-family: 'Barlow', sans-serif !important;
-    font-size: 18px !important;
-    font-weight: 700 !important;
-    color: #0F2C3A !important;
-    transition: all 0.3s ease !important;
-    margin: 0 !important;
-    line-height: 1.4 !important;
-    box-shadow: none !important;
-    outline: none !important;
+width: 100% !important;
+padding: 24px 32px !important;
+background: none !important;
+border: none !important;
+text-align: left !important;
+cursor: pointer !important;
+display: flex !important;
+justify-content: space-between !important;
+align-items: center !important;
+font-family: 'Barlow', sans-serif !important;
+font-size: 18px !important;
+font-weight: 700 !important;
+color: #0F2C3A !important;
+transition: all 0.3s ease !important;
+margin: 0 !important;
+line-height: 1.4 !important;
+box-shadow: none !important;
+outline: none !important;
 }
 .opt-faq-question span:first-child {
-    font-weight: 700 !important;
-    color: inherit !important;
+font-weight: 700 !important;
+color: inherit !important;
 }
 .opt-faq-item.opt-active .opt-faq-question,
 .opt-faq-item.opt-active .opt-faq-question span:first-child {
-    color: #FF7A15 !important;
-    padding-bottom: 14px !important;
+color: #FF7A15 !important;
+padding-bottom: 14px !important;
 }
 .opt-faq-toggle {
-    font-size: 1.15rem !important;
-    color: #0F2C3A !important;
-    transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), color 0.3s ease !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    flex-shrink: 0 !important;
-    margin-left: 16px !important;
+font-size: 1.15rem !important;
+color: #0F2C3A !important;
+transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), color 0.3s ease !important;
+display: flex !important;
+align-items: center !important;
+justify-content: center !important;
+flex-shrink: 0 !important;
+margin-left: 16px !important;
 }
 .opt-faq-item.opt-active .opt-faq-toggle {
-    transform: rotate(180deg) !important;
-    color: #FF7A15 !important;
+transform: rotate(180deg) !important;
+color: #FF7A15 !important;
 }
 .opt-faq-answer {
-    max-height: 0;
-    overflow: hidden;
-    transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
-    background: #ffffff !important;
+max-height: 0;
+overflow: hidden;
+transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
+background: #ffffff !important;
 }
 .opt-faq-item.opt-active .opt-faq-answer {
-    max-height: 800px !important;
+max-height: 800px !important;
 }
 .opt-faq-answer p {
-    padding: 0 32px 28px 32px !important;
-    margin: 0 !important;
-    font-family: 'Barlow', sans-serif !important;
-    font-size: 16px !important;
-    line-height: 1.7 !important;
-    color: #4a5568 !important;
+padding: 0 32px 28px 32px !important;
+margin: 0 !important;
+font-family: 'Barlow', sans-serif !important;
+font-size: 16px !important;
+line-height: 1.7 !important;
+color: #4a5568 !important;
 }
 @media (max-width: 768px) {
-    .opt-section-faq {
-        padding: 30px 18px !important;
-        margin: 30px 0 !important;
-    }
-    .opt-faq-question {
-        padding: 20px 22px !important;
-        font-size: 16px !important;
-    }
-    .opt-faq-answer p {
-        padding: 0 22px 22px 22px !important;
-        font-size: 15px !important;
-    }
+.opt-section-faq {
+padding: 30px 18px !important;
+margin: 30px 0 !important;
+}
+.opt-faq-question {
+padding: 20px 22px !important;
+font-size: 16px !important;
+}
+.opt-faq-answer p {
+padding: 0 22px 22px 22px !important;
+font-size: 15px !important;
+}
 }
 </style>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-58G8N9XX"></script>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
 </script>
 </head>
 <body class="wp-singular post-template-default single single-post postid-5524 single-format-standard wp-theme-thrive-theme ehf-header ehf-footer ehf-template-thrive-theme ehf-stylesheet-thrive-theme tve-theme-2972 thrive-layout-20 elementor-default elementor-kit-4716">
@@ -926,302 +926,302 @@ body, .tcb-style-wrap, .main-container, .tcb-post-content {
 
 <!-- Section 10: FAQ (Exact Index.php Matching Floating Accordion) -->
 <section class="opt-section-faq" id="faq">
-    <div class="opt-container">
-        <div class="opt-section-header opt-text-center">
-            <h2>Frequently Asked Questions</h2>
-            <p>Get clear answers about psychiatric care, stress, anxiety evaluations, and what to expect</p>
-        </div>
-        <div class="opt-faq-accordion rank-math-block" id="faq-accordion">
-            <div class="opt-faq-item rank-math-list-item" id="faq-question-1">
-                <button type="button" class="opt-faq-question rank-math-question" aria-expanded="false">
-                    <span>How do I know if my stress is normal or if it has turned into clinical anxiety?</span>
-                    <span class="opt-faq-toggle"><i class="fas fa-chevron-down"></i></span>
-                </button>
-                <div class="opt-faq-answer rank-math-answer">
-                    <p>Normal stress fades once a situation passes, whereas clinical anxiety persists for weeks without a clear cause, creating constant dread, physical tension, and daily impairment.</p>
-                </div>
-            </div>
+<div class="opt-container">
+<div class="opt-section-header opt-text-center">
+<h2>Frequently Asked Questions</h2>
+<p>Get clear answers about psychiatric care, stress, anxiety evaluations, and what to expect</p>
+</div>
+<div class="opt-faq-accordion rank-math-block" id="faq-accordion">
+<div class="opt-faq-item rank-math-list-item" id="faq-question-1">
+<button type="button" class="opt-faq-question rank-math-question" aria-expanded="false">
+<span>How do I know if my stress is normal or if it has turned into clinical anxiety?</span>
+<span class="opt-faq-toggle"><i class="fas fa-chevron-down"></i></span>
+</button>
+<div class="opt-faq-answer rank-math-answer">
+<p>Normal stress fades once a situation passes, whereas clinical anxiety persists for weeks without a clear cause, creating constant dread, physical tension, and daily impairment.</p>
+</div>
+</div>
 
-            <div class="opt-faq-item rank-math-list-item" id="faq-question-2">
-                <button type="button" class="opt-faq-question rank-math-question" aria-expanded="false">
-                    <span>How long should I wait before seeking professional help for anxiety?</span>
-                    <span class="opt-faq-toggle"><i class="fas fa-chevron-down"></i></span>
-                </button>
-                <div class="opt-faq-answer rank-math-answer">
-                    <p>Seek professional care if symptoms persist for 2 to 4 consecutive weeks, especially when accompanied by severe insomnia, physical distress, or social avoidance.</p>
-                </div>
-            </div>
+<div class="opt-faq-item rank-math-list-item" id="faq-question-2">
+<button type="button" class="opt-faq-question rank-math-question" aria-expanded="false">
+<span>How long should I wait before seeking professional help for anxiety?</span>
+<span class="opt-faq-toggle"><i class="fas fa-chevron-down"></i></span>
+</button>
+<div class="opt-faq-answer rank-math-answer">
+<p>Seek professional care if symptoms persist for 2 to 4 consecutive weeks, especially when accompanied by severe insomnia, physical distress, or social avoidance.</p>
+</div>
+</div>
 
-            <div class="opt-faq-item rank-math-list-item" id="faq-question-3">
-                <button type="button" class="opt-faq-question rank-math-question" aria-expanded="false">
-                    <span>What should I expect during my first psychiatric evaluation at Options Psychiatry?</span>
-                    <span class="opt-faq-toggle"><i class="fas fa-chevron-down"></i></span>
-                </button>
-                <div class="opt-faq-answer rank-math-answer">
-                    <p>Your initial visit is a comprehensive, judgment-free clinical consultation evaluating your medical history and lifestyle to build a personalized care plan, from therapy to TMS.</p>
-                </div>
-            </div>
+<div class="opt-faq-item rank-math-list-item" id="faq-question-3">
+<button type="button" class="opt-faq-question rank-math-question" aria-expanded="false">
+<span>What should I expect during my first psychiatric evaluation at Options Psychiatry?</span>
+<span class="opt-faq-toggle"><i class="fas fa-chevron-down"></i></span>
+</button>
+<div class="opt-faq-answer rank-math-answer">
+<p>Your initial visit is a comprehensive, judgment-free clinical consultation evaluating your medical history and lifestyle to build a personalized care plan, from therapy to TMS.</p>
+</div>
+</div>
 
-            <div class="opt-faq-item rank-math-list-item" id="faq-question-4">
-                <button type="button" class="opt-faq-question rank-math-question" aria-expanded="false">
-                    <span>Will I automatically have to take daily medication if I see a psychiatrist?</span>
-                    <span class="opt-faq-toggle"><i class="fas fa-chevron-down"></i></span>
-                </button>
-                <div class="opt-faq-answer rank-math-answer">
-                    <p>No. We prioritize non-drug therapies and lifestyle adjustments first; medication is only prescribed when clinically necessary, starting at the lowest effective dose.</p>
-                </div>
-            </div>
+<div class="opt-faq-item rank-math-list-item" id="faq-question-4">
+<button type="button" class="opt-faq-question rank-math-question" aria-expanded="false">
+<span>Will I automatically have to take daily medication if I see a psychiatrist?</span>
+<span class="opt-faq-toggle"><i class="fas fa-chevron-down"></i></span>
+</button>
+<div class="opt-faq-answer rank-math-answer">
+<p>No. We prioritize non-drug therapies and lifestyle adjustments first; medication is only prescribed when clinically necessary, starting at the lowest effective dose.</p>
+</div>
+</div>
 
-            <div class="opt-faq-item rank-math-list-item" id="faq-question-5">
-                <button type="button" class="opt-faq-question rank-math-question" aria-expanded="false">
-                    <span>Can psychotherapy alone cure severe chronic anxiety?</span>
-                    <span class="opt-faq-toggle"><i class="fas fa-chevron-down"></i></span>
-                </button>
-                <div class="opt-faq-answer rank-math-answer">
-                    <p>Talk therapy works well for mild anxiety, but severe or chronic cases often require combining therapy with medication or TMS to reset a hyperactive nervous system.</p>
-                </div>
-            </div>
+<div class="opt-faq-item rank-math-list-item" id="faq-question-5">
+<button type="button" class="opt-faq-question rank-math-question" aria-expanded="false">
+<span>Can psychotherapy alone cure severe chronic anxiety?</span>
+<span class="opt-faq-toggle"><i class="fas fa-chevron-down"></i></span>
+</button>
+<div class="opt-faq-answer rank-math-answer">
+<p>Talk therapy works well for mild anxiety, but severe or chronic cases often require combining therapy with medication or TMS to reset a hyperactive nervous system.</p>
+</div>
+</div>
 
-            <div class="opt-faq-item rank-math-list-item" id="faq-question-6">
-                <button type="button" class="opt-faq-question rank-math-question" aria-expanded="false">
-                    <span>What is the difference between seeing a therapist and seeing a psychiatrist?</span>
-                    <span class="opt-faq-toggle"><i class="fas fa-chevron-down"></i></span>
-                </button>
-                <div class="opt-faq-answer rank-math-answer">
-                    <p>Therapists provide talk therapy and behavioral coping tools, while psychiatrists are medical doctors who diagnose biological causes, prescribe medications, and provide TMS.</p>
-                </div>
-            </div>
+<div class="opt-faq-item rank-math-list-item" id="faq-question-6">
+<button type="button" class="opt-faq-question rank-math-question" aria-expanded="false">
+<span>What is the difference between seeing a therapist and seeing a psychiatrist?</span>
+<span class="opt-faq-toggle"><i class="fas fa-chevron-down"></i></span>
+</button>
+<div class="opt-faq-answer rank-math-answer">
+<p>Therapists provide talk therapy and behavioral coping tools, while psychiatrists are medical doctors who diagnose biological causes, prescribe medications, and provide TMS.</p>
+</div>
+</div>
 
-            <div class="opt-faq-item rank-math-list-item" id="faq-question-7">
-                <button type="button" class="opt-faq-question rank-math-question" aria-expanded="false">
-                    <span>Does Options Psychiatry provide telehealth services across Pennsylvania?</span>
-                    <span class="opt-faq-toggle"><i class="fas fa-chevron-down"></i></span>
-                </button>
-                <div class="opt-faq-answer rank-math-answer">
-                    <p>Yes. We offer secure, HIPAA-compliant telepsychiatry across all of Pennsylvania, in addition to in-person consultations at our Reading, PA clinic.</p>
-                </div>
-            </div>
+<div class="opt-faq-item rank-math-list-item" id="faq-question-7">
+<button type="button" class="opt-faq-question rank-math-question" aria-expanded="false">
+<span>Does Options Psychiatry provide telehealth services across Pennsylvania?</span>
+<span class="opt-faq-toggle"><i class="fas fa-chevron-down"></i></span>
+</button>
+<div class="opt-faq-answer rank-math-answer">
+<p>Yes. We offer secure, HIPAA-compliant telepsychiatry across all of Pennsylvania, in addition to in-person consultations at our Reading, PA clinic.</p>
+</div>
+</div>
 
-            <div class="opt-faq-item rank-math-list-item" id="faq-question-8">
-                <button type="button" class="opt-faq-question rank-math-question" aria-expanded="false">
-                    <span>How does untreated chronic stress affect the physical body over time?</span>
-                    <span class="opt-faq-toggle"><i class="fas fa-chevron-down"></i></span>
-                </button>
-                <div class="opt-faq-answer rank-math-answer">
-                    <p>Prolonged stress elevates cortisol, increasing long-term risks of hypertension, cardiovascular strain, gut dysfunction (IBS), chronic fatigue, and memory fog.</p>
-                </div>
-            </div>
-        </div>
-    </div>
+<div class="opt-faq-item rank-math-list-item" id="faq-question-8">
+<button type="button" class="opt-faq-question rank-math-question" aria-expanded="false">
+<span>How does untreated chronic stress affect the physical body over time?</span>
+<span class="opt-faq-toggle"><i class="fas fa-chevron-down"></i></span>
+</button>
+<div class="opt-faq-answer rank-math-answer">
+<p>Prolonged stress elevates cortisol, increasing long-term risks of hypertension, cardiovascular strain, gut dysfunction (IBS), chronic fatigue, and memory fog.</p>
+</div>
+</div>
+</div>
+</div>
 </section>
 
 <script>
 (function() {
-    function initFaqFloatingAccordion() {
-        const accordion = document.getElementById('faq-accordion');
-        if (!accordion) return;
-        
-        // Remove existing listener if any by checking a flag
-        if (accordion.getAttribute('data-init') === '1') return;
-        accordion.setAttribute('data-init', '1');
+function initFaqFloatingAccordion() {
+const accordion = document.getElementById('faq-accordion');
+if (!accordion) return;
 
-        accordion.addEventListener('click', function(e) {
-            const btn = e.target.closest('.opt-faq-question');
-            if (!btn) return;
-            e.preventDefault();
+// Remove existing listener if any by checking a flag
+if (accordion.getAttribute('data-init') === '1') return;
+accordion.setAttribute('data-init', '1');
 
-            const item = btn.closest('.opt-faq-item');
-            if (!item) return;
-            const isActive = item.classList.contains('opt-active');
+accordion.addEventListener('click', function(e) {
+const btn = e.target.closest('.opt-faq-question');
+if (!btn) return;
+e.preventDefault();
 
-            // Close all sibling cards
-            accordion.querySelectorAll('.opt-faq-item').forEach(function(sibling) {
-                if (sibling !== item) {
-                    sibling.classList.remove('opt-active');
-                    const b = sibling.querySelector('.opt-faq-question');
-                    if (b) b.setAttribute('aria-expanded', 'false');
-                }
-            });
+const item = btn.closest('.opt-faq-item');
+if (!item) return;
+const isActive = item.classList.contains('opt-active');
 
-            // Toggle selected card
-            if (isActive) {
-                item.classList.remove('opt-active');
-                btn.setAttribute('aria-expanded', 'false');
-            } else {
-                item.classList.add('opt-active');
-                btn.setAttribute('aria-expanded', 'true');
-            }
-        });
-    }
+// Close all sibling cards
+accordion.querySelectorAll('.opt-faq-item').forEach(function(sibling) {
+if (sibling !== item) {
+sibling.classList.remove('opt-active');
+const b = sibling.querySelector('.opt-faq-question');
+if (b) b.setAttribute('aria-expanded', 'false');
+}
+});
 
-    if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', initFaqFloatingAccordion);
-    } else {
-        initFaqFloatingAccordion();
-    }
+// Toggle selected card
+if (isActive) {
+item.classList.remove('opt-active');
+btn.setAttribute('aria-expanded', 'false');
+} else {
+item.classList.add('opt-active');
+btn.setAttribute('aria-expanded', 'true');
+}
+});
+}
+
+if (document.readyState === 'loading') {
+document.addEventListener('DOMContentLoaded', initFaqFloatingAccordion);
+} else {
+initFaqFloatingAccordion();
+}
 })();
 </script>
 
 <!-- Schema Markup in JSON-LD -->
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "@id": "https://www.optionspa.com/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support#article",
-      "headline": "Mental Health Check-In: 7 Signs Your Stress or Anxiety May Need Professional Support",
-      "description": "Learn the 7 clear signs that stress or anxiety has crossed the threshold into requiring professional psychiatric care, along with evidence-based treatment options in Reading, PA.",
-      "image": "https://www.optionspa.com/wp-content/uploads/2026/10/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support.webp",
-      "author": {
-        "@type": "Person",
-        "name": "Dr. Cyntrell Crawford",
-        "jobTitle": "Board-Certified Psychiatrist",
-        "worksFor": {
-          "@type": "MedicalClinic",
-          "name": "Options Psychiatry",
-          "url": "https://www.optionspa.com"
-        }
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Options Psychiatry",
-        "url": "https://www.optionspa.com",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.optionspa.com/wp-content/uploads/2022/04/OPTIONS-ADDICTION-RECOVERY.png"
-        }
-      },
-      "datePublished": "2026-10-13T09:30:00-04:00",
-      "dateModified": "2026-10-13T09:30:00-04:00",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.optionspa.com/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support"
-      },
-      "keywords": [
-        "Mental Health Check-In: 7 Signs Your Stress or Anxiety May Need Professional Support",
-        "signs your stress or anxiety need professional support",
-        "mental health check-in",
-        "when to see a psychiatrist for anxiety",
-        "stress vs anxiety difference",
-        "physical symptoms of chronic anxiety",
-        "Options Psychiatry Reading PA",
-        "psychiatric evaluation Pennsylvania",
-        "TMS therapy for anxiety"
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://www.optionspa.com/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How do I know if my stress is normal or if it has turned into clinical anxiety?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Normal stress fades once a situation passes, whereas clinical anxiety persists for weeks without a clear cause, creating constant dread, physical tension, and daily impairment."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long should I wait before seeking professional help for anxiety?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Seek professional care if symptoms persist for 2 to 4 consecutive weeks, especially when accompanied by severe insomnia, physical distress, or social avoidance."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What should I expect during my first psychiatric evaluation at Options Psychiatry?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Your initial visit is a comprehensive, judgment-free clinical consultation evaluating your medical history and lifestyle to build a personalized care plan, from therapy to TMS."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will I automatically have to take daily medication if I see a psychiatrist?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. We prioritize non-drug therapies and lifestyle adjustments first; medication is only prescribed when clinically necessary, starting at the lowest effective dose."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can psychotherapy alone cure severe chronic anxiety?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Talk therapy works well for mild anxiety, but severe or chronic cases often require combining therapy with medication or TMS to reset a hyperactive nervous system."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the difference between seeing a therapist and seeing a psychiatrist?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Therapists provide talk therapy and behavioral coping tools, while psychiatrists are medical doctors who diagnose biological causes, prescribe medications, and provide TMS."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does Options Psychiatry provide telehealth services across Pennsylvania?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. We offer secure, HIPAA-compliant telepsychiatry across all of Pennsylvania, in addition to in-person consultations at our Reading, PA clinic."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does untreated chronic stress affect the physical body over time?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Prolonged stress elevates cortisol, increasing long-term risks of hypertension, cardiovascular strain, gut dysfunction (IBS), chronic fatigue, and memory fog."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "MedicalClinic",
-      "@id": "https://www.optionspa.com/#organization",
-      "name": "Options Psychiatry",
-      "url": "https://www.optionspa.com",
-      "logo": "https://www.optionspa.com/wp-content/uploads/2022/04/OPTIONS-ADDICTION-RECOVERY.png",
-      "telephone": "(610) 741-6567",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "2211 Quarry Drive, Suite E56",
-        "addressLocality": "Reading",
-        "addressRegion": "PA",
-        "postalCode": "19609",
-        "addressCountry": "US"
-      },
-      "medicalSpecialty": "Psychiatry"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://www.optionspa.com/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.optionspa.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Blog",
-          "item": "https://www.optionspa.com/blog"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Mental Health Check-In: 7 Signs Your Stress or Anxiety May Need Professional Support",
-          "item": "https://www.optionspa.com/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support"
-        }
-      ]
-    }
-  ]
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "Article",
+"@id": "https://www.optionspa.com/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support#article",
+"headline": "Mental Health Check-In: 7 Signs Your Stress or Anxiety May Need Professional Support",
+"description": "Learn the 7 clear signs that stress or anxiety has crossed the threshold into requiring professional psychiatric care, along with evidence-based treatment options in Reading, PA.",
+"image": "https://www.optionspa.com/wp-content/uploads/2026/10/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support.webp",
+"author": {
+"@type": "Person",
+"name": "Dr. Cyntrell Crawford",
+"jobTitle": "Board-Certified Psychiatrist",
+"worksFor": {
+"@type": "MedicalClinic",
+"name": "Options Psychiatry",
+"url": "https://www.optionspa.com"
+}
+},
+"publisher": {
+"@type": "Organization",
+"name": "Options Psychiatry",
+"url": "https://www.optionspa.com",
+"logo": {
+"@type": "ImageObject",
+"url": "https://www.optionspa.com/wp-content/uploads/2022/04/OPTIONS-ADDICTION-RECOVERY.png"
+}
+},
+"datePublished": "2026-10-13T09:30:00-04:00",
+"dateModified": "2026-10-13T09:30:00-04:00",
+"mainEntityOfPage": {
+"@type": "WebPage",
+"@id": "https://www.optionspa.com/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support"
+},
+"keywords": [
+"Mental Health Check-In: 7 Signs Your Stress or Anxiety May Need Professional Support",
+"signs your stress or anxiety need professional support",
+"mental health check-in",
+"when to see a psychiatrist for anxiety",
+"stress vs anxiety difference",
+"physical symptoms of chronic anxiety",
+"Options Psychiatry Reading PA",
+"psychiatric evaluation Pennsylvania",
+"TMS therapy for anxiety"
+]
+},
+{
+"@type": "FAQPage",
+"@id": "https://www.optionspa.com/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support#faq",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "How do I know if my stress is normal or if it has turned into clinical anxiety?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Normal stress fades once a situation passes, whereas clinical anxiety persists for weeks without a clear cause, creating constant dread, physical tension, and daily impairment."
+}
+},
+{
+"@type": "Question",
+"name": "How long should I wait before seeking professional help for anxiety?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Seek professional care if symptoms persist for 2 to 4 consecutive weeks, especially when accompanied by severe insomnia, physical distress, or social avoidance."
+}
+},
+{
+"@type": "Question",
+"name": "What should I expect during my first psychiatric evaluation at Options Psychiatry?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Your initial visit is a comprehensive, judgment-free clinical consultation evaluating your medical history and lifestyle to build a personalized care plan, from therapy to TMS."
+}
+},
+{
+"@type": "Question",
+"name": "Will I automatically have to take daily medication if I see a psychiatrist?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "No. We prioritize non-drug therapies and lifestyle adjustments first; medication is only prescribed when clinically necessary, starting at the lowest effective dose."
+}
+},
+{
+"@type": "Question",
+"name": "Can psychotherapy alone cure severe chronic anxiety?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Talk therapy works well for mild anxiety, but severe or chronic cases often require combining therapy with medication or TMS to reset a hyperactive nervous system."
+}
+},
+{
+"@type": "Question",
+"name": "What is the difference between seeing a therapist and seeing a psychiatrist?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Therapists provide talk therapy and behavioral coping tools, while psychiatrists are medical doctors who diagnose biological causes, prescribe medications, and provide TMS."
+}
+},
+{
+"@type": "Question",
+"name": "Does Options Psychiatry provide telehealth services across Pennsylvania?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Yes. We offer secure, HIPAA-compliant telepsychiatry across all of Pennsylvania, in addition to in-person consultations at our Reading, PA clinic."
+}
+},
+{
+"@type": "Question",
+"name": "How does untreated chronic stress affect the physical body over time?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Prolonged stress elevates cortisol, increasing long-term risks of hypertension, cardiovascular strain, gut dysfunction (IBS), chronic fatigue, and memory fog."
+}
+}
+]
+},
+{
+"@type": "MedicalClinic",
+"@id": "https://www.optionspa.com/#organization",
+"name": "Options Psychiatry",
+"url": "https://www.optionspa.com",
+"logo": "https://www.optionspa.com/wp-content/uploads/2022/04/OPTIONS-ADDICTION-RECOVERY.png",
+"telephone": "(610) 741-6567",
+"address": {
+"@type": "PostalAddress",
+"streetAddress": "2211 Quarry Drive, Suite E56",
+"addressLocality": "Reading",
+"addressRegion": "PA",
+"postalCode": "19609",
+"addressCountry": "US"
+},
+"medicalSpecialty": "Psychiatry"
+},
+{
+"@type": "BreadcrumbList",
+"@id": "https://www.optionspa.com/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support#breadcrumb",
+"itemListElement": [
+{
+"@type": "ListItem",
+"position": 1,
+"name": "Home",
+"item": "https://www.optionspa.com/"
+},
+{
+"@type": "ListItem",
+"position": 2,
+"name": "Blog",
+"item": "https://www.optionspa.com/blog"
+},
+{
+"@type": "ListItem",
+"position": 3,
+"name": "Mental Health Check-In: 7 Signs Your Stress or Anxiety May Need Professional Support",
+"item": "https://www.optionspa.com/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support"
+}
+]
+}
+]
 }
 </script>
 
@@ -1305,7 +1305,7 @@ body, .tcb-style-wrap, .main-container, .tcb-post-content {
 <article class="post-item post-wrapper thrv_wrapper" style="margin-bottom:20px;">
 <div style="background:#ffffff;border-radius:12px;border:1px solid #e2e8f0;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,0.05);display:flex;flex-direction:column;height:100%;">
 <a href="does-anxiety-get-worse-over-time" style="display:block;height:180px;overflow:hidden;">
-<img decoding="async" height="188" width="535" src="wp-content/uploads/2026/09/does-anxiety-get-worse-over-time.jpg" alt="Does Anxiety Get Worse Over Time?" style="width:100%;height:100%;object-fit:cover;transition:transform 0.3s ease;">
+<img loading="lazy" decoding="async" height="188" width="535" src="wp-content/uploads/2026/09/does-anxiety-get-worse-over-time.jpg" alt="Does Anxiety Get Worse Over Time?" style="width:100%;height:100%;object-fit:cover;transition:transform 0.3s ease;">
 </a>
 <div style="padding:18px;display:flex;flex-direction:column;flex-grow:1;">
 <h4 style="margin:0 0 10px 0;font-size:17px;font-weight:700;line-height:1.4;"><a href="does-anxiety-get-worse-over-time" style="color:#173c63;text-decoration:none;">Does Anxiety Get Worse Over Time? Causes, Stages &amp; Treatments</a></h4>
@@ -1318,7 +1318,7 @@ body, .tcb-style-wrap, .main-container, .tcb-post-content {
 <article class="post-item post-wrapper thrv_wrapper" style="margin-bottom:20px;">
 <div style="background:#ffffff;border-radius:12px;border:1px solid #e2e8f0;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,0.05);display:flex;flex-direction:column;height:100%;">
 <a href="when-to-talk-to-a-mental-health-professional" style="display:block;height:180px;overflow:hidden;">
-<img decoding="async" height="667" width="1000" src="wp-content/uploads/2025/12/2149175160.webp" alt="When Should Someone Talk to a Mental Health Professional?" style="width:100%;height:100%;object-fit:cover;transition:transform 0.3s ease;">
+<img loading="lazy" decoding="async" height="667" width="1000" src="wp-content/uploads/2025/12/2149175160.webp" alt="When Should Someone Talk to a Mental Health Professional?" style="width:100%;height:100%;object-fit:cover;transition:transform 0.3s ease;">
 </a>
 <div style="padding:18px;display:flex;flex-direction:column;flex-grow:1;">
 <h4 style="margin:0 0 10px 0;font-size:17px;font-weight:700;line-height:1.4;"><a href="when-to-talk-to-a-mental-health-professional" style="color:#173c63;text-decoration:none;">When Should Someone Talk to a Mental Health Professional?</a></h4>
