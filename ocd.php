@@ -973,8 +973,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <i class="fa-solid fa-shield-halved"></i>
 </div>
 <div class="opt-feature-text">
-<h4>Evidence-Based</h4>
-<p>Guideline-based psychiatric care</p>
+<h4>FDA Cleared</h4>
+<p>Safe &amp; Effective Therapy</p>
 </div>
 </div>
 <!-- Card 3 -->
