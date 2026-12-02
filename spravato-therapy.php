@@ -1139,6 +1139,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <li>You are looking for rapid relief from depressive symptoms</li>
 <li>You prefer an in-office, monitored treatment</li>
 </ul>
+<p>Coverage questions? Read <a href="is-spravato-covered-by-insurance">Is Spravato covered by insurance?</a> and <a href="spravato-medicare-medicaid-coverage">Does Medicare or Medicaid cover Spravato?</a>, or see how Spravato compares with other options for <a href="treatment-resistant-depression-reading-pa">treatment-resistant depression</a>.</p>
 </div>
 </div>
 </div>

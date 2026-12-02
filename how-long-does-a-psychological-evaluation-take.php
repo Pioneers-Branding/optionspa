@@ -843,6 +843,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <p>Ultimately, the time invested in a comprehensive psychological evaluation yields invaluable returns: an accurate diagnosis, profound validation of your personal experiences, and a customized treatment roadmap designed for lasting recovery. At Options Psychiatry in Reading, PA, our experienced psychiatric team is dedicated to guiding you through every step—from initial intake to evidence-based interventions like medication management, psychotherapy, TMS therapy, and Spravato. Taking this first diagnostic step is often the most empowering decision you can make for your mental wellness and future quality of life.</p>
 
+<p><strong>Looking for a psychiatric evaluation in Berks County?</strong> At Options Psychiatry the first visit with our psychiatrist usually takes 60 to 90 minutes, in our Reading office or by video anywhere in Pennsylvania. See <a href="psychiatric-evaluation-reading-pa">what to expect at a psychiatric evaluation in Reading, PA</a> or call <a href="tel:+16107416567">(610) 741-6567</a>.</p>
+
 <h2 class="wp-block-heading">Frequently Asked Questions About Psychological Evaluation Timelines</h2>
 
 <h3 class="wp-block-heading">1. Can a psychological evaluation be completed in a single day?</h3>
