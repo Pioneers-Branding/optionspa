@@ -3093,7 +3093,7 @@ Victoria Brown" class="opt-patient-photo" decoding="async" src="_external/lh3.go
                                 class="fas fa-chevron-right"></i>
                         </div>
                         <div class="opt-lightbox-content">
-                            <img alt="" class="opt-lightbox-img" decoding="async" id="lightboxImage" src="" />
+                            <img alt="Enlarged gallery image" class="opt-lightbox-img" decoding="async" id="lightboxImage" src="" />
                             <div class="opt-lightbox-caption" id="lightboxCaption"></div>
                         </div>
                     </div>

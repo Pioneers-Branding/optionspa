@@ -627,7 +627,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <h3 class="wp-block-heading"><strong>1.</strong><a href="dr-crawford" rel="noopener" target="_blank"><strong> </strong><strong>Dr. Cyntrell Crawford – Options Psychiatry</strong></a><strong> </strong></h3>
 <div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-9d6595d7 wp-block-columns-is-layout-flex">
 <div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
-<figure class="wp-block-image size-full is-resized"><img alt="" class="wp-image-4630" decoding="async" fetchpriority="high" height="508" sizes="(max-width: 584px) 100vw, 584px" src="wp-content/uploads/2026/01/Dr.-Cyntrell.webp" srcset="wp-content/uploads/2026/01/Dr.-Cyntrell.webp 584w, wp-content/uploads/2026/01/Dr.-Cyntrell-300x261.webp 300w" style="aspect-ratio:1.1496260429726342;width:349px;height:auto" width="584"/></figure>
+<figure class="wp-block-image size-full is-resized"><img alt="Dr. Cyntrell Crawford, psychiatrist at Options Psychiatry" class="wp-image-4630" decoding="async" fetchpriority="high" height="508" sizes="(max-width: 584px) 100vw, 584px" src="wp-content/uploads/2026/01/Dr.-Cyntrell.webp" srcset="wp-content/uploads/2026/01/Dr.-Cyntrell.webp 584w, wp-content/uploads/2026/01/Dr.-Cyntrell-300x261.webp 300w" style="aspect-ratio:1.1496260429726342;width:349px;height:auto" width="584"/></figure>
 </div>
 <div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow"></div>
 </div>

@@ -20351,7 +20351,7 @@ or the following one for loading the Bootstrap library from jsDelivr:
                                                         <div class="tcb-col" style="">
                                                             <div class="thrv_wrapper tve_image_caption"
                                                                 data-css="tve-u-17066a923e3" style=""><span
-                                                                    class="tve_image_frame" style=""><img alt=""
+                                                                    class="tve_image_frame" style=""><img alt="Decorative image"
                                                                         class="tve_image wp-image-1961"
                                                                         data-css="tve-u-17066a8a22e" data-id="1961"
                                                                         decoding="async" height="250" loading="lazy"
@@ -20411,7 +20411,7 @@ or the following one for loading the Bootstrap library from jsDelivr:
                                                         <div class="tcb-col" style="">
                                                             <div class="thrv_wrapper tve_image_caption"
                                                                 data-css="tve-u-17062f788e4" style=""><span
-                                                                    class="tve_image_frame" style=""><img alt=""
+                                                                    class="tve_image_frame" style=""><img alt="Decorative image"
                                                                         class="tve_image wp-image-1962"
                                                                         data-css="tve-u-17062f9a252" data-id="1962"
                                                                         decoding="async" height="250" loading="lazy"
@@ -21907,7 +21907,7 @@ or the following one for loading the Bootstrap library from jsDelivr:
                                 <div class="tcb-flex-col" data-css="tve-u-17c5a123d1b" style="">
                                     <div class="tcb-col">
                                         <div class="thrv_wrapper tve_image_caption" data-css="tve-u-17c5a0d61bd"
-                                            style=""><span class="tve_image_frame"><a href="./"><img decoding="async" alt=""
+                                            style=""><span class="tve_image_frame"><a href="./"><img decoding="async" alt="Options Psychiatry logo"
                                                         class="tve_image wp-image-3085" data-css="tve-u-17c5a0d7558"
                                                         data-height="66" data-id="3085" data-init-height="159"
                                                         data-init-width="420" data-link-wrap="true" data-width="175"
