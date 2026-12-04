@@ -2283,7 +2283,7 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
         type="text/javascript" defer></script>
     <script id="theme-frontend-js-extra" type="text/javascript">
         /* <![CDATA[ */
-        var thrive_front_localize = { "comments_form": { "error_defaults": { "email": "Email address invalid", "url": "Website address invalid", "required": "Required field missing" } }, "routes": { "posts": "https://www.optionspa.com/wp-json/tcb/v1/posts", "frontend": "https://www.optionspa.com/wp-json/ttb/v1/frontend" }, "tar_post_url": "?tve=true&action=architect&from_theme=1", "is_editor": "", "ID": "26", "template_url": "?tve=true&action=architect&from_tar=8924", "pagination_url": { "template": "https://www.optionspa.com/blog/", "base": "https://www.optionspa.com/blog/" }, "sidebar_visibility": [], "is_singular": "", "is_user_logged_in": "" };
+        var thrive_front_localize = { "comments_form": { "error_defaults": { "email": "Email address invalid", "url": "Website address invalid", "required": "Required field missing" } }, "routes": { "posts": "https://www.optionspa.com/wp-json/tcb/v1/posts", "frontend": "https://www.optionspa.com/wp-json/ttb/v1/frontend" }, "tar_post_url": "?tve=true&action=architect&from_theme=1", "is_editor": "", "ID": "26", "template_url": "?tve=true&action=architect&from_tar=8924", "pagination_url": { "template": "https://www.optionspa.com/blog", "base": "https://www.optionspa.com/blog" }, "sidebar_visibility": [], "is_singular": "", "is_user_logged_in": "" };
         //# sourceURL=theme-frontend-js-extra
         /* ]]> */
     </script>

@@ -99,7 +99,6 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/category-tms-therapy-page-2" rel="canonical"/>
 <link href="category-tms-therapy" rel="prev"/>
-<link href="category/tms-therapy/page/3/" rel="next"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="TMS Therapy Articles – Page 2 | Options Psychiatry" property="og:title"/>
@@ -207,7 +206,7 @@ var tve_frontend_options = {"ajaxurl":"https://www.optionspa.com/wp-admin/admin-
 <script id="tve_frontend-js" src="wp-content/plugins/thrive-ultimatum/tcb/editor/js/dist/modules/general.min__qe79741bf.js" type="text/javascript" defer></script>
 <script id="theme-frontend-js-extra" type="text/javascript">
 /* <![CDATA[ */
-var thrive_front_localize = {"comments_form":{"error_defaults":{"email":"Email address invalid","url":"Website address invalid","required":"Required field missing"}},"routes":{"posts":"https://www.optionspa.com/wp-json/tcb/v1/posts","frontend":"https://www.optionspa.com/wp-json/ttb/v1/frontend"},"tar_post_url":"?tve=true&action=architect&from_theme=1","is_editor":"","ID":"27","template_url":"?tve=true&action=architect&from_tar=5513","pagination_url":{"template":"https://www.optionspa.com/category/tms-therapy/","base":"https://www.optionspa.com/category/tms-therapy/"},"sidebar_visibility":[],"is_singular":"","is_user_logged_in":""};
+var thrive_front_localize = {"comments_form":{"error_defaults":{"email":"Email address invalid","url":"Website address invalid","required":"Required field missing"}},"routes":{"posts":"https://www.optionspa.com/wp-json/tcb/v1/posts","frontend":"https://www.optionspa.com/wp-json/ttb/v1/frontend"},"tar_post_url":"?tve=true&action=architect&from_theme=1","is_editor":"","ID":"27","template_url":"?tve=true&action=architect&from_tar=5513","pagination_url":{"template":"https://www.optionspa.com/category-tms-therapy-page-2","base":"https://www.optionspa.com/category-tms-therapy-page-2"},"sidebar_visibility":[],"is_singular":"","is_user_logged_in":""};
 //# sourceURL=theme-frontend-js-extra
 /* ]]> */
 </script>
