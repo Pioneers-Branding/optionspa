@@ -95,13 +95,13 @@ var dataLayer = dataLayer || [];
 </script>
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
-<title>Does Psychiatric Treatment Work? Success Rates &amp; What to Expect</title>
+<title>Does Psychiatric Treatment Work? What to Expect</title>
 <meta content="Does psychiatric treatment really work? Learn typical success rates and what to expect from therapy, medication management and TMS at Options Psychiatry." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/how-effective-is-treatment-in-psychiatry" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
-<meta content="Does Psychiatric Treatment Work? Success Rates &amp; What to Expect" property="og:title"/>
+<meta content="Does Psychiatric Treatment Work? What to Expect" property="og:title"/>
 <meta content="Does psychiatric treatment really work? Learn typical success rates and what to expect from therapy, medication management and TMS at Options Psychiatry." property="og:description"/>
 <meta content="https://www.optionspa.com/how-effective-is-treatment-in-psychiatry" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
@@ -116,7 +116,7 @@ var dataLayer = dataLayer || [];
 <meta content="2025-08-07T02:50:20-04:00" property="article:published_time"/>
 <meta content="2026-04-11T02:49:18-04:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="Does Psychiatric Treatment Work? Success Rates &amp; What to Expect" name="twitter:title"/>
+<meta content="Does Psychiatric Treatment Work? What to Expect" name="twitter:title"/>
 <meta content="Does psychiatric treatment really work? Learn typical success rates and what to expect from therapy, medication management and TMS at Options Psychiatry." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2025/08/Psychiatry-1024x684.jpeg" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>

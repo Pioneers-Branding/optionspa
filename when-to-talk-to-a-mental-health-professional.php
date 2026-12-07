@@ -96,13 +96,13 @@ var dataLayer = dataLayer || [];
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
 <title>When to Talk to a Mental Health Professional: 7 Signs</title>
-<meta content="Not sure when to talk to a mental health professional? Learn 7 key signs it's time to seek help, with expert guidance from Options Psychiatry in Reading, PA." name="description"/>
+<meta content="Not sure when to talk to a mental health professional? Learn 7 signs it may be time to seek help, with guidance from Options Psychiatry in Reading, PA." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/when-to-talk-to-a-mental-health-professional" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="When to Talk to a Mental Health Professional: 7 Signs" property="og:title"/>
-<meta content="Not sure when to talk to a mental health professional? Learn 7 key signs it's time to seek help, with expert guidance from Options Psychiatry in Reading, PA." property="og:description"/>
+<meta content="Not sure when to talk to a mental health professional? Learn 7 signs it may be time to seek help, with guidance from Options Psychiatry in Reading, PA." property="og:description"/>
 <meta content="https://www.optionspa.com/when-to-talk-to-a-mental-health-professional" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="mental health professional" property="article:tag"/>
@@ -118,7 +118,7 @@ var dataLayer = dataLayer || [];
 <meta content="2026-04-11T02:48:22-04:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="When to Talk to a Mental Health Professional: 7 Signs" name="twitter:title"/>
-<meta content="Not sure when to talk to a mental health professional? Learn 7 key signs it's time to seek help, with expert guidance from Options Psychiatry in Reading, PA." name="twitter:description"/>
+<meta content="Not sure when to talk to a mental health professional? Learn 7 signs it may be time to seek help, with guidance from Options Psychiatry in Reading, PA." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2025/12/2149175160.webp" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>
 <meta content="Dr. Cyntrell Crawford" name="twitter:data1"/>

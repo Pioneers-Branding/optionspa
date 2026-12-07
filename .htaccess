@@ -41,6 +41,9 @@ RewriteCond %{HTTPS} !=on
 RewriteCond %{HTTP:X-Forwarded-Proto} !=https
 RewriteRule ^ https://www.optionspa.com%{REQUEST_URI} [R=301,L]
 
+# repository and dotfiles are never served
+RewriteRule (^|/)\.git - [F,L]
+
 # includes/ holds HTML fragments, not pages - never serve directly
 RewriteRule ^includes/ - [F,L]
 
@@ -148,8 +151,6 @@ RewriteCond %{REQUEST_FILENAME}.php -f
 RewriteRule ^(.+)$ $1.php [L]
 </IfModule>
 
-# ErrorDocument needs a root-absolute path, which would point outside a
-# subfolder install. For a domain-root deploy add:  ErrorDocument 404 /404.php
 
 # ---------------------------------------------------------------------
 # Performance: compression + far-future caching

@@ -95,13 +95,13 @@ var dataLayer = dataLayer || [];
 </script>
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
-<title>How Long Does Mental Health Treatment Take? [2026 Complete Guide]</title>
+<title>How Long Does Mental Health Treatment Take?</title>
 <meta content="How long does mental health treatment take? Expert answers on timelines for therapy, medication management and TMS, from a few weeks to long-term care." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/how-long-is-treatment-for-mental-health" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
-<meta content="How Long Does Mental Health Treatment Take? [2026 Complete Guide]" property="og:title"/>
+<meta content="How Long Does Mental Health Treatment Take?" property="og:title"/>
 <meta content="How long does mental health treatment take? Expert answers on timelines for therapy, medication management and TMS, from a few weeks to long-term care." property="og:description"/>
 <meta content="https://www.optionspa.com/how-long-is-treatment-for-mental-health" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
@@ -116,7 +116,7 @@ var dataLayer = dataLayer || [];
 <meta content="2025-11-28T06:06:26-05:00" property="article:published_time"/>
 <meta content="2026-04-11T02:48:40-04:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="How Long Does Mental Health Treatment Take? [2026 Complete Guide]" name="twitter:title"/>
+<meta content="How Long Does Mental Health Treatment Take?" name="twitter:title"/>
 <meta content="How long does mental health treatment take? Expert answers on timelines for therapy, medication management and TMS, from a few weeks to long-term care." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2025/11/Mental.jpg" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>

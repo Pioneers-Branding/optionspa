@@ -86,13 +86,13 @@ var dataLayer = dataLayer || [];
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
 <title>Mental Health Check-In: 7 Signs You Need Support | Options</title>
-<meta content="Struggling with chronic worry, tension, or exhaustion? Learn 7 clear signs your stress or anxiety needs professional psychiatric care from Options Psychiatry." name="description"/>
+<meta content="Chronic worry, tension or exhaustion? Learn 7 signs your stress or anxiety may need professional psychiatric care from Options Psychiatry." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="Mental Health Check-In: 7 Signs Your Stress or Anxiety May Need Professional Support" property="og:title"/>
-<meta content="Struggling with chronic worry, tension, or exhaustion? Learn 7 clear signs your stress or anxiety needs professional psychiatric care from Options Psychiatry." property="og:description"/>
+<meta content="Chronic worry, tension or exhaustion? Learn 7 signs your stress or anxiety may need professional psychiatric care from Options Psychiatry." property="og:description"/>
 <meta content="https://www.optionspa.com/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="Mental Health" property="article:section"/>
@@ -108,7 +108,7 @@ var dataLayer = dataLayer || [];
 <meta content="2026-10-13T09:30:00-04:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Mental Health Check-In: 7 Signs You Need Support | Options" name="twitter:title"/>
-<meta content="Struggling with chronic worry, tension, or exhaustion? Learn 7 clear signs your stress or anxiety needs professional psychiatric care from Options Psychiatry." name="twitter:description"/>
+<meta content="Chronic worry, tension or exhaustion? Learn 7 signs your stress or anxiety may need professional psychiatric care from Options Psychiatry." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/10/mental-health-check-in-7-signs-your-stress-or-anxiety-may-need-professional-support.webp" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>
 <meta content="Dr. Cyntrell Crawford" name="twitter:data1"/>

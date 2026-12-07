@@ -851,7 +851,7 @@ var dataLayer = dataLayer || [];
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
 <title>About Us | Options Psychiatry</title>
 <meta
-content="Learn about Options Psychiatry, our mission, experienced mental health professionals, and patient-focused approach to delivering compassionate psychiatric care."
+content="Meet Options Psychiatry in Reading, PA: our mission, our psychiatric team and a patient-focused approach to compassionate mental health care."
 name="description" />
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots" />
 <link href="https://www.optionspa.com/about-us" rel="canonical" />
@@ -859,7 +859,7 @@ name="description" />
 <meta content="article" property="og:type" />
 <meta content="About Us | Options Psychiatry" property="og:title" />
 <meta
-content="Learn about Options Psychiatry, our mission, experienced mental health professionals, and patient-focused approach to delivering compassionate psychiatric care."
+content="Meet Options Psychiatry in Reading, PA: our mission, our psychiatric team and a patient-focused approach to compassionate mental health care."
 property="og:description" />
 <meta content="https://www.optionspa.com/about-us" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name" />
@@ -873,7 +873,7 @@ property="og:description" />
 <meta content="summary_large_image" name="twitter:card" />
 <meta content="About Us | Options Psychiatry" name="twitter:title" />
 <meta
-content="Learn about Options Psychiatry, our mission, experienced mental health professionals, and patient-focused approach to delivering compassionate psychiatric care."
+content="Meet Options Psychiatry in Reading, PA: our mission, our psychiatric team and a patient-focused approach to compassionate mental health care."
 name="twitter:description" />
 <meta content="https://www.optionspa.com/wp-content/uploads/2022/03/about-us.webp" name="twitter:image" />
 <meta content="Time to read" name="twitter:label1" />

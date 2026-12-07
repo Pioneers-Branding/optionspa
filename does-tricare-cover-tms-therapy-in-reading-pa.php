@@ -96,13 +96,13 @@ var dataLayer = dataLayer || [];
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
 <title>Does Tricare Cover TMS Therapy? | Reading, PA</title>
-<meta content="Yes, Tricare covers TMS therapy in Reading, PA for treatment-resistant depression. Learn eligibility requirements, costs, and how to get prior authorization." name="description"/>
+<meta content="Tricare may cover TMS therapy in Reading, PA for treatment-resistant depression. See eligibility, costs and how prior authorization works." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/does-tricare-cover-tms-therapy-in-reading-pa" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="Does Tricare Cover TMS Therapy? | Reading, PA" property="og:title"/>
-<meta content="Yes, Tricare covers TMS therapy in Reading, PA for treatment-resistant depression. Learn eligibility requirements, costs, and how to get prior authorization." property="og:description"/>
+<meta content="Tricare may cover TMS therapy in Reading, PA for treatment-resistant depression. See eligibility, costs and how prior authorization works." property="og:description"/>
 <meta content="https://www.optionspa.com/does-tricare-cover-tms-therapy-in-reading-pa" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="TMS Therapy" property="article:section"/>
@@ -117,7 +117,7 @@ var dataLayer = dataLayer || [];
 <meta content="2026-04-17T05:11:43-04:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Does Tricare Cover TMS Therapy? | Reading, PA" name="twitter:title"/>
-<meta content="Yes, Tricare covers TMS therapy in Reading, PA for treatment-resistant depression. Learn eligibility requirements, costs, and how to get prior authorization." name="twitter:description"/>
+<meta content="Tricare may cover TMS therapy in Reading, PA for treatment-resistant depression. See eligibility, costs and how prior authorization works." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/04/793475d2-fc99-41f5-8f72-34d7a7866985.jpg" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>
 <meta content="Dr. Cyntrell Crawford" name="twitter:data1"/>

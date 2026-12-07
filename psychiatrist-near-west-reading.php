@@ -96,13 +96,13 @@ var dataLayer = dataLayer || [];
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
 <title>Psychiatrist Near West Reading, PA | Options Psychiatry</title>
-<meta content="Bringing clinical precision and luxury mental health care to the heart of the West Reading community. Experience a higher standard of psychiatric excellence." name="description"/>
+<meta content="Psychiatrist serving West Reading, PA: Options Psychiatry offers psychiatric evaluations, medication management, TMS and Spravato. (610) 741-6567" name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/psychiatrist-near-west-reading" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="Psychiatrist Near West Reading, PA | Options Psychiatry" property="og:title"/>
-<meta content="Bringing clinical precision and luxury mental health care to the heart of the West Reading community. Experience a higher standard of psychiatric excellence." property="og:description"/>
+<meta content="Psychiatrist serving West Reading, PA: Options Psychiatry offers psychiatric evaluations, medication management, TMS and Spravato. (610) 741-6567" property="og:description"/>
 <meta content="https://www.optionspa.com/psychiatrist-near-west-reading" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="2026-04-23T07:57:17-04:00" property="og:updated_time"/>
@@ -116,7 +116,7 @@ var dataLayer = dataLayer || [];
 <meta content="2026-04-23T07:57:17-04:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Psychiatrist Near West Reading, PA | Options Psychiatry" name="twitter:title"/>
-<meta content="Bringing clinical precision and luxury mental health care to the heart of the West Reading community. Experience a higher standard of psychiatric excellence." name="twitter:description"/>
+<meta content="Psychiatrist serving West Reading, PA: Options Psychiatry offers psychiatric evaluations, medication management, TMS and Spravato. (610) 741-6567" name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/04/doctor-with-patient.webp" name="twitter:image"/>
 <meta content="Time to read" name="twitter:label1"/>
 <meta content="3 minutes" name="twitter:data1"/>
@@ -518,7 +518,7 @@ gtag('js', new Date());
 <div class="container">
 <div class="hero-content">
 <h1>Psychiatrist near <i>West Reading</i>, PA</h1>
-<p>Bringing clinical precision and luxury mental health care to the heart of the West Reading community. Experience a higher standard of psychiatric excellence.</p>
+<p>Psychiatrist serving West Reading, PA: Options Psychiatry offers psychiatric evaluations, medication management, TMS and Spravato. (610) 741-6567</p>
 <div class="hero-btns">
 <a class="btn-lux" href="contact" style="background: var(--accent); border-color: var(--accent);">Book Appointment</a>
 <a class="btn-lux btn-outline" href="tel:4845091212" style="color: var(--white); border-color: var(--white);">Call (484) 509-1212</a>

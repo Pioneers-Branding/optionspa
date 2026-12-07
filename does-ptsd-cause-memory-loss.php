@@ -96,13 +96,13 @@ var dataLayer = dataLayer || [];
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
 <title>Does PTSD Cause Memory Loss? Causes, Symptoms &amp; Recovery</title>
-<meta content="Does PTSD cause memory loss? Discover how trauma impacts the hippocampus, triggers dissociative amnesia and brain fog, and how psychiatric care restores memory." name="description"/>
+<meta content="Does PTSD cause memory loss? See how trauma affects the hippocampus, why brain fog and dissociative amnesia happen, and how psychiatric care helps." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/does-ptsd-cause-memory-loss" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="Does PTSD Cause Memory Loss? Causes, Symptoms &amp; Recovery" property="og:title"/>
-<meta content="Does PTSD cause memory loss? Discover how trauma impacts the hippocampus, triggers dissociative amnesia and brain fog, and how psychiatric care restores memory." property="og:description"/>
+<meta content="Does PTSD cause memory loss? See how trauma affects the hippocampus, why brain fog and dissociative amnesia happen, and how psychiatric care helps." property="og:description"/>
 <meta content="https://www.optionspa.com/does-ptsd-cause-memory-loss" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="Mental Health" property="article:section"/>
@@ -117,7 +117,7 @@ var dataLayer = dataLayer || [];
 <meta content="2026-09-23T08:00:00-04:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Does PTSD Cause Memory Loss? Causes, Symptoms &amp; Recovery" name="twitter:title"/>
-<meta content="Does PTSD cause memory loss? Discover how trauma impacts the hippocampus, triggers dissociative amnesia and brain fog, and how psychiatric care restores memory." name="twitter:description"/>
+<meta content="Does PTSD cause memory loss? See how trauma affects the hippocampus, why brain fog and dissociative amnesia happen, and how psychiatric care helps." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/09/does-ptsd-cause-memory-loss.webp" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>
 <meta content="Dr. Cyntrell Crawford" name="twitter:data1"/>

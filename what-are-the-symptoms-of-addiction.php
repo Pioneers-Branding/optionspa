@@ -96,13 +96,13 @@ var dataLayer = dataLayer || [];
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
 <title>What Are the Symptoms of Addiction? 5 Hidden Signs</title>
-<meta content="What are the symptoms of addiction? Recognize addiction early. Explore key symptoms, warning signs, and when to seek professional help for lasting recovery." name="description"/>
+<meta content="What are the symptoms of addiction? Learn the key signs, behavior changes and warning signs, and when to seek professional help." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/what-are-the-symptoms-of-addiction" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="What Are the Symptoms of Addiction? 5 Hidden Signs" property="og:title"/>
-<meta content="What are the symptoms of addiction? Recognize addiction early. Explore key symptoms, warning signs, and when to seek professional help for lasting recovery." property="og:description"/>
+<meta content="What are the symptoms of addiction? Learn the key signs, behavior changes and warning signs, and when to seek professional help." property="og:description"/>
 <meta content="https://www.optionspa.com/what-are-the-symptoms-of-addiction" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="Options Addiction &amp; Recovery" property="article:section"/>
@@ -117,7 +117,7 @@ var dataLayer = dataLayer || [];
 <meta content="2026-03-23T04:29:13-04:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="What Are the Symptoms of Addiction? 5 Hidden Signs" name="twitter:title"/>
-<meta content="What are the symptoms of addiction? Recognize addiction early. Explore key symptoms, warning signs, and when to seek professional help for lasting recovery." name="twitter:description"/>
+<meta content="What are the symptoms of addiction? Learn the key signs, behavior changes and warning signs, and when to seek professional help." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/02/Gemini_Generated_Image_ahiwugahiwugahiw-Photoroom.webp" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>
 <meta content="Dr. Cyntrell Crawford" name="twitter:data1"/>

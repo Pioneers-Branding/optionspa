@@ -96,13 +96,13 @@ var dataLayer = dataLayer || [];
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
 <title>Social Anxiety Treatment in Reading, PA | Options Psychiatry</title>
-<meta content="Dread of meetings, calls or being watched? Social anxiety disorder is treatable with medication and therapy. See a Reading, PA psychiatrist. (610) 741-6567." name="description"/>
+<meta content="Dread of meetings or calls? Social anxiety disorder is treatable with medication and therapy. See a Reading, PA psychiatrist. (610) 741-6567" name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/social-anxiety-treatment-reading-pa" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="website" property="og:type"/>
 <meta content="Social Anxiety Treatment in Reading, PA | Options Psychiatry" property="og:title"/>
-<meta content="Dread of meetings, calls or being watched? Social anxiety disorder is treatable with medication and therapy. See a Reading, PA psychiatrist. (610) 741-6567." property="og:description"/>
+<meta content="Dread of meetings or calls? Social anxiety disorder is treatable with medication and therapy. See a Reading, PA psychiatrist. (610) 741-6567" property="og:description"/>
 <meta content="https://www.optionspa.com/social-anxiety-treatment-reading-pa" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="2026-12-03T09:00:00-05:00" property="og:updated_time"/>
@@ -113,7 +113,7 @@ var dataLayer = dataLayer || [];
 <meta content="Adult meeting a psychiatrist about social anxiety in Reading, PA" property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Social Anxiety Treatment in Reading, PA | Options Psychiatry" name="twitter:title"/>
-<meta content="Dread of meetings, calls or being watched? Social anxiety disorder is treatable with medication and therapy. See a Reading, PA psychiatrist. (610) 741-6567." name="twitter:description"/>
+<meta content="Dread of meetings or calls? Social anxiety disorder is treatable with medication and therapy. See a Reading, PA psychiatrist. (610) 741-6567" name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/06/anxiety-journey_glfh44.webp" name="twitter:image"/>
 <!-- /Rank Math WordPress SEO plugin -->
 <link href="//fonts.googleapis.com" rel="dns-prefetch"/>
@@ -449,7 +449,7 @@ gtag('js', new Date());
 "@id": "https://www.optionspa.com/social-anxiety-treatment-reading-pa#webpage",
 "url": "https://www.optionspa.com/social-anxiety-treatment-reading-pa",
 "name": "Social Anxiety Treatment in Reading, PA | Options Psychiatry",
-"description": "Dread of meetings, calls or being watched? Social anxiety disorder is treatable with medication and therapy. See a Reading, PA psychiatrist. (610) 741-6567.",
+"description": "Dread of meetings or calls? Social anxiety disorder is treatable with medication and therapy. See a Reading, PA psychiatrist. (610) 741-6567",
 "inLanguage": "en-US",
 "isPartOf": {
 "@id": "https://www.optionspa.com/#website"

@@ -712,7 +712,7 @@ style="background: linear-gradient(135deg, #fff5ee 0%, #ffdfcc 100%);">
 <div class="opt-tms-intro-grid">
 <div class="tms-intro-content">
 <span class="opt-section-label">Innovative Brain Stimulation</span>
-<h1 style="font-size: 40px;">Trusted Psychiatrists in Pennsylvania</h1>
+<h2 style="font-size: 40px;">Trusted Psychiatrists in Pennsylvania</h2>
 <p class="opt-intro-text">Standard treatments often focus on managing symptoms,
 but at our clinic in Reading, PA, our trusted psychiatrists take a more
 advanced approach. <a href="tms-therapy-reading" style="color: blue;">TMS
@@ -784,7 +784,7 @@ treatments</p>
 <div class="opt-services-collage">
 <!-- Depression -->
 <div class="opt-service-item opt-big">
-<img loading="lazy" alt="Depression Treatment" decoding="async"
+<img width="1400" height="931" loading="lazy" alt="Depression Treatment" decoding="async"
 src="wp-content/uploads/2026/06/depressed_vbewsi.webp" />
 <div class="opt-service-overlay">
 <h3>Depression</h3>
@@ -797,7 +797,7 @@ class="fa fa-arrow-right"></i></a>
 </div>
 <!-- Anxiety -->
 <div class="opt-service-item">
-<img loading="lazy" alt="Anxiety Treatment" decoding="async"
+<img width="1400" height="1071" loading="lazy" alt="Anxiety Treatment" decoding="async"
 src="wp-content/uploads/2026/06/anxious-woman-sitting-bed-full-shot_gonlww.webp" />
 <div class="opt-service-overlay">
 <h3>Anxiety</h3>
@@ -809,7 +809,7 @@ class="fa fa-arrow-right"></i></a>
 </div>
 <!-- PTSD -->
 <div class="opt-service-item">
-<img loading="lazy" alt="PTSD Treatment" decoding="async"
+<img width="1400" height="933" loading="lazy" alt="PTSD Treatment" decoding="async"
 src="wp-content/uploads/2026/06/ptsd_o7osoe.webp" />
 <div class="opt-service-overlay">
 <h3>PTSD</h3>
@@ -1034,21 +1034,21 @@ recovery</p>
 <!-- Second Row: 3 Clinic Photos -->
 <div class="opt-grand-opening-photos">
 <div class="opt-photo-card">
-<img loading="lazy" alt="Modern Reception Area" decoding="async"
+<img width="1400" height="867" loading="lazy" alt="Modern Reception Area" decoding="async"
 src="wp-content/uploads/2026/06/grand-opening-1_kxgteu.webp" />
 <div class="opt-photo-overlay">
 <h4>Grand Opening Photos</h4>
 </div>
 </div>
 <div class="opt-photo-card">
-<img loading="lazy" alt="Treatment Room" decoding="async"
+<img width="1400" height="793" loading="lazy" alt="Treatment Room" decoding="async"
 src="wp-content/uploads/2026/06/grand-opening-3_je2eys.webp" />
 <div class="opt-photo-overlay">
 <h4>Grand Opening Photos</h4>
 </div>
 </div>
 <div class="opt-photo-card">
-<img loading="lazy" alt="Comfortable Waiting Area" decoding="async"
+<img width="1400" height="796" loading="lazy" alt="Comfortable Waiting Area" decoding="async"
 src="wp-content/uploads/2026/06/grand-opening-2_oesusm.webp" />
 <div class="opt-photo-overlay">
 <h4>Grand Opening Photos</h4>

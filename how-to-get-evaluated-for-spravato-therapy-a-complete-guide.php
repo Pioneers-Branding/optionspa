@@ -842,7 +842,7 @@ var dataLayer = dataLayer || [];
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
 <title>How to Get Evaluated for Spravato Therapy: A Complete Guide</title>
 <meta
-content="Discover how to get evaluated for Spravato therapy and what providers consider, from treatment-resistant depression and medications to safety and insurance."
+content="How to get evaluated for Spravato: what providers consider, from treatment-resistant depression and past medications to safety and insurance."
 name="description" />
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots" />
 <link href="https://www.optionspa.com/how-to-get-evaluated-for-spravato-therapy-a-complete-guide" rel="canonical" />
@@ -850,7 +850,7 @@ name="description" />
 <meta content="article" property="og:type" />
 <meta content="How to Get Evaluated for Spravato Therapy: A Complete Guide" property="og:title" />
 <meta
-content="Discover how to get evaluated for Spravato therapy and what providers consider, from treatment-resistant depression and medications to safety and insurance."
+content="How to get evaluated for Spravato: what providers consider, from treatment-resistant depression and past medications to safety and insurance."
 property="og:description" />
 <meta content="https://www.optionspa.com/how-to-get-evaluated-for-spravato-therapy-a-complete-guide" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name" />
@@ -868,7 +868,7 @@ property="og:image:secure_url" />
 <meta content="summary_large_image" name="twitter:card" />
 <meta content="How to Get Evaluated for Spravato Therapy: A Complete Guide" name="twitter:title" />
 <meta
-content="Discover how to get evaluated for Spravato therapy and what providers consider, from treatment-resistant depression and medications to safety and insurance."
+content="How to get evaluated for Spravato: what providers consider, from treatment-resistant depression and past medications to safety and insurance."
 name="twitter:description" />
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/08/180b2df6-47a2-4f2c-baf4-b7c022a3c3fe.webp" name="twitter:image" />
 <meta content="Written by" name="twitter:label1" />

@@ -96,13 +96,13 @@ var dataLayer = dataLayer || [];
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
 <title>Does Medicare or Medicaid Cover Spravato? | Options PA</title>
-<meta content="How Medicare, Medicare Advantage and Medicaid plans usually cover Spravato, what prior authorization needs and how our Reading, PA team checks your benefits." name="description"/>
+<meta content="How Medicare, Medicare Advantage and Medicaid plans usually cover Spravato, what prior authorization needs and how our Reading, PA team checks benefits." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/spravato-medicare-medicaid-coverage" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="website" property="og:type"/>
 <meta content="Does Medicare or Medicaid Cover Spravato? | Options PA" property="og:title"/>
-<meta content="How Medicare, Medicare Advantage and Medicaid plans usually cover Spravato, what prior authorization needs and how our Reading, PA team checks your benefits." property="og:description"/>
+<meta content="How Medicare, Medicare Advantage and Medicaid plans usually cover Spravato, what prior authorization needs and how our Reading, PA team checks benefits." property="og:description"/>
 <meta content="https://www.optionspa.com/spravato-medicare-medicaid-coverage" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="2026-12-03T09:00:00-05:00" property="og:updated_time"/>
@@ -113,7 +113,7 @@ var dataLayer = dataLayer || [];
 <meta content="Spravato nasal spray device" property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Does Medicare or Medicaid Cover Spravato? | Options PA" name="twitter:title"/>
-<meta content="How Medicare, Medicare Advantage and Medicaid plans usually cover Spravato, what prior authorization needs and how our Reading, PA team checks your benefits." name="twitter:description"/>
+<meta content="How Medicare, Medicare Advantage and Medicaid plans usually cover Spravato, what prior authorization needs and how our Reading, PA team checks benefits." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/06/SpravatoHands-1024x960.webp" name="twitter:image"/>
 <!-- /Rank Math WordPress SEO plugin -->
 <link href="//fonts.googleapis.com" rel="dns-prefetch"/>
@@ -448,7 +448,7 @@ gtag('js', new Date());
 "@id": "https://www.optionspa.com/spravato-medicare-medicaid-coverage#webpage",
 "url": "https://www.optionspa.com/spravato-medicare-medicaid-coverage",
 "name": "Does Medicare or Medicaid Cover Spravato? | Options PA",
-"description": "How Medicare, Medicare Advantage and Medicaid plans usually cover Spravato, what prior authorization needs and how our Reading, PA team checks your benefits.",
+"description": "How Medicare, Medicare Advantage and Medicaid plans usually cover Spravato, what prior authorization needs and how our Reading, PA team checks benefits.",
 "inLanguage": "en-US",
 "isPartOf": {
 "@id": "https://www.optionspa.com/#website"

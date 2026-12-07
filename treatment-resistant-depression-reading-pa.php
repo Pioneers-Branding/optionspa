@@ -96,13 +96,13 @@ var dataLayer = dataLayer || [];
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
 <title>Treatment-Resistant Depression Care in Reading, PA | Options</title>
-<meta content="Antidepressants not working? Options Psychiatry in Reading, PA treats treatment-resistant depression with TMS, Spravato and medication care. Call (610) 741-6567" name="description"/>
+<meta content="Antidepressants not working? Options Psychiatry in Reading, PA treats treatment-resistant depression with TMS, Spravato and medication care. (610) 741-6567" name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/treatment-resistant-depression-reading-pa" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="website" property="og:type"/>
 <meta content="Treatment-Resistant Depression Care in Reading, PA | Options" property="og:title"/>
-<meta content="Antidepressants not working? Options Psychiatry in Reading, PA treats treatment-resistant depression with TMS, Spravato and medication care. Call (610) 741-6567" property="og:description"/>
+<meta content="Antidepressants not working? Options Psychiatry in Reading, PA treats treatment-resistant depression with TMS, Spravato and medication care. (610) 741-6567" property="og:description"/>
 <meta content="https://www.optionspa.com/treatment-resistant-depression-reading-pa" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="2026-12-03T09:00:00-05:00" property="og:updated_time"/>
@@ -113,7 +113,7 @@ var dataLayer = dataLayer || [];
 <meta content="Illustration of neuronal activation in the brain" property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Treatment-Resistant Depression Care in Reading, PA | Options" name="twitter:title"/>
-<meta content="Antidepressants not working? Options Psychiatry in Reading, PA treats treatment-resistant depression with TMS, Spravato and medication care. Call (610) 741-6567" name="twitter:description"/>
+<meta content="Antidepressants not working? Options Psychiatry in Reading, PA treats treatment-resistant depression with TMS, Spravato and medication care. (610) 741-6567" name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/06/Neuronal-Activation_fhil9j.webp" name="twitter:image"/>
 <!-- /Rank Math WordPress SEO plugin -->
 <link href="//fonts.googleapis.com" rel="dns-prefetch"/>
@@ -448,7 +448,7 @@ gtag('js', new Date());
 "@id": "https://www.optionspa.com/treatment-resistant-depression-reading-pa#webpage",
 "url": "https://www.optionspa.com/treatment-resistant-depression-reading-pa",
 "name": "Treatment-Resistant Depression Care in Reading, PA | Options",
-"description": "Antidepressants not working? Options Psychiatry in Reading, PA treats treatment-resistant depression with TMS, Spravato and medication care. Call (610) 741-6567",
+"description": "Antidepressants not working? Options Psychiatry in Reading, PA treats treatment-resistant depression with TMS, Spravato and medication care. (610) 741-6567",
 "inLanguage": "en-US",
 "isPartOf": {
 "@id": "https://www.optionspa.com/#website"

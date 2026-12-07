@@ -95,13 +95,13 @@ var dataLayer = dataLayer || [];
 </script>
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
-<title>Is Behavioral Health the Same as Mental Health? {Complete Guide}</title>
+<title>Is Behavioral Health the Same as Mental Health?</title>
 <meta content="Is behavioral health the same as mental health? Learn the key differences and find expert mental health treatment in Reading, PA. Call us today." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/is-behavioral-health-the-same-as-mental-health-reading-pa" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
-<meta content="Is Behavioral Health the Same as Mental Health? {Complete Guide}" property="og:title"/>
+<meta content="Is Behavioral Health the Same as Mental Health?" property="og:title"/>
 <meta content="Is behavioral health the same as mental health? Learn the key differences and find expert mental health treatment in Reading, PA. Call us today." property="og:description"/>
 <meta content="https://www.optionspa.com/is-behavioral-health-the-same-as-mental-health-reading-pa" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
@@ -116,7 +116,7 @@ var dataLayer = dataLayer || [];
 <meta content="2026-04-09T03:21:25-04:00" property="article:published_time"/>
 <meta content="2026-04-17T04:01:08-04:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="Is Behavioral Health the Same as Mental Health? {Complete Guide}" name="twitter:title"/>
+<meta content="Is Behavioral Health the Same as Mental Health?" name="twitter:title"/>
 <meta content="Is behavioral health the same as mental health? Learn the key differences and find expert mental health treatment in Reading, PA. Call us today." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/04/1dc79533-c04b-425a-b7de-35f6eec51460.jpg" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>

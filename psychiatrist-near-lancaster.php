@@ -96,13 +96,13 @@ var dataLayer = dataLayer || [];
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
 <title>Psychiatrist Near Lancaster, PA | Options Psychiatry</title>
-<meta content="Need a psychiatrist near Lancaster, PA? Options Psychiatry in Reading offers TMS therapy, Spravato, medication management and telehealth for Lancaster County." name="description"/>
+<meta content="Need a psychiatrist near Lancaster, PA? Options Psychiatry in Reading offers TMS, Spravato, medication management and telehealth." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/psychiatrist-near-lancaster" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="Psychiatrist Near Lancaster, PA | Options Psychiatry" property="og:title"/>
-<meta content="Need a psychiatrist near Lancaster, PA? Options Psychiatry in Reading offers TMS therapy, Spravato, medication management and telehealth for Lancaster County." property="og:description"/>
+<meta content="Need a psychiatrist near Lancaster, PA? Options Psychiatry in Reading offers TMS, Spravato, medication management and telehealth." property="og:description"/>
 <meta content="https://www.optionspa.com/psychiatrist-near-lancaster" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="2026-04-23T08:07:12-04:00" property="og:updated_time"/>
@@ -116,7 +116,7 @@ var dataLayer = dataLayer || [];
 <meta content="2026-04-23T08:07:12-04:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Psychiatrist Near Lancaster, PA | Options Psychiatry" name="twitter:title"/>
-<meta content="Need a psychiatrist near Lancaster, PA? Options Psychiatry in Reading offers TMS therapy, Spravato, medication management and telehealth for Lancaster County." name="twitter:description"/>
+<meta content="Need a psychiatrist near Lancaster, PA? Options Psychiatry in Reading offers TMS, Spravato, medication management and telehealth." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/04/doctor-with-patient.webp" name="twitter:image"/>
 <meta content="Time to read" name="twitter:label1"/>
 <meta content="3 minutes" name="twitter:data1"/>

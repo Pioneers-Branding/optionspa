@@ -96,13 +96,13 @@ var dataLayer = dataLayer || [];
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
 <title>Insurance Accepted | Psychiatrist in Reading, PA | Options</title>
-<meta content="Insurance plans Options Psychiatry works with for psychiatry, TMS and Spravato in Reading, PA, and how we verify benefits. Call (610) 741-6567 to check yours." name="description"/>
+<meta content="Insurance plans Options Psychiatry works with for psychiatry, TMS and Spravato in Reading, PA. Call (610) 741-6567 to check your benefits." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/insurances-accepted" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="website" property="og:type"/>
 <meta content="Insurance Accepted | Psychiatrist in Reading, PA | Options" property="og:title"/>
-<meta content="Insurance plans Options Psychiatry works with for psychiatry, TMS and Spravato in Reading, PA, and how we verify benefits. Call (610) 741-6567 to check yours." property="og:description"/>
+<meta content="Insurance plans Options Psychiatry works with for psychiatry, TMS and Spravato in Reading, PA. Call (610) 741-6567 to check your benefits." property="og:description"/>
 <meta content="https://www.optionspa.com/insurances-accepted" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="2026-12-03T09:00:00-05:00" property="og:updated_time"/>
@@ -113,7 +113,7 @@ var dataLayer = dataLayer || [];
 <meta content="Downtown Reading, Pennsylvania skyline" property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Insurance Accepted | Psychiatrist in Reading, PA | Options" name="twitter:title"/>
-<meta content="Insurance plans Options Psychiatry works with for psychiatry, TMS and Spravato in Reading, PA, and how we verify benefits. Call (610) 741-6567 to check yours." name="twitter:description"/>
+<meta content="Insurance plans Options Psychiatry works with for psychiatry, TMS and Spravato in Reading, PA. Call (610) 741-6567 to check your benefits." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/06/ReadingPA_11zon_z9vst3.webp" name="twitter:image"/>
 <!-- /Rank Math WordPress SEO plugin -->
 <link href="//fonts.googleapis.com" rel="dns-prefetch"/>
@@ -448,7 +448,7 @@ gtag('js', new Date());
 "@id": "https://www.optionspa.com/insurances-accepted#webpage",
 "url": "https://www.optionspa.com/insurances-accepted",
 "name": "Insurance Accepted | Psychiatrist in Reading, PA | Options",
-"description": "Insurance plans Options Psychiatry works with for psychiatry, TMS and Spravato in Reading, PA, and how we verify benefits. Call (610) 741-6567 to check yours.",
+"description": "Insurance plans Options Psychiatry works with for psychiatry, TMS and Spravato in Reading, PA. Call (610) 741-6567 to check your benefits.",
 "inLanguage": "en-US",
 "isPartOf": {
 "@id": "https://www.optionspa.com/#website"

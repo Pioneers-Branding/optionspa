@@ -96,13 +96,13 @@ var dataLayer = dataLayer || [];
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
 <title>Psychiatry FAQ: TMS, Spravato &amp; Visits | Options Psychiatry</title>
-<meta content="Answers to common questions about psychiatric visits, telehealth, TMS therapy, Spravato and insurance at Options Psychiatry in Reading, PA. Call (610) 741-6567." name="description"/>
+<meta content="Answers to common questions about psychiatric visits, telehealth, TMS, Spravato and insurance at Options Psychiatry in Reading, PA. (610) 741-6567" name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/psychiatry-faq" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="website" property="og:type"/>
 <meta content="Psychiatry FAQ: TMS, Spravato &amp; Visits | Options Psychiatry" property="og:title"/>
-<meta content="Answers to common questions about psychiatric visits, telehealth, TMS therapy, Spravato and insurance at Options Psychiatry in Reading, PA. Call (610) 741-6567." property="og:description"/>
+<meta content="Answers to common questions about psychiatric visits, telehealth, TMS, Spravato and insurance at Options Psychiatry in Reading, PA. (610) 741-6567" property="og:description"/>
 <meta content="https://www.optionspa.com/psychiatry-faq" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="2026-12-03T09:00:00-05:00" property="og:updated_time"/>
@@ -113,7 +113,7 @@ var dataLayer = dataLayer || [];
 <meta content="Illustration of brain neuroplasticity" property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Psychiatry FAQ: TMS, Spravato &amp; Visits | Options Psychiatry" name="twitter:title"/>
-<meta content="Answers to common questions about psychiatric visits, telehealth, TMS therapy, Spravato and insurance at Options Psychiatry in Reading, PA. Call (610) 741-6567." name="twitter:description"/>
+<meta content="Answers to common questions about psychiatric visits, telehealth, TMS, Spravato and insurance at Options Psychiatry in Reading, PA. (610) 741-6567" name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/06/Lasting-Neuroplasticity_uikpfu.webp" name="twitter:image"/>
 <!-- /Rank Math WordPress SEO plugin -->
 <link href="//fonts.googleapis.com" rel="dns-prefetch"/>
@@ -448,7 +448,7 @@ gtag('js', new Date());
 "@id": "https://www.optionspa.com/psychiatry-faq#webpage",
 "url": "https://www.optionspa.com/psychiatry-faq",
 "name": "Psychiatry FAQ: TMS, Spravato & Visits | Options Psychiatry",
-"description": "Answers to common questions about psychiatric visits, telehealth, TMS therapy, Spravato and insurance at Options Psychiatry in Reading, PA. Call (610) 741-6567.",
+"description": "Answers to common questions about psychiatric visits, telehealth, TMS, Spravato and insurance at Options Psychiatry in Reading, PA. (610) 741-6567",
 "inLanguage": "en-US",
 "isPartOf": {
 "@id": "https://www.optionspa.com/#website"

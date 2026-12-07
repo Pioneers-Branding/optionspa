@@ -95,13 +95,13 @@ var dataLayer = dataLayer || [];
 </script>
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
-<title>What is the Treatment for Psychological Abuse [Complete Guide]</title>
+<title>Treatment for Psychological Abuse: Complete Guide</title>
 <meta content="What is the treatment for psychological abuse? Learn effective therapies, recovery steps, and support options to heal from emotional trauma." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/treatment-for-psychological-abuse-therapy-options-and-steps-to-heal" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
-<meta content="What is the Treatment for Psychological Abuse [Complete Guide]" property="og:title"/>
+<meta content="Treatment for Psychological Abuse: Complete Guide" property="og:title"/>
 <meta content="What is the treatment for psychological abuse? Learn effective therapies, recovery steps, and support options to heal from emotional trauma." property="og:description"/>
 <meta content="https://www.optionspa.com/treatment-for-psychological-abuse-therapy-options-and-steps-to-heal" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
@@ -116,7 +116,7 @@ var dataLayer = dataLayer || [];
 <meta content="2026-03-13T05:42:15-04:00" property="article:published_time"/>
 <meta content="2026-04-06T02:58:59-04:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="What is the Treatment for Psychological Abuse [Complete Guide]" name="twitter:title"/>
+<meta content="Treatment for Psychological Abuse: Complete Guide" name="twitter:title"/>
 <meta content="What is the treatment for psychological abuse? Learn effective therapies, recovery steps, and support options to heal from emotional trauma." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/03/Gemini_Generated_Image_ajt5kbajt5kbajt5.webp" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>

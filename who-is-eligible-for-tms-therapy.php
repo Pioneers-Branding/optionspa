@@ -96,13 +96,13 @@ var dataLayer = dataLayer || [];
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
 <title>Who Is Eligible for TMS Therapy? TMS Requirements</title>
-<meta content="Who is eligible for TMS therapy? Discover criteria for treatment-resistant depression, benefits, and whether TMS is the right option for your mental health." name="description"/>
+<meta content="Who is eligible for TMS therapy? Learn the criteria for treatment-resistant depression, possible benefits and whether TMS may be right for you." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/who-is-eligible-for-tms-therapy" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="Who Is Eligible for TMS Therapy? TMS Requirements" property="og:title"/>
-<meta content="Who is eligible for TMS therapy? Discover criteria for treatment-resistant depression, benefits, and whether TMS is the right option for your mental health." property="og:description"/>
+<meta content="Who is eligible for TMS therapy? Learn the criteria for treatment-resistant depression, possible benefits and whether TMS may be right for you." property="og:description"/>
 <meta content="https://www.optionspa.com/who-is-eligible-for-tms-therapy" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="Options Psychiatry" property="article:tag"/>
@@ -120,7 +120,7 @@ var dataLayer = dataLayer || [];
 <meta content="2026-03-23T04:26:46-04:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Who Is Eligible for TMS Therapy? TMS Requirements" name="twitter:title"/>
-<meta content="Who is eligible for TMS therapy? Discover criteria for treatment-resistant depression, benefits, and whether TMS is the right option for your mental health." name="twitter:description"/>
+<meta content="Who is eligible for TMS therapy? Learn the criteria for treatment-resistant depression, possible benefits and whether TMS may be right for you." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/02/Gemini_Generated_Image_godxyxgodxyxgodx-Photoroom.webp" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>
 <meta content="Dr. Cyntrell Crawford" name="twitter:data1"/>

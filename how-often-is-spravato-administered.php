@@ -85,13 +85,13 @@ var dataLayer = dataLayer || [];
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
 <title>How Often Is Spravato Administered? Schedule &amp; Frequency</title>
-<meta content="How often is Spravato administered? Twice weekly for 4 weeks, weekly for weeks 5–8, then every 1–2 weeks. See the full Spravato schedule, visit length &amp; dosing." name="description"/>
+<meta content="How often is Spravato given? Twice weekly for 4 weeks, weekly for weeks 5-8, then every 1-2 weeks. See visit length and the full schedule." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/how-often-is-spravato-administered" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="How Often Is Spravato Administered? Schedule &amp; Frequency" property="og:title"/>
-<meta content="How often is Spravato administered? Twice weekly for 4 weeks, weekly for weeks 5–8, then every 1–2 weeks. See the full Spravato schedule, visit length &amp; dosing." property="og:description"/>
+<meta content="How often is Spravato given? Twice weekly for 4 weeks, weekly for weeks 5-8, then every 1-2 weeks. See visit length and the full schedule." property="og:description"/>
 <meta content="https://www.optionspa.com/how-often-is-spravato-administered" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="Spravato" property="article:section"/>
@@ -107,7 +107,7 @@ var dataLayer = dataLayer || [];
 <meta content="2026-11-17T09:00:00-05:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="How Often Is Spravato Administered? Schedule &amp; Frequency" name="twitter:title"/>
-<meta content="How often is Spravato administered? Twice weekly for 4 weeks, weekly for weeks 5–8, then every 1–2 weeks. See the full Spravato schedule, visit length &amp; dosing." name="twitter:description"/>
+<meta content="How often is Spravato given? Twice weekly for 4 weeks, weekly for weeks 5-8, then every 1-2 weeks. See visit length and the full schedule." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/11/how-often-is-spravato-administered-treatment-schedule.webp?v=3" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>
 <meta content="Dr. Cyntrell Crawford" name="twitter:data1"/>

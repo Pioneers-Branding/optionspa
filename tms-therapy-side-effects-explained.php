@@ -95,14 +95,14 @@ var dataLayer = dataLayer || [];
 </script>
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
-<title>TMS Therapy Side Effects: What No One Tells You Before Treatment</title>
-<meta content="Worried about TMS therapy side effects? Learn what TMS treatment really feels like, common risks, safety facts, and what patients in Reading, PA can expect." name="description"/>
+<title>TMS Therapy Side Effects: What to Expect</title>
+<meta content="Worried about TMS side effects? Learn what TMS treatment feels like, common effects, safety facts and what patients in Reading, PA can expect." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/tms-therapy-side-effects-explained" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
-<meta content="TMS Therapy Side Effects: What No One Tells You Before Treatment" property="og:title"/>
-<meta content="Worried about TMS therapy side effects? Learn what TMS treatment really feels like, common risks, safety facts, and what patients in Reading, PA can expect." property="og:description"/>
+<meta content="TMS Therapy Side Effects: What to Expect" property="og:title"/>
+<meta content="Worried about TMS side effects? Learn what TMS treatment feels like, common effects, safety facts and what patients in Reading, PA can expect." property="og:description"/>
 <meta content="https://www.optionspa.com/tms-therapy-side-effects-explained" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="TMS Therapy" property="article:section"/>
@@ -116,8 +116,8 @@ var dataLayer = dataLayer || [];
 <meta content="2026-05-17T02:58:39-04:00" property="article:published_time"/>
 <meta content="2026-07-29T07:11:59-04:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="TMS Therapy Side Effects: What No One Tells You Before Treatment" name="twitter:title"/>
-<meta content="Worried about TMS therapy side effects? Learn what TMS treatment really feels like, common risks, safety facts, and what patients in Reading, PA can expect." name="twitter:description"/>
+<meta content="TMS Therapy Side Effects: What to Expect" name="twitter:title"/>
+<meta content="Worried about TMS side effects? Learn what TMS treatment feels like, common effects, safety facts and what patients in Reading, PA can expect." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/05/ChatGPT-Image-May-20-2026-12_59_54-PM.webp" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>
 <meta content="Dr. Cyntrell Crawford" name="twitter:data1"/>

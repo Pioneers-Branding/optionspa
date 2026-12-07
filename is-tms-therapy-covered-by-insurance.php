@@ -96,13 +96,13 @@ var dataLayer = dataLayer || [];
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
 <title>Is TMS Therapy Covered by Insurance? Complete 2026 Guide</title>
-<meta content="Learn if TMS therapy is covered by insurance in 2026. Explore coverage criteria, costs, and eligibility with Options Psychiatry in Reading, PA, and get started." name="description"/>
+<meta content="Is TMS therapy covered by insurance? Learn coverage criteria, costs and eligibility with Options Psychiatry in Reading, PA." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/is-tms-therapy-covered-by-insurance" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="Is TMS Therapy Covered by Insurance? Complete 2026 Guide" property="og:title"/>
-<meta content="Learn if TMS therapy is covered by insurance in 2026. Explore coverage criteria, costs, and eligibility with Options Psychiatry in Reading, PA, and get started." property="og:description"/>
+<meta content="Is TMS therapy covered by insurance? Learn coverage criteria, costs and eligibility with Options Psychiatry in Reading, PA." property="og:description"/>
 <meta content="https://www.optionspa.com/is-tms-therapy-covered-by-insurance" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="TMS Therapy" property="article:section"/>
@@ -117,7 +117,7 @@ var dataLayer = dataLayer || [];
 <meta content="2026-09-17T09:00:00-04:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="Is TMS Therapy Covered by Insurance? Complete 2026 Guide" name="twitter:title"/>
-<meta content="Learn if TMS therapy is covered by insurance in 2026. Explore coverage criteria, costs, and eligibility with Options Psychiatry in Reading, PA, and get started." name="twitter:description"/>
+<meta content="Is TMS therapy covered by insurance? Learn coverage criteria, costs and eligibility with Options Psychiatry in Reading, PA." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/09/is-tms-therapy-covered-by-insurance.webp" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>
 <meta content="Dr. Cyntrell Crawford" name="twitter:data1"/>
