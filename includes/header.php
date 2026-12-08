@@ -45,6 +45,7 @@ Management</a></li>
 <li><a href="panic-disorder-treatment-reading-pa">Panic Disorder</a></li>
 <li><a href="social-anxiety-treatment-reading-pa">Social Anxiety</a></li>
 <li><a href="dual-diagnosis-treatment-reading-pa">Dual Diagnosis</a></li>
+<li><a href="depression-self-check">Depression Self-Check (PHQ-9)</a></li>
 <li><a href="conditions">All Conditions &rarr;</a></li>
 </ul>
 </li>

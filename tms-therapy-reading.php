@@ -761,6 +761,21 @@ and treatment options.</p>
 </div>
 </div>
 </section>
+<!-- Dr. Crawford video -->
+<section class="opt-section">
+<div class="opt-container">
+<div class="opt-text-center opt-reveal" style="max-width: 800px; margin: 0 auto 30px;">
+<span class="opt-badge-pill">Watch</span>
+<h2>TMS Therapy at Options Psychiatry</h2>
+<p>Dr. Cyntrell Crawford on how we combine TMS therapy, medication management and counseling.</p>
+</div>
+<div style="max-width: 860px; margin: 0 auto;">
+<div style="position: relative; width: 100%; padding-top: 56.25%; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.12);">
+<iframe src="https://www.youtube-nocookie.com/embed/zl6fi7lXu9M?rel=0" title="Options Psychiatry - TMS Therapy & Mental Health Treatment For You" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+</div>
+</div>
+</section>
 <!-- 2. HOW IT WORKS (Redesigned) -->
 <section class="opt-section opt-bg-light">
 <div class="opt-container">
@@ -837,6 +852,7 @@ wellness journey.</p>
 <span class="opt-badge-pill">Your Journey</span>
 <h2>How Do I Get Started?</h2>
 <p>We make the process simple, transparent, and supportive.</p>
+<p>Want a quick check-in first? Try our free <a href="depression-self-check" style="color: blue;">depression self-check (PHQ-9)</a>.</p>
 </div>
 <div class="opt-process-row">
 <div class="opt-process-card opt-reveal">

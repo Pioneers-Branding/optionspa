@@ -141,6 +141,7 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How Often Is Spravato Administered? Treatment Schedule and Frequency", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.optionspa.com/how-often-is-spravato-administered"}, "datePublished": "2026-11-17T09:00:00-05:00", "dateModified": "2026-11-17T09:00:00-05:00", "author": {"@type": "Person", "name": "Dr. Cyntrell Crawford", "honorificSuffix": "MD", "jobTitle": "Board-Certified Psychiatrist", "url": "https://www.optionspa.com/dr-crawford"}, "reviewedBy": {"@type": "Person", "name": "Dr. Cyntrell Crawford", "honorificSuffix": "MD", "jobTitle": "Board-Certified Psychiatrist", "url": "https://www.optionspa.com/dr-crawford"}, "publisher": {"@type": "MedicalOrganization", "name": "Options Psychiatry", "url": "https://www.optionspa.com/"}, "image": "https://www.optionspa.com/wp-content/uploads/2026/11/how-often-is-spravato-administered-treatment-schedule.webp?v=3"}</script>
 </head>
 <body class="wp-singular post-template-default single single-post postid-8970 single-format-standard wp-theme-thrive-theme ehf-header ehf-footer ehf-template-thrive-theme ehf-stylesheet-thrive-theme tve-theme-2972 thrive-layout-20 elementor-default elementor-kit-4716">
 
@@ -219,12 +220,7 @@ gtag('js', new Date());
 <h2 class="" data-css="tve-u-180216a551b" style="text-align: left;"><span class="thrive-shortcode-content" data-attr-css="" data-attr-link="1" data-attr-rel="0" data-attr-target="0" data-extra_key="" data-option-inline="1" data-shortcode="tcb_post_title" data-shortcode-name="Post title"><a data-css="" href="how-often-is-spravato-administered" title="How Often Is Spravato Administered? Treatment Schedule and Frequency">How Often Is Spravato Administered? Treatment Schedule and Frequency</a></span></h2>
 </div>
 </div>
-<div class="thrv_wrapper thrv_text_element">
-<div class="tcb-plain-text" data-css="tve-u-198aceccf90"><span class="thrive-shortcode-content" data-attr-date-format="F j, Y" data-attr-date-format-select="F j, Y" data-attr-show-time="0" data-attr-time-format="" data-attr-time-format-select="g:i a" data-attr-type="published" data-extra_key="" data-option-inline="1" data-shortcode="tcb_post_published_date" data-shortcode-name="Post date">November 17, 2026 </span></div>
-</div>
-<div class="thrv_wrapper thrv_text_element">
-<div class="tcb-plain-text" data-css="tve-u-198acecd92e"><span class="thrive-shortcode-content" data-attr-link="0" data-attr-rel="0" data-attr-target="0" data-css="tve-u-198acf15da0" data-extra_key="" data-option-inline="1" data-shortcode="tcb_post_author_name" data-shortcode-name="Author name">Dr. Cyntrell Crawford</span></div>
-</div>
+<div class="thrv_wrapper thrv_text_element op-byline"><div class="tcb-plain-text" data-css="tve-u-198acecd92e">Written and medically reviewed by <a href="/dr-crawford">Dr. Cyntrell Crawford, MD</a> · Updated <time datetime="2026-11-17">Nov 17, 2026</time></div></div><figure class="op-lead-image" style="margin: 0 0 24px;"><img src="https://www.optionspa.com/wp-content/uploads/2026/11/how-often-is-spravato-administered-treatment-schedule.webp?v=3" alt="How often is Spravato administered - patient resting in a recliner while a nurse checks in during the 2-hour Spravato observation period at Options Psychiatry in Reading, PA" width="1376" height="768" decoding="async" style="display: block; width: 100%; height: auto; border-radius: 8px;"/></figure>
 
 <section class="tcb-post-content tcb-shortcode thrv_wrapper" data-css="tve-u-16f89c22ba3">
 <div class="kk-star-ratings kksr-auto kksr-align-left kksr-valign-top" data-payload='{"align":"left","id":"8970","slug":"default","valign":"top","ignore":"","reference":"auto","class":"","count":"1","legendonly":"","readonly":"","score":"5","starsonly":"","best":"5","gap":"5","greet":"Rate this post","legend":"5\/5 - (1 vote)","size":"24","title":"How Often Is Spravato Administered? Treatment Schedule and Frequency","width":"142.5","_legend":"{score}\/{best} - ({count} {votes})","font_factor":"1.25"}'>

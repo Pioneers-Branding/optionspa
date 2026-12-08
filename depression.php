@@ -1177,6 +1177,7 @@ standard psychiatric care and evidence-based treatment approaches.</p>
 <p>From <a href="tms-therapy-reading" style="color: blue;">TMS Therapy (Transcranial Magnetic Stimulation)</a>, a non-invasive, medication-free approach
 FDA-cleared for depression, to precise <a href="medication-management-options" style="color: blue;">Medication Management</a>, we ensure you have access to
 the highest standard of care.</p>
+<p>Not sure how you have been doing? Take our free, private <a href="depression-self-check" style="color: blue;">depression self-check (PHQ-9)</a> and bring your score to your first visit.</p>
 <ul style="list-style: none; margin-top: 30px; display: flex; flex-direction: column; gap: 15px;">
 <li style="display: flex; gap: 15px; align-items: center;">
 <i class="fa-solid fa-circle-check" style="color: var(--accent-orange);"></i>
@@ -1202,6 +1203,21 @@ Plan</a>
 </div>
 </section>
 <!-- FAQ Section -->
+<!-- Dr. Crawford video -->
+<section class="opt-section">
+<div class="opt-container">
+<div class="opt-text-center opt-reveal" style="max-width: 800px; margin: 0 auto 30px;">
+<span class="opt-badge-pill">Watch</span>
+<h2>How We Treat Depression</h2>
+<p>Dr. Cyntrell Crawford on TMS therapy, medication management and counseling at Options Psychiatry.</p>
+</div>
+<div style="max-width: 860px; margin: 0 auto;">
+<div style="position: relative; width: 100%; padding-top: 56.25%; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.12);">
+<iframe src="https://www.youtube-nocookie.com/embed/m7gh-HZmZZo?rel=0" title="Options Psychiatry - TMS Therapy & Mental Health Treatment For You" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"></iframe>
+</div>
+</div>
+</div>
+</section>
 <!-- Location & Related Services Section - Options Psychiatry Depression -->
 <section class="opt-section opt-bg-white" style="padding:60px 0;">
 <div class="opt-container">

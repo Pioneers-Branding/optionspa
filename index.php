@@ -1206,7 +1206,7 @@ thumbnail: "assets-ext/img.youtube.com/vi/CNpNLsoMU3w/mqdefault.jpg"
 },
 {
 id: 6,
-title: "Mrs. Sunita D. | Arthritis Pain Relief Story Dr Cyntrell Crawford, MD at Temple University",
+title: "Dr. Cyntrell Crawford, MD at Temple University",
 duration: "5:33",
 videoId: "YmhMBlXU8wY",
 thumbnail: "assets-ext/img.youtube.com/vi/YmhMBlXU8wY/mqdefault.jpg"

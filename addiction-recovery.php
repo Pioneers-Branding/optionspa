@@ -631,7 +631,7 @@ Transformation</a>
 <div class="opt-services-collage">
 <!-- Depression -->
 <div class="opt-service-item opt-big">
-<img loading="lazy" alt="Depression Treatment" decoding="async" src="wp-content/uploads/2026/06/depressed_vbewsi.webp"/>
+<img width="1400" height="931" loading="lazy" alt="Depression Treatment" decoding="async" src="wp-content/uploads/2026/06/depressed_vbewsi.webp"/>
 <div class="opt-service-overlay">
 <h3>Depression</h3>
 <p>Comprehensive treatment for major depressive disorder and treatment-resistant depression
@@ -641,7 +641,7 @@ using evidence-based therapies.</p>
 </div>
 <!-- Anxiety -->
 <div class="opt-service-item">
-<img loading="lazy" alt="Anxiety Treatment" decoding="async" src="wp-content/uploads/2026/06/anxious-woman-sitting-bed-full-shot_gonlww.webp"/>
+<img width="1400" height="1071" loading="lazy" alt="Anxiety Treatment" decoding="async" src="wp-content/uploads/2026/06/anxious-woman-sitting-bed-full-shot_gonlww.webp"/>
 <div class="opt-service-overlay">
 <h3>Anxiety</h3>
 <p>Evidence-based approaches to manage generalized anxiety, panic, and social anxiety.</p>
@@ -650,7 +650,7 @@ using evidence-based therapies.</p>
 </div>
 <!-- PTSD -->
 <div class="opt-service-item">
-<img loading="lazy" alt="PTSD Treatment" decoding="async" src="wp-content/uploads/2026/06/ptsd_o7osoe.webp"/>
+<img width="1400" height="933" loading="lazy" alt="PTSD Treatment" decoding="async" src="wp-content/uploads/2026/06/ptsd_o7osoe.webp"/>
 <div class="opt-service-overlay">
 <h3>PTSD</h3>
 <p>Specialized care for trauma-informed healing and processing traumatic experiences.</p>
@@ -830,19 +830,19 @@ care</p>
 <!-- Second Row: 3 Clinic Photos -->
 <div class="opt-grand-opening-photos">
 <div class="opt-photo-card">
-<img loading="lazy" alt="Modern Reception Area" decoding="async" src="wp-content/uploads/2026/06/grand-opening-1_kxgteu.webp"/>
+<img width="1400" height="867" loading="lazy" alt="Modern Reception Area" decoding="async" src="wp-content/uploads/2026/06/grand-opening-1_kxgteu.webp"/>
 <div class="opt-photo-overlay">
 <h4>Grand Opening Photos</h4>
 </div>
 </div>
 <div class="opt-photo-card">
-<img loading="lazy" alt="Treatment Room" decoding="async" src="wp-content/uploads/2026/06/grand-opening-3_je2eys.webp"/>
+<img width="1400" height="793" loading="lazy" alt="Treatment Room" decoding="async" src="wp-content/uploads/2026/06/grand-opening-3_je2eys.webp"/>
 <div class="opt-photo-overlay">
 <h4>Grand Opening Photos</h4>
 </div>
 </div>
 <div class="opt-photo-card">
-<img loading="lazy" alt="Comfortable Waiting Area" decoding="async" src="wp-content/uploads/2026/06/grand-opening-2_oesusm.webp"/>
+<img width="1400" height="796" loading="lazy" alt="Comfortable Waiting Area" decoding="async" src="wp-content/uploads/2026/06/grand-opening-2_oesusm.webp"/>
 <div class="opt-photo-overlay">
 <h4>Grand Opening Photos</h4>
 </div>
@@ -985,7 +985,7 @@ thumbnail: "assets-ext/img.youtube.com/vi/CNpNLsoMU3w/mqdefault.jpg"
 },
 {
 id: 6,
-title: "Mrs. Sunita D. | Arthritis Pain Relief Story Dr Cyntrell Crawford, MD at Temple University",
+title: "Dr. Cyntrell Crawford, MD at Temple University",
 duration: "5:33",
 videoId: "YmhMBlXU8wY",
 thumbnail: "assets-ext/img.youtube.com/vi/YmhMBlXU8wY/mqdefault.jpg"
