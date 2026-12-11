@@ -257,5 +257,6 @@
         document.getElementById('ty-year').textContent = new Date().getFullYear();
     </script>
 <?php include __DIR__ . '/../../includes/cookie-consent.php'; ?>
+<script src="https://mykohi.com/site-capture.js" data-token="cmwmlsrha001wojgqrogzwi01" data-forms="off" async></script><!-- bp-site-capture -->
 </body>
 </html>
