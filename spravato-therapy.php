@@ -1970,6 +1970,6 @@ console.log('Modern animations and interactions loaded');
 var TVE_Ult_Data = {"ajaxurl":"https:\/\/www.optionspa.com\/wp-admin\/admin-ajax.php","ajax_load_action":"tve_ult_ajax_load","conversion_events_action":"tve_ult_conversion_event","shortcode_campaign_ids":[],"matched_display_settings":[],"campaign_ids":[],"post_id":8538,"is_singular":true,"tu_em":"","evergreen_redirects":[]};
 /* ]]> */
 </script>
-<script src="wp-content/plugins/thrive-ultimatum/js/dist/no-campaign.min__q04f4ffbd.js" type="text/javascript" defer></script><script src="https://mykohi.com/site-capture.js" data-token="cmwmlsrha001wojgqrogzwi01" data-forms="off" async></script><!-- bp-site-capture -->
+<script src="wp-content/plugins/thrive-ultimatum/js/dist/no-campaign.min__q04f4ffbd.js" type="text/javascript" defer></script><script src="https://mykohi.com/site-capture.js" data-token="cmwmlsrha001wojgqrogzwi01" data-forms="direct" data-cc="1" async></script><!-- bp-site-capture -->
 </body>
 </html>
