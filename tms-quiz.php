@@ -427,28 +427,28 @@ q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://ww
     </script>
     <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
     <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
-    <title>Quiz - Options Psychiatry</title>
+    <title>Am I a Candidate for TMS Therapy? Free 1-Minute Quiz - Options Psychiatry</title>
     <meta
-        content="Take a moment to check in with yourself. This brief assessment can help you understand if professional support might be beneficial."
+        content="Still depressed after trying medication? Take our free 1-minute quiz to see if FDA-cleared TMS therapy at Options Psychiatry in Reading, PA may be right for you."
         name="description" />
     <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots" />
     <link href="https://www.optionspa.com/tms-quiz" rel="canonical" />
     <meta content="en_US" property="og:locale" />
     <meta content="article" property="og:type" />
-    <meta content="Quiz - Options Psychiatry" property="og:title" />
+    <meta content="Am I a Candidate for TMS Therapy? Free 1-Minute Quiz" property="og:title" />
     <meta
-        content="Take a moment to check in with yourself. This brief assessment can help you understand if professional support might be beneficial."
+        content="Still depressed after trying medication? Take our free 1-minute quiz to see if FDA-cleared TMS therapy at Options Psychiatry in Reading, PA may be right for you."
         property="og:description" />
     <meta content="https://www.optionspa.com/tms-quiz" property="og:url"/>
     <meta content="Options Psychiatry" property="og:site_name" />
     <meta content="2026-04-11T04:13:27-04:00" property="og:updated_time" />
     <meta content="summary_large_image" name="twitter:card" />
-    <meta content="Quiz - Options Psychiatry" name="twitter:title" />
+    <meta content="Am I a Candidate for TMS Therapy? Free 1-Minute Quiz" name="twitter:title" />
     <meta
-        content="Take a moment to check in with yourself. This brief assessment can help you understand if professional support might be beneficial."
+        content="Still depressed after trying medication? Take our free 1-minute quiz to see if FDA-cleared TMS therapy at Options Psychiatry in Reading, PA may be right for you."
         name="twitter:description" />
     <meta content="Time to read" name="twitter:label1" />
-    <meta content="5 minutes" name="twitter:data1" />
+    <meta content="1 minute" name="twitter:data1" />
     <!-- /Rank Math WordPress SEO plugin -->
     <link href="//fonts.googleapis.com" rel="dns-prefetch" />
 
@@ -992,10 +992,7 @@ or the following one for loading the Bootstrap library from jsDelivr:
 
         gtag('config', 'AW-16883360986');
     </script>
-    <!-- Event snippet for Submit lead form conversion page -->
-    <script>
-        gtag('event', 'conversion', { 'send_to': 'AW-16883360986/kOsaCIuwsqAaENrJzvI-' });
-    </script>
+    <!-- Google Ads "Submit lead form" conversion moved to TMS quiz form submit -->
     <!-- Google tag (gtag.js) -->
     
     <script>
@@ -6970,7 +6967,7 @@ or the following one for loading the Bootstrap library from jsDelivr:
                         <div class="" data-css="tve-u-17178510bfc" style=""><span class="thrive-shortcode-content"
                                 data-attr-link="0" data-attr-rel="0" data-attr-target="0" data-css="tve-u-1707753ab8f"
                                 data-extra_key="" data-option-inline="1" data-shortcode="tcb_post_title"
-                                data-shortcode-name="Post title">Quiz</span></div>
+                                data-shortcode-name="Post title">TMS Candidate Quiz</span></div>
                     </div>
                 </div>
             </div>
@@ -6985,300 +6982,415 @@ or the following one for loading the Bootstrap library from jsDelivr:
                                         id="tve_editor">
                                         <div class="thrv_wrapper thrv_custom_html_shortcode">
                                             <style>
-                                                /* CSS Variables for easy customization */
-                                                :root {
-                                                    --mhq-primary-color: #4A90E2;
-                                                    --mhq-secondary-color: #f8f9fa;
-                                                    --mhq-text-primary: #2c3e50;
-                                                    --mhq-text-secondary: #6c757d;
-                                                    --mhq-border-color: #e9ecef;
-                                                    --mhq-success-color: #28a745;
-                                                    --mhq-warning-color: #ffc107;
-                                                    --mhq-danger-color: #dc3545;
-                                                    --mhq-white: #ffffff;
-                                                    --mhq-light-gray: #f1f3f4;
-                                                    --mhq-medium-gray: #dee2e6;
-                                                    --mhq-font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-                                                    --mhq-border-radius: 8px;
-                                                    --mhq-spacing-xs: 4px;
-                                                    --mhq-spacing-sm: 8px;
-                                                    --mhq-spacing-md: 16px;
-                                                    --mhq-spacing-lg: 24px;
-                                                    --mhq-spacing-xl: 32px;
+                                                .mhq-container {
+                                                    --mhq-primary: #2b6cb0;
+                                                    --mhq-primary-dark: #1f4f85;
+                                                    --mhq-accent: #2f855a;
+                                                    --mhq-accent-dark: #276749;
+                                                    --mhq-bg: #f7fafc;
+                                                    --mhq-border: #e2e8f0;
+                                                    --mhq-text: #1a202c;
+                                                    --mhq-muted: #4a5568;
+                                                    --mhq-radius: 10px;
+                                                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                                                    max-width: 640px;
+                                                    margin: 24px auto;
+                                                    padding: 28px;
+                                                    background: #fff;
+                                                    border-radius: 14px;
+                                                    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+                                                    color: var(--mhq-text);
+                                                    line-height: 1.5;
+                                                    scroll-margin-top: 110px;
                                                 }
 
-                                                * {
-                                                    margin: 0;
-                                                    padding: 0;
+                                                .mhq-container *,
+                                                .mhq-container *::before,
+                                                .mhq-container *::after {
                                                     box-sizing: border-box;
                                                 }
 
-                                                .mhq-container {
-                                                    font-family: var(--mhq-font-family);
-                                                    max-width: 600px;
-                                                    margin: var(--mhq-spacing-lg) auto;
-                                                    padding: var(--mhq-spacing-lg);
-                                                    background: var(--mhq-white);
-                                                    border-radius: var(--mhq-border-radius);
-                                                    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
-                                                    color: var(--mhq-text-primary);
-                                                    line-height: 1.5;
+                                                .mhq-container h1,
+                                                .mhq-container h2,
+                                                .mhq-container h3,
+                                                .mhq-container p {
+                                                    margin: 0;
+                                                    padding: 0;
                                                 }
 
                                                 .mhq-header {
                                                     text-align: center;
-                                                    margin-bottom: var(--mhq-spacing-xl);
-                                                    padding-bottom: var(--mhq-spacing-md);
-                                                    border-bottom: 2px solid var(--mhq-light-gray);
+                                                    margin-bottom: 22px;
+                                                }
+
+                                                .mhq-eyebrow {
+                                                    display: inline-block;
+                                                    font-size: 0.78rem;
+                                                    font-weight: 600;
+                                                    letter-spacing: 0.06em;
+                                                    text-transform: uppercase;
+                                                    color: var(--mhq-primary);
+                                                    background: #ebf4ff;
+                                                    padding: 4px 12px;
+                                                    border-radius: 999px;
+                                                    margin-bottom: 12px;
                                                 }
 
                                                 .mhq-title {
-                                                    font-size: 1.8rem;
-                                                    font-weight: 500;
-                                                    color: var(--mhq-primary-color);
-                                                    margin-bottom: var(--mhq-spacing-sm);
+                                                    font-size: 1.75rem;
+                                                    font-weight: 700;
+                                                    line-height: 1.25;
+                                                    color: var(--mhq-text);
+                                                    margin-bottom: 10px !important;
                                                 }
 
                                                 .mhq-subtitle {
-                                                    font-size: 0.95rem;
-                                                    color: var(--mhq-text-secondary);
-                                                    font-weight: 400;
+                                                    font-size: 0.98rem;
+                                                    color: var(--mhq-muted);
+                                                }
+
+                                                .mhq-trust {
+                                                    display: flex;
+                                                    flex-wrap: wrap;
+                                                    justify-content: center;
+                                                    gap: 8px 16px;
+                                                    margin-top: 14px;
+                                                    font-size: 0.85rem;
+                                                    color: var(--mhq-muted);
+                                                }
+
+                                                .mhq-trust span::before {
+                                                    content: "\2713";
+                                                    color: var(--mhq-accent);
+                                                    font-weight: 700;
+                                                    margin-right: 6px;
                                                 }
 
                                                 .mhq-progress-container {
-                                                    margin-bottom: var(--mhq-spacing-lg);
+                                                    margin-bottom: 20px;
                                                 }
 
                                                 .mhq-progress-bar {
                                                     width: 100%;
-                                                    height: 6px;
-                                                    background: var(--mhq-light-gray);
-                                                    border-radius: 3px;
+                                                    height: 8px;
+                                                    background: #edf2f7;
+                                                    border-radius: 4px;
                                                     overflow: hidden;
                                                 }
 
                                                 .mhq-progress-fill {
                                                     height: 100%;
-                                                    background: linear-gradient(90deg, var(--mhq-primary-color), #6bb6ff);
+                                                    width: 0;
+                                                    background: linear-gradient(90deg, var(--mhq-primary), #63b3ed);
                                                     transition: width 0.3s ease;
-                                                    border-radius: 3px;
                                                 }
 
                                                 .mhq-progress-text {
                                                     text-align: center;
                                                     font-size: 0.85rem;
-                                                    color: var(--mhq-text-secondary);
-                                                    margin-top: var(--mhq-spacing-xs);
+                                                    color: var(--mhq-muted);
+                                                    margin-top: 6px;
                                                 }
 
-                                                .mhq-question-section {
+                                                .mhq-step {
                                                     display: none;
-                                                    animation: mhq-fadeIn 0.4s ease;
+                                                    animation: mhq-fadeIn 0.35s ease;
                                                 }
 
-                                                .mhq-question-section.mhq-active {
+                                                .mhq-step.mhq-active {
                                                     display: block;
                                                 }
 
-                                                .mhq-question-card {
-                                                    background: var(--mhq-secondary-color);
-                                                    padding: var(--mhq-spacing-lg);
-                                                    border-radius: var(--mhq-border-radius);
-                                                    margin-bottom: var(--mhq-spacing-lg);
-                                                    border: 1px solid var(--mhq-border-color);
-                                                }
-
                                                 .mhq-question-text {
-                                                    font-size: 1.1rem;
-                                                    font-weight: 500;
-                                                    margin-bottom: var(--mhq-spacing-lg);
-                                                    color: var(--mhq-text-primary);
+                                                    font-size: 1.2rem;
+                                                    font-weight: 600;
+                                                    margin-bottom: 16px !important;
+                                                    color: var(--mhq-text);
                                                 }
 
                                                 .mhq-options-container {
                                                     display: flex;
                                                     flex-direction: column;
-                                                    gap: var(--mhq-spacing-sm);
+                                                    gap: 10px;
                                                 }
 
                                                 .mhq-option {
-                                                    background: var(--mhq-white);
-                                                    border: 2px solid var(--mhq-border-color);
-                                                    border-radius: var(--mhq-border-radius);
-                                                    padding: var(--mhq-spacing-md);
+                                                    display: block;
+                                                    width: 100%;
+                                                    background: #fff;
+                                                    border: 2px solid var(--mhq-border);
+                                                    border-radius: var(--mhq-radius);
+                                                    padding: 14px 16px;
                                                     cursor: pointer;
-                                                    transition: all 0.2s ease;
-                                                    font-size: 0.95rem;
-                                                    text-align: center;
-                                                    font-weight: 400;
+                                                    transition: border-color 0.15s ease, background 0.15s ease;
+                                                    font-size: 1rem;
+                                                    font-family: inherit;
+                                                    color: var(--mhq-text);
+                                                    text-align: left;
                                                 }
 
-                                                .mhq-option:hover {
-                                                    border-color: var(--mhq-primary-color);
-                                                    background: #f0f7ff;
+                                                .mhq-option:hover,
+                                                .mhq-option:focus-visible {
+                                                    border-color: var(--mhq-primary);
+                                                    background: #ebf4ff;
+                                                    outline: none;
                                                 }
 
                                                 .mhq-option.mhq-selected {
-                                                    border-color: var(--mhq-primary-color);
-                                                    background: var(--mhq-primary-color);
-                                                    color: var(--mhq-white);
+                                                    border-color: var(--mhq-primary);
+                                                    background: var(--mhq-primary);
+                                                    color: #fff;
                                                 }
 
                                                 .mhq-navigation {
                                                     display: flex;
                                                     justify-content: space-between;
-                                                    margin-top: var(--mhq-spacing-lg);
+                                                    gap: 12px;
+                                                    margin-top: 20px;
                                                 }
 
-                                                .mhq-btn {
-                                                    padding: var(--mhq-spacing-sm) var(--mhq-spacing-lg);
-                                                    border: none;
-                                                    border-radius: var(--mhq-border-radius);
+                                                .mhq-nav-btn {
+                                                    flex: 1 1 0;
+                                                    padding: 13px 18px;
+                                                    border-radius: var(--mhq-radius);
+                                                    font-size: 1rem;
+                                                    font-weight: 600;
+                                                    font-family: inherit;
                                                     cursor: pointer;
-                                                    font-size: 0.9rem;
-                                                    font-weight: 500;
-                                                    transition: all 0.2s ease;
-                                                    min-width: 80px;
+                                                    transition: background 0.15s ease, opacity 0.15s ease;
                                                 }
 
-                                                .mhq-btn-primary {
-                                                    background: var(--mhq-primary-color);
-                                                    color: var(--mhq-white);
+                                                .mhq-nav-prev {
+                                                    background: #fff;
+                                                    color: var(--mhq-text);
+                                                    border: 2px solid var(--mhq-border);
                                                 }
 
-                                                .mhq-btn-primary:hover {
-                                                    background: #3a7bc8;
+                                                .mhq-nav-prev:hover:not(:disabled) {
+                                                    border-color: var(--mhq-primary);
+                                                    color: var(--mhq-primary);
                                                 }
 
-                                                .mhq-btn-secondary {
-                                                    background: var(--mhq-medium-gray);
-                                                    color: var(--mhq-text-primary);
+                                                .mhq-nav-next {
+                                                    background: var(--mhq-primary);
+                                                    color: #fff;
+                                                    border: 2px solid var(--mhq-primary);
                                                 }
 
-                                                .mhq-btn-secondary:hover {
-                                                    background: #c6cbd1;
+                                                .mhq-nav-next:hover:not(:disabled) {
+                                                    background: var(--mhq-primary-dark);
+                                                    border-color: var(--mhq-primary-dark);
                                                 }
 
-                                                .mhq-btn:disabled {
-                                                    opacity: 0.5;
+                                                .mhq-nav-btn:disabled {
+                                                    opacity: 0.45;
                                                     cursor: not-allowed;
                                                 }
 
-                                                .mhq-results-section {
-                                                    display: none;
+                                                .mhq-form-nav {
+                                                    margin-top: 12px;
+                                                }
+
+                                                .mhq-form-lead {
                                                     text-align: center;
-                                                    animation: mhq-fadeIn 0.4s ease;
+                                                    margin-bottom: 18px;
                                                 }
 
-                                                .mhq-results-section.mhq-active {
-                                                    display: block;
+                                                .mhq-form-lead .mhq-question-text {
+                                                    margin-bottom: 6px !important;
                                                 }
 
-                                                .mhq-result-card {
-                                                    background: var(--mhq-secondary-color);
-                                                    padding: var(--mhq-spacing-xl);
-                                                    border-radius: var(--mhq-border-radius);
-                                                    margin-bottom: var(--mhq-spacing-xl);
-                                                    border: 1px solid var(--mhq-border-color);
-                                                }
-
-                                                .mhq-result-icon {
-                                                    font-size: 3rem;
-                                                    margin-bottom: var(--mhq-spacing-md);
-                                                }
-
-                                                .mhq-result-title {
-                                                    font-size: 1.4rem;
-                                                    font-weight: 600;
-                                                    margin-bottom: var(--mhq-spacing-md);
-                                                }
-
-                                                .mhq-result-description {
+                                                .mhq-form-lead p {
+                                                    color: var(--mhq-muted);
                                                     font-size: 0.95rem;
-                                                    color: var(--mhq-text-secondary);
-                                                    line-height: 1.6;
-                                                }
-
-                                                .mhq-consultation-recommended {
-                                                    color: var(--mhq-danger-color);
-                                                }
-
-                                                .mhq-consultation-optional {
-                                                    color: var(--mhq-warning-color);
-                                                }
-
-                                                .mhq-consultation-not-needed {
-                                                    color: var(--mhq-success-color);
-                                                }
-
-                                                .mhq-form-section {
-                                                    background: var(--mhq-white);
-                                                    padding: var(--mhq-spacing-lg);
-                                                    border-radius: var(--mhq-border-radius);
-                                                    border: 1px solid var(--mhq-border-color);
-                                                }
-
-                                                .mhq-form-title {
-                                                    font-size: 1.2rem;
-                                                    font-weight: 500;
-                                                    margin-bottom: var(--mhq-spacing-md);
-                                                    color: var(--mhq-text-primary);
-                                                }
-
-                                                .mhq-form-subtitle {
-                                                    font-size: 0.9rem;
-                                                    color: var(--mhq-text-secondary);
-                                                    margin-bottom: var(--mhq-spacing-lg);
                                                 }
 
                                                 .mhq-form-group {
-                                                    margin-bottom: var(--mhq-spacing-md);
+                                                    margin-bottom: 14px;
                                                 }
 
                                                 .mhq-form-label {
                                                     display: block;
                                                     font-size: 0.9rem;
-                                                    font-weight: 500;
-                                                    color: var(--mhq-text-primary);
-                                                    margin-bottom: var(--mhq-spacing-xs);
+                                                    font-weight: 600;
+                                                    margin-bottom: 4px;
                                                 }
 
                                                 .mhq-form-input {
                                                     width: 100%;
-                                                    padding: var(--mhq-spacing-sm) var(--mhq-spacing-md);
-                                                    border: 1px solid var(--mhq-border-color);
-                                                    border-radius: var(--mhq-border-radius);
-                                                    font-size: 0.9rem;
-                                                    font-family: var(--mhq-font-family);
-                                                    transition: border-color 0.2s ease;
+                                                    padding: 12px 14px;
+                                                    border: 1px solid #cbd5e0;
+                                                    border-radius: var(--mhq-radius);
+                                                    font-size: 1rem;
+                                                    font-family: inherit;
+                                                    background: #fff;
+                                                    color: var(--mhq-text);
                                                 }
 
                                                 .mhq-form-input:focus {
                                                     outline: none;
-                                                    border-color: var(--mhq-primary-color);
+                                                    border-color: var(--mhq-primary);
+                                                    box-shadow: 0 0 0 3px rgba(43, 108, 176, 0.15);
                                                 }
 
-                                                .mhq-form-textarea {
-                                                    resize: vertical;
-                                                    min-height: 80px;
+                                                .mhq-consent {
+                                                    display: flex;
+                                                    gap: 10px;
+                                                    align-items: flex-start;
+                                                    font-size: 0.82rem;
+                                                    color: var(--mhq-muted);
+                                                    font-weight: 400;
                                                 }
 
-                                                .mhq-submit-btn {
-                                                    background: var(--mhq-success-color);
-                                                    color: var(--mhq-white);
-                                                    padding: var(--mhq-spacing-md) var(--mhq-spacing-xl);
-                                                    border: none;
-                                                    border-radius: var(--mhq-border-radius);
-                                                    font-size: 1rem;
-                                                    font-weight: 500;
-                                                    cursor: pointer;
-                                                    transition: background 0.2s ease;
+                                                .mhq-consent input {
+                                                    margin-top: 3px;
+                                                    width: 18px;
+                                                    height: 18px;
+                                                    flex: 0 0 auto;
+                                                }
+
+                                                .mhq-submit-btn,
+                                                .mhq-cta {
+                                                    display: block;
                                                     width: 100%;
-                                                    margin-top: var(--mhq-spacing-md);
+                                                    text-align: center;
+                                                    padding: 15px 20px;
+                                                    border: none;
+                                                    border-radius: var(--mhq-radius);
+                                                    font-size: 1.05rem;
+                                                    font-weight: 600;
+                                                    font-family: inherit;
+                                                    cursor: pointer;
+                                                    text-decoration: none !important;
+                                                    transition: background 0.15s ease;
                                                 }
 
-                                                .mhq-submit-btn:hover {
-                                                    background: #218838;
+                                                .mhq-submit-btn,
+                                                .mhq-cta-primary {
+                                                    background: var(--mhq-accent);
+                                                    color: #fff !important;
+                                                }
+
+                                                .mhq-submit-btn:hover,
+                                                .mhq-cta-primary:hover {
+                                                    background: var(--mhq-accent-dark);
+                                                }
+
+                                                .mhq-submit-btn:disabled {
+                                                    opacity: 0.6;
+                                                    cursor: wait;
+                                                }
+
+                                                .mhq-cta-secondary {
+                                                    background: #fff;
+                                                    color: var(--mhq-primary) !important;
+                                                    border: 2px solid var(--mhq-primary);
+                                                    margin-top: 10px;
+                                                }
+
+                                                .mhq-cta-secondary:hover {
+                                                    background: #ebf4ff;
+                                                }
+
+                                                .mhq-privacy {
+                                                    text-align: center;
+                                                    font-size: 0.8rem;
+                                                    color: var(--mhq-muted);
+                                                    margin-top: 10px !important;
+                                                }
+
+                                                .mhq-error {
+                                                    color: #c53030;
+                                                    font-size: 0.85rem;
+                                                    margin-top: 8px !important;
+                                                    text-align: center;
+                                                }
+
+                                                .mhq-result-card {
+                                                    background: var(--mhq-bg);
+                                                    border: 1px solid var(--mhq-border);
+                                                    border-radius: var(--mhq-radius);
+                                                    padding: 24px;
+                                                    margin-bottom: 18px;
+                                                    text-align: center;
+                                                }
+
+                                                .mhq-result-badge {
+                                                    display: inline-block;
+                                                    font-size: 0.8rem;
+                                                    font-weight: 700;
+                                                    text-transform: uppercase;
+                                                    letter-spacing: 0.05em;
+                                                    padding: 4px 12px;
+                                                    border-radius: 999px;
+                                                    margin-bottom: 12px;
+                                                    color: #fff;
+                                                    background: var(--mhq-accent);
+                                                }
+
+                                                .mhq-result-badge.mhq-badge-possible {
+                                                    background: var(--mhq-primary);
+                                                }
+
+                                                .mhq-result-title {
+                                                    font-size: 1.4rem;
+                                                    font-weight: 700;
+                                                    margin-bottom: 10px !important;
+                                                }
+
+                                                .mhq-result-description {
+                                                    font-size: 0.98rem;
+                                                    color: var(--mhq-muted);
+                                                }
+
+                                                .mhq-container #mhq-result-card .mhq-result-points {
+                                                    list-style: none !important;
+                                                    text-align: left !important;
+                                                    margin: 16px 0 0 !important;
+                                                    padding: 0 !important;
+                                                    color: var(--mhq-text);
+                                                    font-size: 0.95rem;
+                                                }
+
+                                                .mhq-container #mhq-result-card .mhq-result-points li {
+                                                    position: relative;
+                                                    margin: 0 0 8px !important;
+                                                    padding: 0 0 0 24px !important;
+                                                    text-align: left !important;
+                                                    list-style: none !important;
+                                                }
+
+                                                .mhq-container #mhq-result-card .mhq-result-points li::before {
+                                                    content: "\2713";
+                                                    position: absolute;
+                                                    left: 0;
+                                                    top: 0;
+                                                    color: var(--mhq-accent);
+                                                    font-weight: 700;
+                                                }
+
+                                                .mhq-container .mhq-title,
+                                                .mhq-container .mhq-question-text,
+                                                .mhq-container .mhq-result-title {
+                                                    font-weight: 700 !important;
+                                                }
+
+                                                .mhq-container #mhq-quiz-container .mhq-question-text {
+                                                    text-align: left;
+                                                }
+
+                                                .mhq-crisis {
+                                                    margin-top: 18px !important;
+                                                    font-size: 0.82rem;
+                                                    color: var(--mhq-muted);
+                                                    text-align: center;
+                                                }
+
+                                                .mhq-disclaimer {
+                                                    margin-top: 18px !important;
+                                                    font-size: 0.78rem;
+                                                    color: #718096;
+                                                    text-align: center;
                                                 }
 
                                                 .mhq-hidden {
@@ -7288,7 +7400,7 @@ or the following one for loading the Bootstrap library from jsDelivr:
                                                 @keyframes mhq-fadeIn {
                                                     from {
                                                         opacity: 0;
-                                                        transform: translateY(10px);
+                                                        transform: translateY(8px);
                                                     }
 
                                                     to {
@@ -7299,486 +7411,664 @@ or the following one for loading the Bootstrap library from jsDelivr:
 
                                                 @media (max-width: 768px) {
                                                     .mhq-container {
-                                                        margin: var(--mhq-spacing-md);
-                                                        padding: var(--mhq-spacing-md);
+                                                        margin: 12px;
+                                                        padding: 18px;
                                                     }
 
                                                     .mhq-title {
-                                                        font-size: 1.5rem;
+                                                        font-size: 1.4rem;
                                                     }
 
                                                     .mhq-question-text {
-                                                        font-size: 1rem;
+                                                        font-size: 1.08rem;
+                                                    }
+                                                }
+
+                                                /* ===== Match Options Psychiatry site typography & colors ===== */
+                                                .mhq-container {
+                                                    --mhq-primary: #163c63;
+                                                    --mhq-primary-dark: #0F2C3A;
+                                                    --mhq-accent: #ff7a15;
+                                                    --mhq-accent-dark: #e8650a;
+                                                    --mhq-text: #0F2C3A;
+                                                    --mhq-muted: #5a6b7c;
+                                                    --mhq-bg: #f5f8fb;
+                                                    font-family: Arial, sans-serif !important;
+                                                    font-size: 16px;
+                                                    color: var(--mhq-text);
+                                                }
+
+                                                .mhq-container p,
+                                                .mhq-container span,
+                                                .mhq-container li,
+                                                .mhq-container label,
+                                                .mhq-container input,
+                                                .mhq-container a,
+                                                .mhq-container .mhq-option {
+                                                    font-family: Arial, sans-serif !important;
+                                                }
+
+                                                .mhq-container .mhq-title {
+                                                    font-family: 'DM Serif Display', serif !important;
+                                                    font-weight: 400 !important;
+                                                    font-size: 40px !important;
+                                                    line-height: 1.2 !important;
+                                                    color: var(--mhq-text) !important;
+                                                }
+
+                                                .mhq-container .mhq-question-text,
+                                                .mhq-container .mhq-result-title {
+                                                    font-family: Barlow, sans-serif !important;
+                                                    font-weight: 600 !important;
+                                                    font-size: 24px !important;
+                                                    line-height: 1.25 !important;
+                                                    color: var(--mhq-text) !important;
+                                                }
+
+                                                .mhq-container .mhq-subtitle,
+                                                .mhq-container .mhq-form-lead p,
+                                                .mhq-container .mhq-result-description {
+                                                    font-size: 16px !important;
+                                                    line-height: 1.6 !important;
+                                                    color: var(--mhq-muted) !important;
+                                                }
+
+                                                .mhq-container .mhq-option {
+                                                    font-size: 16px !important;
+                                                    color: var(--mhq-text);
+                                                }
+
+                                                .mhq-container .mhq-option.mhq-selected {
+                                                    color: #fff;
+                                                }
+
+                                                .mhq-container .mhq-result-points li {
+                                                    font-size: 16px !important;
+                                                    line-height: 1.6 !important;
+                                                    color: var(--mhq-text) !important;
+                                                }
+
+                                                .mhq-container .mhq-form-label {
+                                                    font-family: Barlow, sans-serif !important;
+                                                    font-weight: 600;
+                                                    font-size: 15px;
+                                                    color: var(--mhq-text);
+                                                }
+
+                                                .mhq-container .mhq-consent,
+                                                .mhq-container .mhq-consent span {
+                                                    font-family: Arial, sans-serif !important;
+                                                    font-weight: 400 !important;
+                                                    font-size: 13px !important;
+                                                    color: var(--mhq-muted);
+                                                }
+
+                                                .mhq-container .mhq-trust span,
+                                                .mhq-container .mhq-progress-text,
+                                                .mhq-container .mhq-privacy,
+                                                .mhq-container .mhq-crisis,
+                                                .mhq-container .mhq-disclaimer {
+                                                    font-size: 14px !important;
+                                                    color: var(--mhq-muted) !important;
+                                                }
+
+                                                .mhq-container .mhq-crisis a {
+                                                    font-size: inherit !important;
+                                                    color: var(--mhq-primary) !important;
+                                                    font-weight: 700;
+                                                }
+
+                                                .mhq-container .mhq-eyebrow {
+                                                    font-family: Barlow, sans-serif !important;
+                                                    color: var(--mhq-accent);
+                                                    background: #fff1e6;
+                                                }
+
+                                                .mhq-container .mhq-nav-btn,
+                                                .mhq-container .mhq-submit-btn,
+                                                .mhq-container .mhq-cta {
+                                                    font-family: Barlow, sans-serif !important;
+                                                    font-weight: 700 !important;
+                                                    font-size: 17px !important;
+                                                    letter-spacing: 0.5px;
+                                                    border-radius: 50px !important;
+                                                }
+
+                                                .mhq-container .mhq-nav-next,
+                                                .mhq-container .mhq-submit-btn,
+                                                .mhq-container .mhq-cta-primary {
+                                                    background: var(--mhq-accent);
+                                                    border-color: var(--mhq-accent);
+                                                    color: #fff !important;
+                                                    box-shadow: 0 8px 18px rgba(255, 122, 21, 0.3);
+                                                }
+
+                                                .mhq-container .mhq-nav-next:hover:not(:disabled),
+                                                .mhq-container .mhq-submit-btn:hover,
+                                                .mhq-container .mhq-cta-primary:hover {
+                                                    background: var(--mhq-accent-dark);
+                                                    border-color: var(--mhq-accent-dark);
+                                                }
+
+                                                .mhq-container .mhq-nav-btn:disabled {
+                                                    box-shadow: none;
+                                                }
+
+                                                .mhq-container .mhq-cta-secondary {
+                                                    color: var(--mhq-primary) !important;
+                                                    border-color: var(--mhq-primary);
+                                                }
+
+                                                .mhq-container .mhq-progress-fill {
+                                                    background: linear-gradient(90deg, var(--mhq-primary), var(--mhq-accent));
+                                                }
+
+                                                .mhq-container .mhq-result-badge {
+                                                    font-family: Barlow, sans-serif !important;
+                                                    background: var(--mhq-accent);
+                                                }
+
+                                                .mhq-container .mhq-result-badge.mhq-badge-possible {
+                                                    background: var(--mhq-primary);
+                                                }
+
+                                                .mhq-container .mhq-result-points li::before {
+                                                    color: var(--mhq-accent) !important;
+                                                }
+
+                                                .mhq-container .mhq-trust span::before {
+                                                    color: var(--mhq-accent);
+                                                }
+
+                                                @media (max-width: 768px) {
+                                                    .mhq-container .mhq-title {
+                                                        font-size: 30px !important;
                                                     }
 
-                                                    .mhq-navigation {
-                                                        flex-direction: column;
-                                                        gap: var(--mhq-spacing-sm);
+                                                    .mhq-container .mhq-question-text,
+                                                    .mhq-container .mhq-result-title {
+                                                        font-size: 20px !important;
+                                                    }
+
+                                                    .mhq-container .mhq-nav-btn {
+                                                        font-size: 16px !important;
+                                                        padding: 12px 14px;
                                                     }
                                                 }
                                             </style>
-                                            <div class="mhq-container">
+                                            <div class="mhq-container" id="mhq-quiz">
                                                 <!-- Header -->
-                                                <div class="mhq-header">
-                                                    <h1 class="mhq-title">Mental Health Assessment</h1>
-                                                    <p class="mhq-subtitle">Take a moment to check in with yourself.
-                                                        This brief assessment can help you
-                                                        understand if professional support might be beneficial.</p>
+                                                <div class="mhq-header" id="mhq-header">
+                                                    <span class="mhq-eyebrow">Free 1-minute quiz</span>
+                                                    <h1 class="mhq-title">Am I a Candidate for TMS Therapy?</h1>
+                                                    <p class="mhq-subtitle">Still struggling with depression after
+                                                        trying medication? TMS (Transcranial Magnetic Stimulation) is an
+                                                        FDA-cleared, non-drug treatment. Answer 7 quick questions to see
+                                                        if it may be right for you.</p>
+                                                    <div class="mhq-trust">
+                                                        <span>FDA-cleared</span>
+                                                        <span>No medication side effects</span>
+                                                        <span>Covered by most insurance plans</span>
+                                                    </div>
                                                 </div>
                                                 <!-- Progress Bar -->
-                                                <div class="mhq-progress-container">
+                                                <div class="mhq-progress-container" id="mhq-progress">
                                                     <div class="mhq-progress-bar">
                                                         <div class="mhq-progress-fill" id="mhq-progress-fill"></div>
                                                     </div>
-                                                    <div class="mhq-progress-text" id="mhq-progress-text">Question 1 of
-                                                        6</div>
-                                                </div>
-                                                <!-- Quiz Questions -->
-                                                <div id="mhq-quiz-container">
-                                                    <!-- Question 1 -->
-                                                    <div class="mhq-question-section mhq-active" data-question="0">
-                                                        <div class="mhq-question-card">
-                                                            <h3 class="mhq-question-text">Have you been diagnosed with
-                                                                depression?</h3>
-                                                            <div class="mhq-options-container">
-                                                                <div class="mhq-option" data-value="yes">Yes</div>
-                                                                <div class="mhq-option" data-value="no">No</div>
-                                                                <div class="mhq-option" data-value="unsure">I'm unsure
-                                                                </div>
-                                                            </div>
-                                                        </div>
-                                                        <div class="mhq-navigation">
-                                                            <button class="mhq-btn mhq-btn-secondary" disabled=""
-                                                                id="mhq-prev-btn">Previous</button>
-                                                            <button class="mhq-btn mhq-btn-primary" disabled=""
-                                                                id="mhq-next-btn">Next</button>
-                                                        </div>
-                                                    </div>
-                                                    <!-- Question 2 -->
-                                                    <div class="mhq-question-section" data-question="1">
-                                                        <div class="mhq-question-card">
-                                                            <h3 class="mhq-question-text">Have you seen a therapist for
-                                                                your symptoms of depression?</h3>
-                                                            <div class="mhq-options-container">
-                                                                <div class="mhq-option" data-value="yes-current">Yes, I
-                                                                    am seeing someone</div>
-                                                                <div class="mhq-option" data-value="yes-past">Yes, but
-                                                                    not recently</div>
-                                                                <div class="mhq-option" data-value="no">No</div>
-                                                            </div>
-                                                        </div>
-                                                        <div class="mhq-navigation">
-                                                            <button class="mhq-btn mhq-btn-secondary"
-                                                                id="mhq-prev-btn">Previous</button>
-                                                            <button class="mhq-btn mhq-btn-primary" disabled=""
-                                                                id="mhq-next-btn">Next</button>
-                                                        </div>
-                                                    </div>
-                                                    <!-- Question 3 -->
-                                                    <div class="mhq-question-section" data-question="2">
-                                                        <div class="mhq-question-card">
-                                                            <h3 class="mhq-question-text">Have you taken medication for
-                                                                your symptoms of depression?</h3>
-                                                            <div class="mhq-options-container">
-                                                                <div class="mhq-option" data-value="yes-current">Yes, I
-                                                                    am taking something</div>
-                                                                <div class="mhq-option" data-value="yes-past">I have
-                                                                    done so in the past</div>
-                                                                <div class="mhq-option" data-value="no">No</div>
-                                                            </div>
-                                                        </div>
-                                                        <div class="mhq-navigation">
-                                                            <button class="mhq-btn mhq-btn-secondary"
-                                                                id="mhq-prev-btn">Previous</button>
-                                                            <button class="mhq-btn mhq-btn-primary" disabled=""
-                                                                id="mhq-next-btn">Next</button>
-                                                        </div>
-                                                    </div>
-                                                    <!-- Question 4 -->
-                                                    <div class="mhq-question-section" data-question="3">
-                                                        <div class="mhq-question-card">
-                                                            <h3 class="mhq-question-text">Are you still depressed
-                                                                despite your medication and/or therapy?</h3>
-                                                            <div class="mhq-options-container">
-                                                                <div class="mhq-option" data-value="yes">Yes</div>
-                                                                <div class="mhq-option" data-value="no">No</div>
-                                                                <div class="mhq-option" data-value="sometimes">Sometimes
-                                                                </div>
-                                                            </div>
-                                                        </div>
-                                                        <div class="mhq-navigation">
-                                                            <button class="mhq-btn mhq-btn-secondary"
-                                                                id="mhq-prev-btn">Previous</button>
-                                                            <button class="mhq-btn mhq-btn-primary" disabled=""
-                                                                id="mhq-next-btn">Next</button>
-                                                        </div>
-                                                    </div>
-                                                    <!-- Question 5 -->
-                                                    <div class="mhq-question-section" data-question="4">
-                                                        <div class="mhq-question-card">
-                                                            <h3 class="mhq-question-text">Have you experienced negative
-                                                                side effects from medication?</h3>
-                                                            <div class="mhq-options-container">
-                                                                <div class="mhq-option" data-value="yes-significant">
-                                                                    Yes, significantly</div>
-                                                                <div class="mhq-option" data-value="occasionally">
-                                                                    Occasionally</div>
-                                                                <div class="mhq-option" data-value="no">No</div>
-                                                            </div>
-                                                        </div>
-                                                        <div class="mhq-navigation">
-                                                            <button class="mhq-btn mhq-btn-secondary"
-                                                                id="mhq-prev-btn">Previous</button>
-                                                            <button class="mhq-btn mhq-btn-primary" disabled=""
-                                                                id="mhq-next-btn">Next</button>
-                                                        </div>
-                                                    </div>
-                                                    <!-- Question 6 -->
-                                                    <div class="mhq-question-section" data-question="5">
-                                                        <div class="mhq-question-card">
-                                                            <h3 class="mhq-question-text">Are depression symptoms having
-                                                                an effect on your ability to earn a
-                                                                living, enjoy leisure activities, or spend time with
-                                                                family and friends?</h3>
-                                                            <div class="mhq-options-container">
-                                                                <div class="mhq-option" data-value="yes">Yes</div>
-                                                                <div class="mhq-option" data-value="some-days">Some days
-                                                                </div>
-                                                                <div class="mhq-option" data-value="occasionally">
-                                                                    Occasionally</div>
-                                                            </div>
-                                                        </div>
-                                                        <div class="mhq-navigation">
-                                                            <button class="mhq-btn mhq-btn-secondary"
-                                                                id="mhq-prev-btn">Previous</button>
-                                                            <button class="mhq-btn mhq-btn-primary" disabled=""
-                                                                id="mhq-finish-btn">View Results</button>
-                                                        </div>
+                                                    <div class="mhq-progress-text" id="mhq-progress-text">Question 1 of 7
                                                     </div>
                                                 </div>
-                                                <!-- Results Section -->
-                                                <div class="mhq-results-section" id="mhq-results-section">
-                                                    <div class="mhq-result-card" id="mhq-result-card">
-                                                        <!-- Results will be populated by JavaScript -->
+
+                                                <!-- Quiz Questions (rendered from MHQ.questions) -->
+                                                <div id="mhq-quiz-container"></div>
+
+                                                <!-- Contact step: shown before the result -->
+                                                <div class="mhq-step" id="mhq-form-step">
+                                                    <div class="mhq-form-lead">
+                                                        <h3 class="mhq-question-text">Your results are ready</h3>
+                                                        <p>Where should we send them? A TMS care coordinator can also
+                                                            check your insurance coverage for free.</p>
                                                     </div>
-                                                    <!-- Contact Form -->
-                                                    <div class="mhq-form-section">
-                                                        <h3 class="mhq-form-title">Get Connected</h3>
-                                                        <p class="mhq-form-subtitle">Please share your details so we can
-                                                            provide you with appropriate resources
-                                                            and support.</p>
-                                                        <form accept-charset="UTF-8"
-                                                            action="https://app.formester.com/forms/gUVOExiup/submissions"
-                                                            autocomplete="new-password" id="mhq-contact-form"
-                                                            method="POST">
-                                                            <!-- Hidden fields for quiz results -->
-                                                            <input id="mhq-quiz-result-input" name="quiz_result"
-                                                                type="hidden" />
-                                                            <input id="mhq-quiz-answers-input" name="quiz_answers_json"
-                                                                type="hidden" />
-                                                            <!-- Individual question answers -->
-                                                            <input id="mhq-question-1-answer" name="question_1_answer"
-                                                                type="hidden" />
-                                                            <input id="mhq-question-2-answer" name="question_2_answer"
-                                                                type="hidden" />
-                                                            <input id="mhq-question-3-answer" name="question_3_answer"
-                                                                type="hidden" />
-                                                            <input id="mhq-question-4-answer" name="question_4_answer"
-                                                                type="hidden" />
-                                                            <input id="mhq-question-5-answer" name="question_5_answer"
-                                                                type="hidden" />
-                                                            <input id="mhq-question-6-answer" name="question_6_answer"
-                                                                type="hidden" />
-                                                            <!-- Summary counts -->
-                                                            <input id="mhq-positive-count" name="positive_count"
-                                                                type="hidden" />
-                                                            <input id="mhq-negative-count" name="negative_count"
-                                                                type="hidden" />
-                                                            <input id="mhq-neutral-count" name="neutral_count"
-                                                                type="hidden" />
-                                                            <div class="mhq-form-group">
-                                                                <label class="mhq-form-label" for="mhq-name">Full Name
-                                                                    *</label>
-                                                                <input class="mhq-form-input" id="mhq-name" name="name"
-                                                                    required="" type="text" />
-                                                            </div>
-                                                            <div class="mhq-form-group">
-                                                                <label class="mhq-form-label" for="mhq-email">Email
-                                                                    Address *</label>
-                                                                <input class="mhq-form-input" id="mhq-email"
-                                                                    name="email" required="" type="email" />
-                                                            </div>
-                                                            <div class="mhq-form-group">
-                                                                <label class="mhq-form-label" for="mhq-phone">Phone
-                                                                    Number</label>
-                                                                <input class="mhq-form-input" id="mhq-phone"
-                                                                    name="phone" type="tel" />
-                                                            </div>
-                                                            <div class="mhq-form-group">
-                                                                <label class="mhq-form-label"
-                                                                    for="mhq-condition">Additional Information
-                                                                    (Optional)</label>
-                                                                <textarea class="mhq-form-input mhq-form-textarea"
-                                                                    id="mhq-condition" name="condition"
-                                                                    placeholder="Please share any additional information about your current situation or specific concerns..."></textarea>
-                                                            </div>
-                                                            <div class="mhq-form-group">
-                                                                <label class="mhq-form-label">
-                                                                    <input class="mhq-form-input" id="mhq-consent"
-                                                                        name="consent" required="" type="checkbox" />
-                                                                    I consent to be contacted. My information will be
-                                                                    used only for clinic communication.
-                                                                </label>
-                                                            </div>
-                                                            <button class="mhq-submit-btn" type="submit">Submit
-                                                                Assessment</button>
-                                                        </form>
+                                                    <form accept-charset="UTF-8"
+                                                        action="https://app.formester.com/forms/gUVOExiup/submissions"
+                                                        autocomplete="on" id="mhq-contact-form" method="POST" novalidate>
+                                                        <input id="mhq-quiz-result-input" name="quiz_result" type="hidden" />
+                                                        <input id="mhq-quiz-score-input" name="quiz_score" type="hidden" />
+                                                        <input id="mhq-quiz-answers-input" name="quiz_answers_json" type="hidden" />
+                                                        <input id="mhq-question-1-answer" name="question_1_answer" type="hidden" />
+                                                        <input id="mhq-question-2-answer" name="question_2_answer" type="hidden" />
+                                                        <input id="mhq-question-3-answer" name="question_3_answer" type="hidden" />
+                                                        <input id="mhq-question-4-answer" name="question_4_answer" type="hidden" />
+                                                        <input id="mhq-question-5-answer" name="question_5_answer" type="hidden" />
+                                                        <input id="mhq-question-6-answer" name="question_6_answer" type="hidden" />
+                                                        <input id="mhq-question-7-answer" name="question_7_answer" type="hidden" />
+                                                        <input id="mhq-source-input" name="source_page" type="hidden" />
+                                                        <div class="mhq-form-group">
+                                                            <label class="mhq-form-label" for="mhq-name">First name</label>
+                                                            <input autocomplete="given-name" class="mhq-form-input"
+                                                                id="mhq-name" name="name" required type="text" />
+                                                        </div>
+                                                        <div class="mhq-form-group">
+                                                            <label class="mhq-form-label" for="mhq-phone">Mobile phone</label>
+                                                            <input autocomplete="tel" class="mhq-form-input" id="mhq-phone"
+                                                                inputmode="tel" name="phone" placeholder="(610) 555-0123"
+                                                                required type="tel" />
+                                                        </div>
+                                                        <div class="mhq-form-group">
+                                                            <label class="mhq-form-label" for="mhq-email">Email</label>
+                                                            <input autocomplete="email" class="mhq-form-input" id="mhq-email"
+                                                                inputmode="email" name="email" required type="email" />
+                                                        </div>
+                                                        <div class="mhq-form-group">
+                                                            <label class="mhq-form-label mhq-consent">
+                                                                <input id="mhq-consent" name="consent" required
+                                                                    type="checkbox" value="yes" />
+                                                                <span>I agree to be contacted by Options Psychiatry by
+                                                                    phone, text or email about my results. My information
+                                                                    is kept private and used only for clinic
+                                                                    communication.</span>
+                                                            </label>
+                                                        </div>
+                                                        <button class="mhq-submit-btn" type="submit">See My Results</button>
+                                                        <p class="mhq-error mhq-hidden" id="mhq-form-error"></p>
+                                                        <p class="mhq-privacy">&#128274; Private and secure. We never share
+                                                            your information.</p>
+                                                    </form>
+                                                    <div class="mhq-navigation mhq-form-nav">
+                                                        <button class="mhq-nav-btn mhq-nav-prev" data-mhq-prev=""
+                                                            type="button">&larr; Previous</button>
                                                     </div>
                                                 </div>
+
+                                                <!-- Results -->
+                                                <div class="mhq-step" id="mhq-results-section">
+                                                    <div class="mhq-result-card" id="mhq-result-card"></div>
+                                                    <a class="mhq-cta mhq-cta-primary" href="tel:6107416567"
+                                                        id="mhq-call-cta">&#128222; Call Now: (610) 741-6567</a>
+                                                    <a class="mhq-cta mhq-cta-secondary" href="contact"
+                                                        id="mhq-book-cta">Request a Free Consultation</a>
+                                                    <p class="mhq-crisis">If you are in crisis or thinking about
+                                                        harming yourself, call or text <a href="tel:988">988</a>
+                                                        (Suicide &amp; Crisis Lifeline) or call 911.</p>
+                                                </div>
+
+                                                <p class="mhq-disclaimer">This quiz is not a diagnosis. A licensed
+                                                    provider at Options Psychiatry will confirm whether TMS is right for
+                                                    you.</p>
                                             </div>
                                             <code class="tve_js_placeholder"><script>
-                                                // Mental Health Quiz JavaScript
+                                                // TMS Candidate Quiz
                                                 (function () {
                                                     'use strict';
 
-                                                    const MHQ = {
-                                                        currentQuestion: 0,
-                                                        totalQuestions: 6,
-                                                        answers: [],
+                                                    var CONVERSIONS = [
+                                                        'AW-16883360986/kOsaCIuwsqAaENrJzvI-',
+                                                        'AW-16883360986/uzzhCOnSnZ0bENrJzvI-'
+                                                    ];
 
-                                                        elements: {
-                                                            progressFill: document.getElementById('mhq-progress-fill'),
-                                                            progressText: document.getElementById('mhq-progress-text'),
-                                                            quizContainer: document.getElementById('mhq-quiz-container'),
-                                                            resultsSection: document.getElementById('mhq-results-section'),
-                                                            resultCard: document.getElementById('mhq-result-card'),
-                                                            contactForm: document.getElementById('mhq-contact-form'),
-                                                            quizResultInput: document.getElementById('mhq-quiz-result-input'),
-                                                            quizAnswersInput: document.getElementById('mhq-quiz-answers-input')
-                                                        },
+                                                    var MHQ = {
+                                                        questions: [
+                                                            {
+                                                                id: 'diagnosis',
+                                                                text: 'Have you been diagnosed with depression?',
+                                                                options: [
+                                                                    ['yes', 'Yes'],
+                                                                    ['no', 'No'],
+                                                                    ['unsure', 'I\u2019m unsure']
+                                                                ]
+                                                            },
+                                                            {
+                                                                id: 'therapy',
+                                                                text: 'Have you seen a therapist for your symptoms of depression?',
+                                                                options: [
+                                                                    ['yes-current', 'Yes, I am seeing someone'],
+                                                                    ['yes-past', 'Yes, but not recently'],
+                                                                    ['no', 'No']
+                                                                ]
+                                                            },
+                                                            {
+                                                                id: 'medication',
+                                                                text: 'Have you taken medication for your symptoms of depression?',
+                                                                options: [
+                                                                    ['2-plus', 'Yes, 2 or more different medications'],
+                                                                    ['1', 'Yes, 1 medication'],
+                                                                    ['no', 'No']
+                                                                ]
+                                                            },
+                                                            {
+                                                                id: 'still_depressed',
+                                                                text: 'Are you still depressed despite your medication and/or therapy?',
+                                                                skipIf: function (a) { return a.therapy === 'no' && a.medication === 'no'; },
+                                                                options: [
+                                                                    ['yes', 'Yes'],
+                                                                    ['sometimes', 'Sometimes'],
+                                                                    ['no', 'No']
+                                                                ]
+                                                            },
+                                                            {
+                                                                id: 'side_effects',
+                                                                text: 'Have you experienced negative side effects from medication?',
+                                                                skipIf: function (a) { return a.medication === 'no'; },
+                                                                options: [
+                                                                    ['yes-significant', 'Yes, significantly'],
+                                                                    ['occasionally', 'Occasionally'],
+                                                                    ['no', 'No']
+                                                                ]
+                                                            },
+                                                            {
+                                                                id: 'impact',
+                                                                text: 'Are depression symptoms having an effect on your ability to earn a living, enjoy leisure activities, or spend time with family and friends?',
+                                                                options: [
+                                                                    ['yes', 'Yes'],
+                                                                    ['some-days', 'Some days'],
+                                                                    ['occasionally', 'Occasionally'],
+                                                                    ['no', 'No']
+                                                                ]
+                                                            },
+                                                            {
+                                                                id: 'insurance',
+                                                                text: 'What type of insurance do you have?',
+                                                                options: [
+                                                                    ['medicare', 'Medicare'],
+                                                                    ['private', 'Private insurance (Aetna, BCBS, Cigna, UnitedHealthcare, etc.)'],
+                                                                    ['medicaid', 'Medicaid'],
+                                                                    ['tricare', 'TRICARE'],
+                                                                    ['none', 'No insurance / self-pay'],
+                                                                    ['not-sure', 'I\u2019m not sure']
+                                                                ]
+                                                            }
+                                                        ],
+
+                                                        answers: {},
+                                                        history: [],
+                                                        current: 0,
+                                                        submitted: false,
+
+                                                        el: function (id) { return document.getElementById(id); },
 
                                                         init: function () {
-                                                            this.bindEvents();
-                                                            this.updateProgress();
+                                                            this.render();
+                                                            this.bind();
+                                                            this.showQuestion(0);
                                                         },
 
-                                                        bindEvents: function () {
-                                                            // Option selection
-                                                            document.addEventListener('click', (e) => {
-                                                                if (e.target.classList.contains('mhq-option')) {
-                                                                    this.selectOption(e.target);
-                                                                }
+                                                        render: function () {
+                                                            var container = this.el('mhq-quiz-container');
+                                                            var html = '';
+                                                            this.questions.forEach(function (q, i) {
+                                                                html += '<div class="mhq-step" data-question="' + i + '">' +
+                                                                    '<h3 class="mhq-question-text">' + q.text + '</h3>' +
+                                                                    '<div class="mhq-options-container">';
+                                                                q.options.forEach(function (o) {
+                                                                    html += '<button type="button" class="mhq-option" data-value="' + o[0] + '">' + o[1] + '</button>';
+                                                                });
+                                                                html += '</div>' +
+                                                                    '<div class="mhq-navigation">' +
+                                                                    '<button type="button" class="mhq-nav-btn mhq-nav-prev" data-mhq-prev' + (i === 0 ? ' disabled' : '') + '>&larr; Previous</button>' +
+                                                                    '<button type="button" class="mhq-nav-btn mhq-nav-next" data-mhq-next disabled>Next &rarr;</button>' +
+                                                                    '</div>' +
+                                                                    '</div>';
                                                             });
+                                                            container.innerHTML = html;
+                                                        },
 
-                                                            // Navigation buttons
-                                                            document.addEventListener('click', (e) => {
-                                                                if (e.target.id === 'mhq-next-btn') {
-                                                                    this.nextQuestion();
-                                                                } else if (e.target.id === 'mhq-prev-btn') {
-                                                                    this.prevQuestion();
-                                                                } else if (e.target.id === 'mhq-finish-btn') {
-                                                                    this.showResults();
-                                                                }
+                                                        bind: function () {
+                                                            var self = this;
+                                                            var root = this.el('mhq-quiz');
+                                                            root.addEventListener('click', function (e) {
+                                                                var opt = e.target.closest('.mhq-option');
+                                                                if (opt) { self.choose(opt); return; }
+                                                                var nextBtn = e.target.closest('[data-mhq-next]');
+                                                                if (nextBtn) { if (!nextBtn.disabled) self.next(); return; }
+                                                                var prevBtn = e.target.closest('[data-mhq-prev]');
+                                                                if (prevBtn && !prevBtn.disabled) { self.back(); }
                                                             });
-
-                                                            // Form submission
-                                                            this.elements.contactForm.addEventListener('submit', (e) => {
-                                                                this.handleFormSubmit(e);
+                                                            this.el('mhq-contact-form').addEventListener('submit', function (e) {
+                                                                self.submit(e);
+                                                            });
+                                                            this.el('mhq-call-cta').addEventListener('click', function () {
+                                                                self.track('tms_quiz_call_click');
                                                             });
                                                         },
 
-                                                        selectOption: function (selectedOption) {
-                                                            const questionSection = selectedOption.closest('.mhq-question-section');
-                                                            const options = questionSection.querySelectorAll('.mhq-option');
-                                                            const nextBtn = questionSection.querySelector('#mhq-next-btn, #mhq-finish-btn');
-
-                                                            // Remove previous selection
-                                                            options.forEach(option => option.classList.remove('mhq-selected'));
-
-                                                            // Add selection to clicked option
-                                                            selectedOption.classList.add('mhq-selected');
-
-                                                            // Store answer
-                                                            this.answers[this.currentQuestion] = selectedOption.dataset.value;
-
-                                                            // Enable next button
-                                                            nextBtn.disabled = false;
+                                                        visibleCount: function () {
+                                                            var a = this.answers;
+                                                            return this.questions.filter(function (q) {
+                                                                return !(q.skipIf && q.skipIf(a));
+                                                            }).length;
                                                         },
 
-                                                        nextQuestion: function () {
-                                                            if (this.currentQuestion < this.totalQuestions - 1) {
-                                                                this.hideCurrentQuestion();
-                                                                this.currentQuestion++;
-                                                                this.showCurrentQuestion();
-                                                                this.updateProgress();
+                                                        hideAll: function () {
+                                                            var steps = this.el('mhq-quiz').querySelectorAll('.mhq-step');
+                                                            for (var i = 0; i < steps.length; i++) steps[i].classList.remove('mhq-active');
+                                                        },
+
+                                                        showQuestion: function (i) {
+                                                            this.current = i;
+                                                            this.hideAll();
+                                                            var step = this.el('mhq-quiz-container').querySelector('[data-question="' + i + '"]');
+                                                            step.classList.add('mhq-active');
+                                                            var saved = this.answers[this.questions[i].id];
+                                                            var opts = step.querySelectorAll('.mhq-option');
+                                                            for (var k = 0; k < opts.length; k++) {
+                                                                opts[k].classList.toggle('mhq-selected', opts[k].getAttribute('data-value') === saved);
                                                             }
+                                                            step.querySelector('[data-mhq-next]').disabled = !saved;
+                                                            step.querySelector('[data-mhq-prev]').disabled = this.history.length === 0;
+                                                            var n = this.history.length + 1;
+                                                            var total = this.visibleCount();
+                                                            this.el('mhq-progress-fill').style.width = ((n - 1) / total * 100) + '%';
+                                                            this.el('mhq-progress-text').textContent = 'Question ' + n + ' of ' + total;
                                                         },
 
-                                                        prevQuestion: function () {
-                                                            if (this.currentQuestion > 0) {
-                                                                this.hideCurrentQuestion();
-                                                                this.currentQuestion--;
-                                                                this.showCurrentQuestion();
-                                                                this.updateProgress();
+                                                        choose: function (opt) {
+                                                            var q = this.questions[this.current];
+                                                            var siblings = opt.parentNode.querySelectorAll('.mhq-option');
+                                                            for (var k = 0; k < siblings.length; k++) siblings[k].classList.remove('mhq-selected');
+                                                            opt.classList.add('mhq-selected');
+                                                            this.answers[q.id] = opt.getAttribute('data-value');
+                                                            if (!this.started) { this.started = true; this.track('tms_quiz_start'); }
+
+                                                            // Enable Next once an answer is picked
+                                                            opt.closest('.mhq-step').querySelector('[data-mhq-next]').disabled = false;
+                                                        },
+
+                                                        next: function () {
+                                                            this.history.push(this.current);
+                                                            var i = this.current + 1;
+                                                            while (i < this.questions.length && this.questions[i].skipIf && this.questions[i].skipIf(this.answers)) {
+                                                                delete this.answers[this.questions[i].id];
+                                                                i++;
                                                             }
-                                                        },
-
-                                                        hideCurrentQuestion: function () {
-                                                            const current = document.querySelector('.mhq-question-section.mhq-active');
-                                                            if (current) {
-                                                                current.classList.remove('mhq-active');
-                                                            }
-                                                        },
-
-                                                        showCurrentQuestion: function () {
-                                                            const next = document.querySelector(`[data-question="${this.currentQuestion}"]`);
-                                                            if (next) {
-                                                                next.classList.add('mhq-active');
-
-                                                                // Update button states
-                                                                const prevBtn = next.querySelector('#mhq-prev-btn');
-                                                                const nextBtn = next.querySelector('#mhq-next-btn, #mhq-finish-btn');
-
-                                                                prevBtn.disabled = this.currentQuestion === 0;
-                                                                nextBtn.disabled = !this.answers[this.currentQuestion];
-                                                            }
-                                                        },
-
-                                                        updateProgress: function () {
-                                                            const progress = ((this.currentQuestion + 1) / this.totalQuestions) * 100;
-                                                            this.elements.progressFill.style.width = `${progress}%`;
-                                                            this.elements.progressText.textContent = `Question ${this.currentQuestion + 1} of ${this.totalQuestions}`;
-                                                        },
-
-                                                        showResults: function () {
-                                                            this.elements.quizContainer.style.display = 'none';
-                                                            this.elements.resultsSection.classList.add('mhq-active');
-
-                                                            const result = this.calculateResult();
-                                                            this.displayResult(result);
-                                                            this.prepareFormData(result);
-                                                        },
-
-                                                        calculateResult: function () {
-                                                            const counts = { positive: 0, negative: 0, neutral: 0 };
-
-                                                            // Count based on new answer patterns
-                                                            this.answers.forEach((answer, index) => {
-                                                                // Question-specific scoring logic
-                                                                switch (index) {
-                                                                    case 0: // Diagnosed with depression
-                                                                        if (answer === 'yes') counts.positive++;
-                                                                        else if (answer === 'no') counts.negative++;
-                                                                        else counts.neutral++;
-                                                                        break;
-                                                                    case 1: // Seen therapist
-                                                                        if (answer === 'yes-current') counts.negative++;
-                                                                        else if (answer === 'yes-past') counts.neutral++;
-                                                                        else counts.positive++;
-                                                                        break;
-                                                                    case 2: // Medication
-                                                                        if (answer === 'yes-current') counts.negative++;
-                                                                        else if (answer === 'yes-past') counts.neutral++;
-                                                                        else counts.positive++;
-                                                                        break;
-                                                                    case 3: // Still depressed
-                                                                        if (answer === 'yes') counts.positive++;
-                                                                        else if (answer === 'no') counts.negative++;
-                                                                        else counts.neutral++;
-                                                                        break;
-                                                                    case 4: // Side effects
-                                                                        if (answer === 'yes-significant') counts.positive++;
-                                                                        else if (answer === 'occasionally') counts.neutral++;
-                                                                        else counts.negative++;
-                                                                        break;
-                                                                    case 5: // Impact on life
-                                                                        if (answer === 'yes') counts.positive++;
-                                                                        else if (answer === 'some-days') counts.neutral++;
-                                                                        else counts.negative++;
-                                                                        break;
-                                                                }
-                                                            });
-
-                                                            if (counts.positive >= 3) {
-                                                                return {
-                                                                    type: 'consultation-recommended',
-                                                                    icon: '🤗',
-                                                                    title: 'Professional Support Recommended',
-                                                                    description: 'Based on your responses, speaking with a mental health professional could be very beneficial. You\'re not alone, and seeking support is a sign of strength. Professional guidance can help you develop effective coping strategies and improve your overall well-being.',
-                                                                    class: 'mhq-consultation-recommended',
-                                                                    counts: counts
-                                                                };
-                                                            } else if (counts.negative >= 4) {
-                                                                return {
-                                                                    type: 'consultation-not-needed',
-                                                                    icon: '😊',
-                                                                    title: 'You\'re Managing Well',
-                                                                    description: 'Your responses suggest you\'re managing your mental health well overall. Continue with your current self-care practices and maintain your support networks. Remember, it\'s always okay to reach out if things change or if you ever need someone to talk to.',
-                                                                    class: 'mhq-consultation-not-needed',
-                                                                    counts: counts
-                                                                };
+                                                            if (i < this.questions.length) {
+                                                                this.showQuestion(i);
                                                             } else {
+                                                                this.showForm();
+                                                            }
+                                                        },
+
+                                                        back: function () {
+                                                            if (!this.history.length) return;
+                                                            this.showQuestion(this.history.pop());
+                                                        },
+
+                                                        showForm: function () {
+                                                            this.hideAll();
+                                                            this.el('mhq-form-step').classList.add('mhq-active');
+                                                            this.el('mhq-progress-fill').style.width = '100%';
+                                                            this.el('mhq-progress-text').textContent = 'Last step';
+                                                            this.track('tms_quiz_completed');
+                                                            this.el('mhq-quiz').scrollIntoView({ behavior: 'smooth', block: 'start' });
+                                                        },
+
+                                                        calculate: function () {
+                                                            var a = this.answers;
+                                                            var score = 0;
+                                                            score += { 'yes': 1, 'unsure': 0, 'no': 0 }[a.diagnosis] || 0;
+                                                            score += { 'yes-current': 1, 'yes-past': 1, 'no': 0 }[a.therapy] || 0;
+                                                            score += { '2-plus': 3, '1': 1, 'no': 0 }[a.medication] || 0;
+                                                            score += { 'yes': 2, 'sometimes': 1, 'no': 0 }[a.still_depressed] || 0;
+                                                            score += { 'yes-significant': 2, 'occasionally': 1, 'no': 0 }[a.side_effects] || 0;
+                                                            score += { 'yes': 2, 'some-days': 1, 'occasionally': 0, 'no': 0 }[a.impact] || 0;
+
+                                                            // Typical TMS candidate: 2+ medications tried and still depressed, or medication side effects too hard
+                                                            var medsFailed = (a.medication === '2-plus' && (a.still_depressed === 'yes' || a.still_depressed === 'sometimes')) ||
+                                                                (a.medication !== 'no' && a.side_effects === 'yes-significant');
+                                                            // TMS needs a confirmed depression diagnosis, so only "No" rules out the strong result
+                                                            var strong = (medsFailed || score >= 7) && a.diagnosis !== 'no';
+                                                            var evaluationNote = a.diagnosis === 'yes' ? null :
+                                                                'Our providers can do a full evaluation to confirm a diagnosis and recommend the right treatment.';
+
+                                                            var insuranceNote = {
+                                                                'medicare': 'Medicare commonly covers TMS for depression when medications haven’t worked.',
+                                                                'private': 'Most major private insurance plans cover TMS for depression when medications haven’t worked.',
+                                                                'medicaid': 'Coverage under Medicaid varies. Our team can check your plan for you.',
+                                                                'tricare': 'TRICARE may cover TMS. Our team can check your plan for you.',
+                                                                'none': 'We can walk you through self-pay options and costs.',
+                                                                'not-sure': 'Our team can check your insurance coverage for you at no cost.'
+                                                            }[a.insurance] || 'Our team can check your insurance coverage for you at no cost.';
+
+                                                            if (strong) {
                                                                 return {
-                                                                    type: 'consultation-optional',
-                                                                    icon: '💭',
-                                                                    title: 'Consider Professional Guidance',
-                                                                    description: 'Your responses show a mixed picture. While you may be coping with some challenges, professional support could help you develop additional strategies for managing stress and improving your mental well-being. Consider reaching out when you feel ready.',
-                                                                    class: 'mhq-consultation-optional',
-                                                                    counts: counts
+                                                                    type: 'strong-candidate',
+                                                                    score: score,
+                                                                    badge: 'Strong candidate',
+                                                                    badgeClass: '',
+                                                                    title: 'You may be a good candidate for TMS',
+                                                                    description: 'Based on your answers, TMS therapy could be a strong option for you. TMS is an FDA-cleared, non-drug treatment for depression that has not responded to medication.',
+                                                                    points: [
+                                                                        evaluationNote,
+                                                                        insuranceNote,
+                                                                        'Treatment is done in our Reading, PA office. You stay awake and can drive yourself home.',
+                                                                        'A care coordinator will contact you shortly to answer questions and confirm next steps.'
+                                                                    ].filter(Boolean)
                                                                 };
                                                             }
+                                                            return {
+                                                                type: 'possible-candidate',
+                                                                score: score,
+                                                                badge: 'Let’s talk',
+                                                                badgeClass: 'mhq-badge-possible',
+                                                                title: 'You have options, and we can help',
+                                                                description: 'Your answers suggest a conversation with one of our providers would be a helpful next step. Options Psychiatry offers TMS, Spravato, medication management and therapy, so we can find the right fit for you.',
+                                                                points: [
+                                                                    evaluationNote,
+                                                                    insuranceNote,
+                                                                    'A care coordinator will contact you shortly to talk through your options.'
+                                                                ].filter(Boolean)
+                                                            };
                                                         },
 
-                                                        displayResult: function (result) {
-                                                            this.elements.resultCard.innerHTML = `
-                        <div class="mhq-result-icon">${result.icon}</div>
-                        <h3 class="mhq-result-title ${result.class}">${result.title}</h3>
-                        <p class="mhq-result-description">${result.description}</p>
-                    `;
-                                                        },
-
-                                                        prepareFormData: function (result) {
-                                                            // Set overall result
-                                                            this.elements.quizResultInput.value = result.type;
-
-                                                            // Set JSON array of all answers
-                                                            this.elements.quizAnswersInput.value = JSON.stringify(this.answers);
-
-                                                            // Set individual question answers
-                                                            for (let i = 0; i < this.answers.length; i++) {
-                                                                const questionInput = document.getElementById(`mhq-question-${i + 1}-answer`);
-                                                                if (questionInput) {
-                                                                    questionInput.value = this.answers[i] || '';
+                                                        fillHidden: function (result) {
+                                                            var self = this;
+                                                            this.el('mhq-quiz-result-input').value = result.type;
+                                                            this.el('mhq-quiz-score-input').value = result.score;
+                                                            this.el('mhq-quiz-answers-input').value = JSON.stringify(this.answers);
+                                                            this.el('mhq-source-input').value = window.location.href;
+                                                            this.questions.forEach(function (q, i) {
+                                                                var input = self.el('mhq-question-' + (i + 1) + '-answer');
+                                                                var val = self.answers[q.id];
+                                                                var label = '';
+                                                                if (val) {
+                                                                    q.options.forEach(function (o) { if (o[0] === val) label = o[1]; });
+                                                                } else {
+                                                                    label = 'skipped';
                                                                 }
-                                                            }
-
-                                                            // Set answer counts
-                                                            document.getElementById('mhq-positive-count').value = result.counts.positive;
-                                                            document.getElementById('mhq-negative-count').value = result.counts.negative;
-                                                            document.getElementById('mhq-neutral-count').value = result.counts.neutral;
+                                                                if (input) input.value = q.text + ' => ' + label;
+                                                            });
                                                         },
 
-                                                        handleFormSubmit: function (e) {
-                                                            // Form will submit normally to the action URL
-                                                            // You can add additional validation or processing here if needed
+                                                        validate: function (form) {
+                                                            var name = form.querySelector('#mhq-name').value.trim();
+                                                            var phone = form.querySelector('#mhq-phone').value.replace(/\D/g, '');
+                                                            var email = form.querySelector('#mhq-email').value.trim();
+                                                            if (!name) return 'Please enter your first name.';
+                                                            if (phone.length < 10) return 'Please enter a valid 10-digit phone number.';
+                                                            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return 'Please enter a valid email address.';
+                                                            if (!form.querySelector('#mhq-consent').checked) return 'Please check the box to agree to be contacted.';
+                                                            return '';
+                                                        },
 
-                                                            // Optional: Show loading state
-                                                            const submitBtn = e.target.querySelector('.mhq-submit-btn');
-                                                            submitBtn.textContent = 'Submitting...';
-                                                            submitBtn.disabled = true;
+                                                        submit: function (e) {
+                                                            e.preventDefault();
+                                                            if (this.submitted) return;
+                                                            var form = e.target;
+                                                            var errorEl = this.el('mhq-form-error');
+                                                            var error = this.validate(form);
+                                                            if (error) {
+                                                                errorEl.textContent = error;
+                                                                errorEl.classList.remove('mhq-hidden');
+                                                                return;
+                                                            }
+                                                            errorEl.classList.add('mhq-hidden');
 
+                                                            var result = this.calculate();
+                                                            this.fillHidden(result);
+
+                                                            var btn = form.querySelector('.mhq-submit-btn');
+                                                            btn.disabled = true;
+                                                            btn.textContent = 'Getting your results…';
+                                                            this.submitted = true;
+
+                                                            var self = this;
+                                                            var done = function () {
+                                                                self.trackLead(result);
+                                                                self.showResult(result);
+                                                            };
+
+                                                            // Send to Formester in the background so the visitor stays on the page.
+                                                            try {
+                                                                fetch(form.action, {
+                                                                    method: 'POST',
+                                                                    mode: 'no-cors',
+                                                                    body: new FormData(form)
+                                                                }).then(done, done);
+                                                            } catch (err) {
+                                                                done();
+                                                            }
+                                                        },
+
+                                                        showResult: function (r) {
+                                                            var pts = r.points.map(function (p) { return '<li>' + p + '</li>'; }).join('');
+                                                            this.el('mhq-result-card').innerHTML =
+                                                                '<span class="mhq-result-badge ' + r.badgeClass + '">' + r.badge + '</span>' +
+                                                                '<h3 class="mhq-result-title">' + r.title + '</h3>' +
+                                                                '<p class="mhq-result-description">' + r.description + '</p>' +
+                                                                '<ul class="mhq-result-points">' + pts + '</ul>';
+                                                            this.hideAll();
+                                                            this.el('mhq-progress').classList.add('mhq-hidden');
+                                                            this.el('mhq-header').classList.add('mhq-hidden');
+                                                            this.el('mhq-results-section').classList.add('mhq-active');
+                                                            this.el('mhq-quiz').scrollIntoView({ behavior: 'smooth', block: 'start' });
+                                                        },
+
+                                                        track: function (eventName, data) {
+                                                            window.dataLayer = window.dataLayer || [];
+                                                            var payload = { event: eventName };
+                                                            if (data) for (var k in data) payload[k] = data[k];
+                                                            window.dataLayer.push(payload);
+                                                        },
+
+                                                        // Conversions fire only on a real form submission, never on page load.
+                                                        trackLead: function (result) {
+                                                            this.track('tms_quiz_lead', { quiz_result: result.type, quiz_score: result.score });
+                                                            if (typeof window.gtag === 'function') {
+                                                                CONVERSIONS.forEach(function (sendTo) {
+                                                                    window.gtag('event', 'conversion', { send_to: sendTo });
+                                                                });
+                                                            }
+                                                            if (typeof window.fbq === 'function') {
+                                                                window.fbq('track', 'Lead', { content_name: 'TMS Quiz', content_category: result.type });
+                                                            }
                                                         }
                                                     };
 
-                                                    // Initialize the quiz when DOM is loaded
                                                     if (document.readyState === 'loading') {
-                                                        document.addEventListener('DOMContentLoaded', () => MHQ.init());
+                                                        document.addEventListener('DOMContentLoaded', function () { MHQ.init(); });
                                                     } else {
                                                         MHQ.init();
                                                     }
-
-                                                    // Expose MHQ object globally for debugging (optional)
-                                                    window.MHQ = MHQ;
                                                 })();
                                             </script></code>
                                         </div>
@@ -7792,24 +8082,6 @@ or the following one for loading the Bootstrap library from jsDelivr:
                     </div>
                 </div>
                 <div class="main-content-background"></div>
-            </div>
-            <div class="theme-section bottom-section" id="theme-bottom-section">
-                <div class="section-background"></div>
-                <div class="section-content">
-                    <div class="thrv_wrapper thrv_text_element" data-css="tve-u-1705d967199" style="">
-                        <h2 class="" data-css="tve-u-1705d95f22d" style="text-align: center;">Direct Your Visitors to a
-                            Clear Action at the Bottom of the Page</h2>
-                    </div>
-                    <div class="thrv_wrapper thrv-button tve_ea_thrive_animation tve_anim_grow"
-                        data-css="tve-u-16eb7f0b034" style="">
-                        <a class="tcb-button-link tve_evt_manager_listen tve_et_mouseover"
-                            data-tcb-events='__TCB_EVENT_[{"t":"mouseover","config":{"anim":"grow","loop":1},"a":"thrive_animation"}]_TNEVE_BCT__'
-                            href="#" rel="nofollow" style="" target="_blank">
-                            <span class="tcb-button-texts" style=""><span class="tcb-button-text thrv-inline-text"
-                                    data-css="tve-u-1707d9d150c" style="">Clear Call To Action Button</span></span>
-                        </a>
-                    </div>
-                </div>
             </div>
             <footer class="thrv_wrapper thrv_symbol thrv_footer thrv_symbol_68" id="thrive-footer" role="contentinfo">
                 <div class="thrive-shortcode-html thrive-symbol-shortcode" data-symbol-id="68">
@@ -9460,11 +9732,7 @@ or the following one for loading the Bootstrap library from jsDelivr:
             </defs>
         </svg>
     </div>
-    <script>
-        gtag('event', 'conversion', {
-            'send_to': 'AW-16883360986/uzzhCOnSnZ0bENrJzvI-'
-        });
-    </script>
+    <!-- Google Ads conversions now fire only on quiz form submit (see TMS quiz script) -->
     <script type="text/javascript">document.addEventListener('DOMContentLoaded',function(){($ => {
             /**
              * Displays toast message from storage, it is used when the user is redirected after login

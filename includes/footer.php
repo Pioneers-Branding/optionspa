@@ -1,5 +1,6 @@
 <?php /* Shared site footer for optionspa.com.
 Edit THIS file to change the footer on every page. */ ?>
+<?php include __DIR__ . "/tms-quiz-strip.php"; ?>
 <footer id="colophon" role="contentinfo">
     <div class="footer-width-fixer">
         <div class="elementor elementor-4746" data-elementor-id="4746" data-elementor-type="wp-post">
