@@ -95,29 +95,29 @@ var dataLayer = dataLayer || [];
 </script>
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
-<title>Does PTSD Cause Memory Loss? Causes, Symptoms &amp; Recovery</title>
-<meta content="Does PTSD cause memory loss? See how trauma affects the hippocampus, why brain fog and dissociative amnesia happen, and how psychiatric care helps." name="description"/>
+<title>Does PTSD Cause Memory Loss? Symptoms &amp; Causes</title>
+<meta content="Does PTSD cause memory loss? Learn how trauma affects concentration, brain fog, short-term memory, and sleep—plus when to seek a psychiatric evaluation." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/does-ptsd-cause-memory-loss" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
-<meta content="Does PTSD Cause Memory Loss? Causes, Symptoms &amp; Recovery" property="og:title"/>
-<meta content="Does PTSD cause memory loss? See how trauma affects the hippocampus, why brain fog and dissociative amnesia happen, and how psychiatric care helps." property="og:description"/>
+<meta content="Does PTSD Cause Memory Loss? Symptoms &amp; Causes" property="og:title"/>
+<meta content="Does PTSD cause memory loss? Learn how trauma affects concentration, brain fog, short-term memory, and sleep—plus when to seek a psychiatric evaluation." property="og:description"/>
 <meta content="https://www.optionspa.com/does-ptsd-cause-memory-loss" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="Mental Health" property="article:section"/>
-<meta content="2026-09-23T08:00:00-04:00" property="og:updated_time"/>
+<meta content="2026-12-16T10:00:00-05:00" property="og:updated_time"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/09/does-ptsd-cause-memory-loss.webp" property="og:image"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/09/does-ptsd-cause-memory-loss.webp" property="og:image:secure_url"/>
 <meta content="1376" property="og:image:width"/>
 <meta content="768" property="og:image:height"/>
-<meta content="A man sitting thoughtfully in an armchair by a sunlit window, reflecting on memory loss, brain fog, and PTSD recovery" property="og:image:alt"/>
-<meta content="image/jpeg" property="og:image:type"/>
+<meta content="Thoughtful adult sitting in an armchair by a window, illustrating PTSD memory problems, brain fog, and trauma recovery" property="og:image:alt"/>
+<meta content="image/webp" property="og:image:type"/>
 <meta content="2026-09-23T08:00:00-04:00" property="article:published_time"/>
-<meta content="2026-09-23T08:00:00-04:00" property="article:modified_time"/>
+<meta content="2026-12-16T10:00:00-05:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="Does PTSD Cause Memory Loss? Causes, Symptoms &amp; Recovery" name="twitter:title"/>
-<meta content="Does PTSD cause memory loss? See how trauma affects the hippocampus, why brain fog and dissociative amnesia happen, and how psychiatric care helps." name="twitter:description"/>
+<meta content="Does PTSD Cause Memory Loss? Symptoms &amp; Causes" name="twitter:title"/>
+<meta content="Does PTSD cause memory loss? Learn how trauma affects concentration, brain fog, short-term memory, and sleep—plus when to seek a psychiatric evaluation." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/09/does-ptsd-cause-memory-loss.webp" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>
 <meta content="Dr. Cyntrell Crawford" name="twitter:data1"/>
@@ -210,7 +210,7 @@ wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
 <script id="jquery-masonry-js" src="wp-includes/js/jquery/jquery.masonry.min__qef703437.js" type="text/javascript" defer></script>
 <script id="tve_frontend-js-extra" type="text/javascript">
 /* <![CDATA[ */
-var tve_frontend_options = {"ajaxurl":"https://www.optionspa.com/wp-admin/admin-ajax.php","is_editor_page":"","page_events":"","is_single":"1","social_fb_app_id":"","dash_url":"https://www.optionspa.com/wp-content/plugins/thrive-ultimatum/thrive-dashboard","queried_object":{"ID":5522,"post_author":"4"},"query_vars":{"page":"","name":"how-much-does-tms-cost","certificate_u":""},"$_POST":[],"translations":{"Copy":"Copy","empty_username":"ERROR: The username field is empty.","empty_password":"ERROR: The password field is empty.","empty_login":"ERROR: Enter a username or email address.","min_chars":"At least %s characters are needed","no_headings":"No headings found","registration_err":{"required_field":"\u003Cstrong\u003EError\u003C/strong\u003E: This field is required","required_email":"\u003Cstrong\u003EError\u003C/strong\u003E: Please type your email address","invalid_email":"\u003Cstrong\u003EError\u003C/strong\u003E: The email address isn&#8217;t correct","passwordmismatch":"\u003Cstrong\u003EError\u003C/strong\u003E: Password mismatch"}},"routes":{"posts":"https://www.optionspa.com/wp-json/tcb/v1/posts","video_reporting":"https://www.optionspa.com/wp-json/tcb/v1/video-reporting","courses":"https://www.optionspa.com/wp-json/tva/v1/course_list_element","certificate_search":"https://www.optionspa.com/wp-json/tva/v1/certificate/search","assessments":"https://www.optionspa.com/wp-json/tva/v1/user/assessment","testimonials":"https://www.optionspa.com/wp-json/tcb/v1/testimonials"},"nonce":"52d3aee43c","allow_video_src":"","google_client_id":null,"google_api_key":null,"facebook_app_id":null,"lead_generation_custom_tag_apis":["activecampaign","aweber","convertkit","drip","klicktipp","mailchimp","sendlane","zapier"],"post_request_data":[],"user_profile_nonce":"4c5041a2b9","ip":"14.195.188.138","current_user":[],"post_id":"5522","post_title":"Does PTSD Cause Memory Loss? Causes, Symptoms &amp; Recovery","post_url":"https://www.optionspa.com/how-much-does-tms-cost","is_lp":"","conditional_display":{"is_tooltip_dismissed":false}};
+var tve_frontend_options = {"ajaxurl":"https://www.optionspa.com/wp-admin/admin-ajax.php","is_editor_page":"","page_events":"","is_single":"1","social_fb_app_id":"","dash_url":"https://www.optionspa.com/wp-content/plugins/thrive-ultimatum/thrive-dashboard","queried_object":{"ID":5522,"post_author":"4"},"query_vars":{"page":"","name":"does-ptsd-cause-memory-loss","certificate_u":""},"$_POST":[],"translations":{"Copy":"Copy","empty_username":"ERROR: The username field is empty.","empty_password":"ERROR: The password field is empty.","empty_login":"ERROR: Enter a username or email address.","min_chars":"At least %s characters are needed","no_headings":"No headings found","registration_err":{"required_field":"\u003Cstrong\u003EError\u003C/strong\u003E: This field is required","required_email":"\u003Cstrong\u003EError\u003C/strong\u003E: Please type your email address","invalid_email":"\u003Cstrong\u003EError\u003C/strong\u003E: The email address isn&#8217;t correct","passwordmismatch":"\u003Cstrong\u003EError\u003C/strong\u003E: Password mismatch"}},"routes":{"posts":"https://www.optionspa.com/wp-json/tcb/v1/posts","video_reporting":"https://www.optionspa.com/wp-json/tcb/v1/video-reporting","courses":"https://www.optionspa.com/wp-json/tva/v1/course_list_element","certificate_search":"https://www.optionspa.com/wp-json/tva/v1/certificate/search","assessments":"https://www.optionspa.com/wp-json/tva/v1/user/assessment","testimonials":"https://www.optionspa.com/wp-json/tcb/v1/testimonials"},"nonce":"52d3aee43c","allow_video_src":"","google_client_id":null,"google_api_key":null,"facebook_app_id":null,"lead_generation_custom_tag_apis":["activecampaign","aweber","convertkit","drip","klicktipp","mailchimp","sendlane","zapier"],"post_request_data":[],"user_profile_nonce":"4c5041a2b9","ip":"14.195.188.138","current_user":[],"post_id":"5522","post_title":"Does PTSD Cause Memory Loss?","post_url":"https://www.optionspa.com/does-ptsd-cause-memory-loss","is_lp":"","conditional_display":{"is_tooltip_dismissed":false}};
 //# sourceURL=tve_frontend-js-extra
 /* ]]> */
 </script>
@@ -218,7 +218,7 @@ var tve_frontend_options = {"ajaxurl":"https://www.optionspa.com/wp-admin/admin-
 <script id="tve_frontend_post-list-js" src="wp-content/plugins/thrive-ultimatum/tcb/editor/js/dist/modules/post-list.min__q011b470d.js" type="text/javascript" defer></script>
 <script id="theme-frontend-js-extra" type="text/javascript">
 /* <![CDATA[ */
-var thrive_front_localize = {"comments_form":{"error_defaults":{"email":"Email address invalid","url":"Website address invalid","required":"Required field missing"}},"routes":{"posts":"https://www.optionspa.com/wp-json/tcb/v1/posts","frontend":"https://www.optionspa.com/wp-json/ttb/v1/frontend"},"tar_post_url":"?tve=true&action=architect&from_theme=1","is_editor":"","ID":"2972","template_url":"?tve=true&action=architect&from_tar=5522","pagination_url":{"template":"https://www.optionspa.com/how-much-does-tms-cost","base":"https://www.optionspa.com/how-much-does-tms-cost"},"sidebar_visibility":[],"is_singular":"1","is_user_logged_in":""};
+var thrive_front_localize = {"comments_form":{"error_defaults":{"email":"Email address invalid","url":"Website address invalid","required":"Required field missing"}},"routes":{"posts":"https://www.optionspa.com/wp-json/tcb/v1/posts","frontend":"https://www.optionspa.com/wp-json/ttb/v1/frontend"},"tar_post_url":"?tve=true&action=architect&from_theme=1","is_editor":"","ID":"2972","template_url":"?tve=true&action=architect&from_tar=5522","pagination_url":{"template":"https://www.optionspa.com/does-ptsd-cause-memory-loss","base":"https://www.optionspa.com/does-ptsd-cause-memory-loss"},"sidebar_visibility":[],"is_singular":"1","is_user_logged_in":""};
 //# sourceURL=theme-frontend-js-extra
 /* ]]> */
 </script>
@@ -238,19 +238,27 @@ var thrive_front_localize = {"comments_form":{"error_defaults":{"email":"Email a
 "@type": "WebPage",
 "@id": "https://www.optionspa.com/does-ptsd-cause-memory-loss"
 },
-"headline": "Does PTSD Cause Memory Loss? Causes, Symptoms & Recovery",
-"description": "Does PTSD cause memory loss? Learn how psychological trauma alters the hippocampus, triggers dissociative amnesia, and how evidence-based psychiatric treatment restores memory.",
+"headline": "Does PTSD Cause Memory Loss?",
+"description": "Does PTSD cause memory loss? Learn how trauma affects concentration, brain fog, short-term memory, and sleep—plus when to seek a psychiatric evaluation.",
 "mainEntityOfPage": "https://www.optionspa.com/does-ptsd-cause-memory-loss",
 "datePublished": "2026-09-23T08:00:00-04:00",
-"dateModified": "2026-09-23T08:00:00-04:00",
+"dateModified": "2026-12-16T10:00:00-05:00",
 "author": {
 "@type": "Person",
 "name": "Dr. Cyntrell Crawford",
-"jobTitle": "Psychiatrist & Medical Director",
+"honorificSuffix": "MD",
+"jobTitle": "Board-Certified Psychiatrist",
+"url": "https://www.optionspa.com/dr-crawford"
+},
+"reviewedBy": {
+"@type": "Person",
+"name": "Dr. Cyntrell Crawford",
+"honorificSuffix": "MD",
+"jobTitle": "Board-Certified Psychiatrist",
 "url": "https://www.optionspa.com/dr-crawford"
 },
 "publisher": {
-"@type": "MedicalBusiness",
+"@type": "MedicalOrganization",
 "name": "Options Psychiatry",
 "url": "https://www.optionspa.com/",
 "logo": {
@@ -259,33 +267,28 @@ var thrive_front_localize = {"comments_form":{"error_defaults":{"email":"Email a
 },
 "address": {
 "@type": "PostalAddress",
+"streetAddress": "2211 Quarry Drive, Suite E56",
 "addressLocality": "Reading",
 "addressRegion": "PA",
+"postalCode": "19609",
 "addressCountry": "US"
 },
-"telephone": "(610) 741-6567"
+"telephone": "+1-610-741-6567"
 },
 "image": {
 "@type": "ImageObject",
 "url": "https://www.optionspa.com/wp-content/uploads/2026/09/does-ptsd-cause-memory-loss.webp",
-"caption": "A man sitting thoughtfully in an armchair by a sunlit window, reflecting on memory loss, brain fog, and PTSD recovery at Options Psychiatry in Reading, PA"
+"width": 1376,
+"height": 768,
+"caption": "Thoughtful adult sitting in an armchair by a window, illustrating PTSD memory problems, brain fog, and trauma recovery"
 },
 "keywords": [
-"does ptsd cause memory loss",
-"ptsd memory loss symptoms",
-"how trauma affects memory",
-"ptsd short term memory loss",
-"dissociative amnesia ptsd",
-"ptsd brain fog",
-"can ptsd cause permanent memory loss",
-"ptsd memory recovery",
-"ptsd treatment reading pa",
-"why does ptsd affect memory",
-"can ptsd make you forget things",
-"does trauma cause memory problems",
-"is memory loss from ptsd reversible",
-"psychiatrist reading pa",
-"options psychiatry reading pa"
+"Does PTSD cause memory loss",
+"PTSD and memory problems",
+"PTSD brain fog",
+"PTSD and concentration problems",
+"Memory difficulties after trauma",
+"PTSD symptoms and cognitive function"
 ]
 },
 {
@@ -294,58 +297,58 @@ var thrive_front_localize = {"comments_form":{"error_defaults":{"email":"Email a
 "mainEntity": [
 {
 "@type": "Question",
-"name": "Does PTSD cause permanent memory loss?",
+"name": "Can PTSD cause short-term memory loss?",
 "acceptedAnswer": {
 "@type": "Answer",
-"text": "No, PTSD memory loss is not permanent. Chronic trauma alters brain circuits through elevated cortisol and functional prefrontal suppression rather than cellular death. Evidence-based psychotherapy, psychiatric care, and neuromodulation stimulate neuroplasticity, allowing memory systems to recover."
+"text": "Yes. PTSD commonly interferes with short-term and working memory. Persistent hyperarousal, heightened stress hormones, intrusive thoughts, and disrupted sleep reduce the brain's ability to pay close attention and encode new details, leading to everyday lapses such as misplacing items or forgetting recent conversations."
 }
 },
 {
 "@type": "Question",
-"name": "What is dissociative amnesia in PTSD, and can forgotten trauma memories return?",
+"name": "Why does PTSD affect concentration?",
 "acceptedAnswer": {
 "@type": "Answer",
-"text": "Dissociative amnesia is a psychological defense mechanism where the mind blocks overwhelming traumatic details to protect against psychological collapse. Forgotten memories often return gradually as safety is established, and should be processed under professional guidance."
+"text": "Difficulty concentrating is a recognized arousal and reactivity symptom of PTSD. When the brain stays on high alert scanning for potential threats—or repeatedly pulls attention back to intrusive trauma memories—fewer cognitive resources remain available for focusing on work, reading, or multi-step tasks."
 }
 },
 {
 "@type": "Question",
-"name": "Why does PTSD cause short-term memory loss and severe brain fog?",
+"name": "Can PTSD cause brain fog?",
 "acceptedAnswer": {
 "@type": "Answer",
-"text": "PTSD keeps the amygdala in continuous hyperarousal. Because cognitive resources are diverted to scanning for danger, the prefrontal cortex and hippocampus lack the bandwidth needed to encode routine details, leading to forgetfulness and brain fog."
+"text": "Yes. Many people with PTSD describe periods of mental cloudiness, slowed thinking, or cognitive fatigue often called brain fog. Chronic stress signaling, poor sleep from nightmares or insomnia, and co-occurring anxiety or depression all contribute to feeling mentally drained or unfocused."
 }
 },
 {
 "@type": "Question",
-"name": "Can childhood trauma cause memory problems in adulthood?",
+"name": "Can memory improve after PTSD treatment?",
 "acceptedAnswer": {
 "@type": "Answer",
-"text": "Yes. Severe developmental trauma floods the developing brain with toxic cortisol, altering hippocampal architecture and HPA axis regulation. Adults with childhood trauma frequently experience executive dysfunction and working memory deficits."
+"text": "In many cases, yes. PTSD-related memory and concentration difficulties are typically linked to stress regulation, sleep disruption, and attention overload rather than irreversible degeneration. As trauma symptoms, sleep quality, and mood stabilize through psychiatric care and therapy, everyday recall and focus often improve."
 }
 },
 {
 "@type": "Question",
-"name": "How can I tell if my memory loss is caused by PTSD, ADHD, or dementia?",
+"name": "Does PTSD affect long-term memory?",
 "acceptedAnswer": {
 "@type": "Answer",
-"text": "PTSD memory problems fluctuate with emotional stress and trauma triggers. Dementia involves progressive, irreversible cognitive loss, while ADHD is lifelong and present since early childhood. A psychiatric evaluation accurately clarifies the diagnosis."
+"text": "PTSD does not typically erase established long-term knowledge, such as personal skills or general facts. However, it can create gaps in recalling parts of a traumatic event (sometimes involving dissociative amnesia) or make it harder to retrieve specific autobiographical dates when distress and avoidance are high."
 }
 },
 {
 "@type": "Question",
-"name": "Does poor sleep from PTSD make memory loss worse?",
+"name": "What is the difference between ordinary forgetfulness, concentration problems, and dissociation?",
 "acceptedAnswer": {
 "@type": "Answer",
-"text": "Yes. Memory consolidation relies on deep slow-wave and REM sleep. PTSD-induced nightmares and insomnia fragment sleep architecture, preventing memories from transferring into long-term storage and worsening daytime cognitive fatigue."
+"text": "Ordinary forgetfulness involves minor, occasional slips when distracted. PTSD concentration problems happen when hypervigilance or exhaustion blocks new information from registering in the first place. Dissociative symptoms involve a deeper sense of detachment or brief episodes of losing awareness and lost time during overwhelming stress."
 }
 },
 {
 "@type": "Question",
-"name": "What treatments at Options Psychiatry in Reading, PA help reverse PTSD-related cognitive symptoms?",
+"name": "When should someone seek help for memory problems?",
 "acceptedAnswer": {
 "@type": "Answer",
-"text": "Options Psychiatry provides trauma-focused psychotherapies (EMDR, CPT), personalized medication management, and advanced interventional therapies like Transcranial Magnetic Stimulation (TMS) and Spravato to revive neural circuits and restore cognitive clarity."
+"text": "Consider scheduling a psychiatric or medical evaluation if memory lapses, brain fog, nightmares, or difficulty concentrating persist for more than a few weeks, interfere with work or relationships, worsen alongside mood changes, or raise concern about dissociative episodes, head injury, or another underlying medical condition."
 }
 }
 ]
@@ -604,7 +607,15 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 </script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Does PTSD Cause Memory Loss? Causes, Symptoms & Recovery", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.optionspa.com/does-ptsd-cause-memory-loss"}, "datePublished": "2026-09-23T08:00:00-04:00", "dateModified": "2026-09-23T08:00:00-04:00", "author": {"@type": "Person", "name": "Dr. Cyntrell Crawford", "honorificSuffix": "MD", "jobTitle": "Board-Certified Psychiatrist", "url": "https://www.optionspa.com/dr-crawford"}, "reviewedBy": {"@type": "Person", "name": "Dr. Cyntrell Crawford", "honorificSuffix": "MD", "jobTitle": "Board-Certified Psychiatrist", "url": "https://www.optionspa.com/dr-crawford"}, "publisher": {"@type": "MedicalOrganization", "name": "Options Psychiatry", "url": "https://www.optionspa.com/"}, "image": "https://www.optionspa.com/wp-content/uploads/2026/09/does-ptsd-cause-memory-loss.webp"}</script>
+<style id="op-related-posts-fix" type="text/css">
+.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a32"]{background-color:transparent !important;border-radius:8px;overflow:hidden;margin:0 0 12px !important;}
+.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a33"]{display:block !important;margin:0 !important;padding:0 !important;}
+.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a33"] > .tcb-flex-col{width:100% !important;max-width:100% !important;flex:0 0 100% !important;padding:0 !important;}
+.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a33"] > .tcb-flex-col:last-child{display:none !important;}
+.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a33"] > .tcb-flex-col > .tcb-col,.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list .tve-dynamic-link,.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a34"]{display:block !important;width:100% !important;min-height:0 !important;}
+.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list .thrv-content-box [data-css="tve-u-16f8a014a36"]{min-height:170px !important;aspect-ratio:16/10;}
+.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list [data-css="tve-u-16f8a014a35"]{background-size:cover !important;background-position:50% 50% !important;}
+</style>
 </head>
 <body class="wp-singular post-template-default single single-post postid-5522 single-format-standard wp-theme-thrive-theme ehf-header ehf-footer ehf-template-thrive-theme ehf-stylesheet-thrive-theme tve-theme-2972 thrive-layout-20 elementor-default elementor-kit-4716">
 <!-- Google Tag Manager (noscript) -->
@@ -690,12 +701,12 @@ gtag('js', new Date());
 </div>
 </div>
 </div></div></div></div></div></div></div>
-</div><div class="thrv_wrapper thrv_text_element" data-css="tve-u-16ed08ce675" style=""><h1 class="" data-css="tve-u-16f7f4f617e" style=""><span class="thrive-shortcode-content" data-attr-link="0" data-css="tve-u-18017085d9b" data-extra_key="" data-option-inline="1" data-shortcode="tcb_post_title" data-shortcode-name="Post Title">Does PTSD Cause Memory Loss? Causes, Symptoms &amp; Recovery</span></h1></div></div></div><div id="content">
+</div><div class="thrv_wrapper thrv_text_element" data-css="tve-u-16ed08ce675" style=""><h1 class="" data-css="tve-u-16f7f4f617e" style=""><span class="thrive-shortcode-content" data-attr-link="0" data-css="tve-u-18017085d9b" data-extra_key="" data-option-inline="1" data-shortcode="tcb_post_title" data-shortcode-name="Post Title">Does PTSD Cause Memory Loss?</span></h1></div></div></div><div id="content">
 <div class="main-container thrv_wrapper"><div class="theme-section content-section" id="theme-content-section"><div class="section-background"></div><div class="section-content"><grammarly-extension class="dnXmp" data-grammarly-shadow-root="true" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension><grammarly-extension class="dnXmp" data-grammarly-shadow-root="true" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension><grammarly-extension class="dnXmp" data-grammarly-shadow-root="true" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension><grammarly-extension class="dnXmp" data-grammarly-shadow-root="true" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension><div class="tcb-clear" data-css="tve-u-16f89ef6441"><div class="thrv_wrapper thrv_contentbox_shortcode thrv-content-box tve-elem-default-pad tcb-local-vars-root" data-css="tve-u-16f89c2ebc1" style="">
 <div class="tve-content-box-background" data-css="tve-u-16f89c467df" style=""></div>
 <div class="tve-cb" data-css="tve-u-16f89c805e8" style=""></div>
-</div></div><div class="tcb-clear" data-css="tve-u-17130439c0e"><div class="thrv_wrapper thrv_text_element tcb-local-vars-root" data-css="tve-u-171303f9e88" style=""><h2 class="" data-css="tve-u-180216a551b" style="text-align: left;"><span class="thrive-shortcode-content" data-attr-css="" data-attr-link="1" data-attr-rel="0" data-attr-static-link='{"className":"","href":"#","title":"10 Symptoms You May Need Mental Health Treatment","class":""}' data-attr-target="0" data-extra_key="" data-option-inline="1" data-shortcode="tcb_post_title" data-shortcode-name="Post title"><a class="" data-css="" href="#" title="Does PTSD Cause Memory Loss? Causes, Symptoms &amp; Recovery">Does PTSD Cause Memory Loss? Causes, Symptoms &amp; Recovery</a></span></h2></div></div><div class="thrv_wrapper thrv_text_element op-byline"><div class="tcb-plain-text" data-css="tve-u-198acecd92e" style="">Written and medically reviewed by <a href="/dr-crawford">Dr. Cyntrell Crawford, MD</a> · Updated <time datetime="2026-09-23">Sep 23, 2026</time></div></div><figure class="op-lead-image" style="margin: 0 0 24px;"><img src="https://www.optionspa.com/wp-content/uploads/2026/09/does-ptsd-cause-memory-loss.webp" alt="A man sitting thoughtfully in an armchair by a sunlit window, reflecting on memory loss, brain fog, and PTSD recovery" width="1376" height="768" decoding="async" style="display: block; width: 100%; height: auto; border-radius: 8px;"/></figure><section class="tcb-post-content tcb-shortcode thrv_wrapper" data-css="tve-u-16f89c22ba3">
-<div class="kk-star-ratings kksr-auto kksr-align-left kksr-valign-top" data-payload='{"align":"left","id":"5522","slug":"default","valign":"top","ignore":"","reference":"auto","class":"","count":"1","legendonly":"","readonly":"","score":"5","starsonly":"","best":"5","gap":"5","greet":"Rate this post","legend":"5/5 - (1 vote)","size":"24","title":"Does PTSD Cause Memory Loss? Causes, Symptoms &amp; Recovery","width":"142.5","_legend":"{score}/{best} - ({count} {votes})","font_factor":"1.25"}'>
+</div></div><div class="tcb-clear" data-css="tve-u-17130439c0e"><div class="thrv_wrapper thrv_text_element tcb-local-vars-root" data-css="tve-u-171303f9e88" style=""><h2 class="" data-css="tve-u-180216a551b" style="text-align: left;"><span class="thrive-shortcode-content" data-attr-css="" data-attr-link="1" data-attr-rel="0" data-attr-static-link='{"className":"","href":"does-ptsd-cause-memory-loss","title":"Does PTSD Cause Memory Loss?","class":""}' data-attr-target="0" data-extra_key="" data-option-inline="1" data-shortcode="tcb_post_title" data-shortcode-name="Post title"><a class="" data-css="" href="does-ptsd-cause-memory-loss" title="Does PTSD Cause Memory Loss?">Does PTSD Cause Memory Loss?</a></span></h2></div></div><div class="thrv_wrapper thrv_text_element op-byline"><div class="tcb-plain-text" data-css="tve-u-198acecd92e" style="">Written and medically reviewed by <a href="dr-crawford">Dr. Cyntrell Crawford, MD</a> · Updated <time datetime="2026-12-16">Dec 16, 2026</time></div></div><figure class="op-lead-image" style="margin: 0 0 24px;"><img src="https://www.optionspa.com/wp-content/uploads/2026/09/does-ptsd-cause-memory-loss.webp" alt="Thoughtful adult sitting in an armchair by a window, illustrating PTSD memory problems, brain fog, and trauma recovery" width="1376" height="768" decoding="async" style="display: block; width: 100%; height: auto; border-radius: 8px;"/></figure><section class="tcb-post-content tcb-shortcode thrv_wrapper" data-css="tve-u-16f89c22ba3">
+<div class="kk-star-ratings kksr-auto kksr-align-left kksr-valign-top" data-payload='{"align":"left","id":"5522","slug":"default","valign":"top","ignore":"","reference":"auto","class":"","count":"1","legendonly":"","readonly":"","score":"5","starsonly":"","best":"5","gap":"5","greet":"Rate this post","legend":"5/5 - (1 vote)","size":"24","title":"Does PTSD Cause Memory Loss?","width":"142.5","_legend":"{score}/{best} - ({count} {votes})","font_factor":"1.25"}'>
 <div class="kksr-stars">
 <div class="kksr-stars-inactive">
 <div class="kksr-star" data-star="1" style="padding-right: 5px"><div class="kksr-icon" style="width: 24px; height: 24px;"></div></div>
@@ -715,194 +726,171 @@ gtag('js', new Date());
 <div class="kksr-legend" style="font-size: 19.2px;">5/5 - (1 vote)</div>
 </div>
 
-<p>Living through trauma alters how you perceive yourself, relate to others, and navigate everyday life. For millions of survivors, one of the most frightening consequences is cognitive disruption: sudden blanks in conversation, persistent brain fog, or an inability to recall critical details of the traumatic event. When these cognitive gaps interfere with daily responsibilities, patients frequently consult our team at <a href="psychiatrist-in-reading">Options Psychiatry in Reading, PA</a> asking: <strong><em>Does PTSD cause memory loss?</em></strong></p>
+<p><strong>Yes—Post-Traumatic Stress Disorder (PTSD) can contribute to memory problems, difficulty concentrating, and persistent mental cloudiness ("brain fog").</strong> While PTSD does not cause progressive neurodegenerative memory loss or inevitable permanent brain damage, chronic trauma-related stress changes how the brain pays attention, encodes new details, and retrieves information—and for many people, these cognitive difficulties can improve with targeted <a href="ptsd">PTSD treatment</a>.</p>
+<p>Understanding the relationship between <strong>PTSD symptoms and cognitive function</strong> helps explain why trauma survivors can feel haunted by vivid flashbacks while simultaneously forgetting routine errands or conversations. Below, we examine how trauma affects memory and focus, how to tell stress-driven forgetfulness apart from dissociation, and when a <a href="psychiatric-evaluation-reading-pa">psychiatric evaluation</a> can clarify next steps.</p>
 
-<div class="thrv_wrapper thrv_contentbox_shortcode thrv-content-box tve-elem-default-pad tcb-local-vars-root" style="background-color: #f8f9fa; border-left: 4px solid #163c63; padding: 20px 24px; margin: 25px 0; border-radius: 6px;">
-<p style="margin-bottom: 0;"><strong>Quick Answer:</strong> Yes, Post-Traumatic Stress Disorder (PTSD) directly causes significant memory loss, executive dysfunction, and persistent brain fog. Prolonged trauma floods the brain with toxic stress hormones (cortisol and norepinephrine), resulting in hippocampal volume reduction, amygdala hyperarousal, and prefrontal cortex hypoactivity. This triggers short-term forgetfulness, working memory deficits, and dissociative amnesia. Fortunately, PTSD-induced memory loss is <strong>reversible</strong>: comprehensive trauma psychotherapy, psychiatric medication management, and advanced interventions like TMS therapy harness neuroplasticity to restore cognitive function.</p>
-</div>
-
-<p>Experiencing memory lapses after trauma does not mean you are developing irreversible dementia. Instead, your central nervous system has adopted a high-alert survival state. In this medical guide, board-certified psychiatrist <a href="dr-crawford">Dr. Cyntrell Crawford</a> and the team at Options Psychiatry explain the neurobiology of trauma-related memory impairment, how memory systems are compromised, and the proven psychiatric pathways to full cognitive recovery.</p>
-
-<h2 class="wp-block-heading">The Paradox of Trauma and Memory: Remembering and Forgetting at Once</h2>
-
-<p>One of the most confounding aspects of <a href="https://en.wikipedia.org/wiki/Post-traumatic_stress_disorder" target="_blank" rel="noopener noreferrer">Post-Traumatic Stress Disorder (PTSD)</a> is the <em>trauma memory paradox</em>. A survivor can experience intrusive, terrifying flashbacks where sights, sounds, and physical sensations of the traumatic event feel agonizingly real in the present moment. Yet that same person might struggle to remember the chronological order of what took place, cannot recall key names or faces, and constantly forgets routine tasks like buying groceries or paying bills.</p>
-
-<p>This paradox happens because trauma splits how the brain processes two separate memory streams:</p>
+<div class="wp-block-group toc-block" style="border-color:#e0e0e0;border-style:solid;border-width:1px;background-color:#f8f9fa;padding-top:20px;padding-right:20px;padding-bottom:20px;padding-left:20px"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
+<h3 class="wp-block-heading">Table of Contents</h3>
 <ul class="wp-block-list">
-<li><strong>Implicit (Emotional &amp; Sensory) Memory:</strong> Governed by the amygdala, implicit memory preserves raw emotional states, sensory impressions, and involuntary survival reflexes. During a life-threatening crisis, the amygdala records these sensory cues with overwhelming intensity.</li>
-<li><strong>Explicit (Declarative &amp; Contextual) Memory:</strong> Governed by the hippocampus and prefrontal cortex, explicit memory organizes factual data, chronological context, and verbal timelines. Under extreme fear, this organizational system shuts down.</li>
+<li><a href="#does-ptsd-cause-memory-loss">Does PTSD Cause Memory Loss?</a></li>
+<li><a href="#how-does-ptsd-affect-memory-and-concentration">How Does PTSD Affect Memory and Concentration?</a></li>
+<li><a href="#why-can-ptsd-cause-memory-problems">Why Can PTSD Cause Memory Problems?</a></li>
+<li><a href="#common-memory-and-cognitive-symptoms-of-ptsd">Common Memory and Cognitive Symptoms of PTSD</a></li>
+<li><a href="#can-trauma-affect-short-term-memory">Can Trauma Affect Short-Term Memory?</a></li>
+<li><a href="#what-is-the-connection-between-ptsd-stress-and-sleep">What Is the Connection Between PTSD, Stress and Sleep?</a></li>
+<li><a href="#can-ptsd-related-memory-problems-improve">Can PTSD-Related Memory Problems Improve?</a></li>
+<li><a href="#when-should-you-seek-professional-help">When Should You Seek Professional Help?</a></li>
+<li><a href="#how-is-ptsd-evaluated-and-treated">How Is PTSD Evaluated and Treated?</a></li>
+<li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li>
+<li><a href="#sources">Sources</a></li>
 </ul>
+</div></div>
 
-<p>Because the hippocampus cannot properly catalog the traumatic experience into past chronological storage, sensory fragments remain trapped in active neural circuits. The brain expends immense metabolic energy attempting to repress these invasive memories, leaving little reserve for short-term retention.</p>
+<h2 id="does-ptsd-cause-memory-loss">Does PTSD Cause Memory Loss?</h2>
+<p><strong>PTSD and memory problems</strong> frequently occur together, though the experience looks very different from memory disorders like Alzheimer’s disease. In PTSD, the issue is usually not that stored knowledge is permanently erased; rather, overwhelming trauma responses interfere with how new memories are registered, organized, and recalled under stress.</p>
+<p>Not everyone with PTSD develops severe memory gaps, and trauma exposure does not inevitably cause lasting brain injury. However, clinical diagnostic criteria from the National Institute of Mental Health (NIMH) specifically recognize difficulty concentrating and trouble remembering important aspects of the traumatic event as part of the disorder’s symptom clusters.</p>
 
-<h2 class="wp-block-heading">The Neurobiology: How Trauma Physically Changes Brain Memory Centers</h2>
-
-<p>PTSD-induced memory loss is rooted in measurable physiological changes. Clinical neuroimaging, as documented in <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3181836/" target="_blank" rel="noopener noreferrer">neuroimaging studies of trauma survivors</a>, identifies three key brain structures compromised by chronic post-traumatic stress:</p>
-
-<h3 class="wp-block-heading">1. Hippocampal Volume Reduction</h3>
-<p>The <strong>hippocampus</strong> is the brain&#8217;s primary consolidation center, responsible for transferring short-term impressions into organized long-term memory. It contains high concentrations of glucocorticoid (cortisol) receptors. Prolonged cortisol exposure damages hippocampal neurons, stunts neurogenesis, and leads to documented volume loss, impairing the ability to consolidate new information.</p>
-
-<h3 class="wp-block-heading">2. Amygdala Hyperactivity and Threat Hijack</h3>
-<p>The <strong>amygdala</strong> acts as the central fear alarm. In PTSD, the amygdala becomes hyperactive, constantly scanning internal thoughts and surroundings for danger. This triggers a neurological hijack, diverting energy and neurotransmitters away from cognitive processing centers toward survival reflexes.</p>
-
-<h3 class="wp-block-heading">3. Prefrontal Cortex Hypofrontality</h3>
-<p>The <strong>prefrontal cortex (PFC)</strong> manages working memory, concentration, and emotional regulation. In PTSD, neuroimaging demonstrates marked <em>hypofrontality</em>—reduced blood flow and neural firing in the PFC. Without active prefrontal executive control, working memory capacity collapses, causing severe distractibility and brain fog.</p>
-
-<h2 class="wp-block-heading">Types of Memory Affected by PTSD: A Clinical Comparison</h2>
-
-<p>PTSD affects memory across several distinct subsystems depending on trauma history and co-occurring conditions like <a href="anxiety">generalized anxiety</a> or <a href="depression">major depression</a>:</p>
-
-<div class="thrv_wrapper" style="overflow-x: auto; margin: 25px 0;">
-<table style="width: 100%; border-collapse: collapse; font-size: 15px; text-align: left; background-color: #ffffff; box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-radius: 8px; overflow: hidden;">
+<h2 id="how-does-ptsd-affect-memory-and-concentration">How Does PTSD Affect Memory and Concentration?</h2>
+<p>To form a clear memory, your brain has to pay attention to incoming information, encode it through memory circuits, consolidate it during rest, and retrieve it later. PTSD can disrupt that pipeline at multiple points—especially during periods of high distress or fatigue.</p>
+<p>It is also helpful to distinguish three experiences that patients often group together as "memory loss":</p>
+<div style="overflow-x:auto;margin:20px 0;">
+<table style="width:100%;border-collapse:collapse;border:1px solid #d0d7de;">
 <thead>
-<tr style="background-color: #163c63; color: #ffffff;">
-<th style="padding: 12px 16px; border: 1px solid #dee2e6; font-weight: 600;">Memory System</th>
-<th style="padding: 12px 16px; border: 1px solid #dee2e6; font-weight: 600;">Cognitive Function</th>
-<th style="padding: 12px 16px; border: 1px solid #dee2e6; font-weight: 600;">How PTSD Alters It</th>
-<th style="padding: 12px 16px; border: 1px solid #dee2e6; font-weight: 600;">Everyday Real-World Example</th>
+<tr style="background-color:#f4f6f9;text-align:left;">
+<th style="padding:12px;border:1px solid #d0d7de;">Experience</th>
+<th style="padding:12px;border:1px solid #d0d7de;">What Happens Mentally</th>
+<th style="padding:12px;border:1px solid #d0d7de;">Everyday Example</th>
 </tr>
 </thead>
 <tbody>
-<tr style="border-bottom: 1px solid #dee2e6;">
-<td style="padding: 11px 16px; font-weight: bold; color: #163c63;">Working Memory</td>
-<td style="padding: 11px 16px;">Holding immediate data in mind for multi-step tasks.</td>
-<td style="padding: 11px 16px;">PFC suppression and hyperarousal deplete cognitive capacity.</td>
-<td style="padding: 11px 16px;">Forgetting what someone said 30 seconds ago, losing your train of thought mid-sentence.</td>
+<tr>
+<td style="padding:12px;border:1px solid #d0d7de;"><strong>Ordinary Forgetfulness</strong></td>
+<td style="padding:12px;border:1px solid #d0d7de;">Brief, occasional slips caused by routine multitasking or fatigue without persistent impairment.</td>
+<td style="padding:12px;border:1px solid #d0d7de;">Walking into the kitchen and briefly forgetting why you went there, then recalling it moments later.</td>
 </tr>
-<tr style="background-color: #fbfcfd; border-bottom: 1px solid #dee2e6;">
-<td style="padding: 11px 16px; font-weight: bold; color: #163c63;">Episodic Memory</td>
-<td style="padding: 11px 16px;">Recalling personal life stories, dates, and historical timelines.</td>
-<td style="padding: 11px 16px;">Hippocampal atrophy impairs narrative timeline construction.</td>
-<td style="padding: 11px 16px;">Confusion regarding what year milestones occurred or inability to recount vacations.</td>
+<tr>
+<td style="padding:12px;border:1px solid #d0d7de;"><strong>Concentration &amp; Encoding Difficulties</strong></td>
+<td style="padding:12px;border:1px solid #d0d7de;">Hypervigilance or intrusive thoughts consume mental bandwidth so new details never register solidly in the first place.</td>
+<td style="padding:12px;border:1px solid #d0d7de;">Reading the same email three times without absorbing it, or forgetting a coworker’s request five minutes later while scanning a noisy room.</td>
 </tr>
-<tr style="border-bottom: 1px solid #dee2e6;">
-<td style="padding: 11px 16px; font-weight: bold; color: #163c63;">Dissociative Amnesia</td>
-<td style="padding: 11px 16px;">Protective psychological blocking of traumatic events.</td>
-<td style="padding: 11px 16px;">Defense mechanism preventing psychological breakdown during trauma.</td>
-<td style="padding: 11px 16px;">Total inability to recall an accident, hours of an assault, or childhood abuse periods.</td>
-</tr>
-<tr style="background-color: #fbfcfd; border-bottom: 1px solid #dee2e6;">
-<td style="padding: 11px 16px; font-weight: bold; color: #163c63;">Prospective Memory</td>
-<td style="padding: 11px 16px;">Remembering to execute future planned intentions.</td>
-<td style="padding: 11px 16px;">Hypervigilance and cognitive exhaustion override future task reminders.</td>
-<td style="padding: 11px 16px;">Forgetting to take daily medications, pick up groceries, or pay bills.</td>
-</tr>
-<tr style="border-bottom: 1px solid #dee2e6;">
-<td style="padding: 11px 16px; font-weight: bold; color: #163c63;">Implicit Memory</td>
-<td style="padding: 11px 16px;">Subconscious emotional and physiological associations.</td>
-<td style="padding: 11px 16px;">Amygdala hyperactivity makes harmless stimuli trigger panic reactions.</td>
-<td style="padding: 11px 16px;">Racing pulse and terror sparked by sudden loud noises, specific odors, or yelling.</td>
+<tr>
+<td style="padding:12px;border:1px solid #d0d7de;"><strong>Dissociative Symptoms &amp; Amnesia</strong></td>
+<td style="padding:12px;border:1px solid #d0d7de;">Protective mental detachment during extreme stress that disrupts continuous awareness or blocks recall of traumatic details.</td>
+<td style="padding:12px;border:1px solid #d0d7de;">Losing track of a 20-minute drive home on "autopilot," or having blank gaps surrounding key parts of a traumatic event.</td>
 </tr>
 </tbody>
 </table>
 </div>
+<p>This explains the common paradox of PTSD: survivors may vividly re-experience sensory fragments of trauma through nightmares or flashbacks while simultaneously struggling with <strong>PTSD and concentration problems</strong> during ordinary conversations or workdays.</p>
 
-<h2 class="wp-block-heading">Key Symptoms of PTSD-Related Memory Loss: What Does It Feel Like?</h2>
-
-<p>Patients seeking care at our <a href="ptsd">PTSD treatment center in Reading, PA</a> often describe trauma-related cognitive changes as alarming. Common clinical presentations include:</p>
-
-<ul class="wp-block-list">
-<li><strong>Pervasive Brain Fog:</strong> A chronic sensation of cloudy comprehension, slowed processing speed, and mental exhaustion that makes professional work and problem-solving daunting.</li>
-<li><strong>Severe Inattention &amp; Distractibility:</strong> Because the brain is continually scanning for ambient threats, focus drifts rapidly away from conversations or tasks.</li>
-<li><strong>Dissociative Gaps in Daily Life:</strong> Experiencing episodes of "lost time" while driving or sitting quietly, realizing you have no memory of the past 15 to 30 minutes due to involuntary mental detachment.</li>
-<li><strong>Sleep Deprivation Memory Deficits:</strong> Nightmares, nocturnal panic, and severe insomnia deprive trauma survivors of restorative deep sleep, preventing memory consolidation.</li>
-<li><strong>Loss of Autobiographical Memories:</strong> Individuals suffering from Complex PTSD (C-PTSD) stemming from <a href="treatment-for-psychological-abuse-therapy-options-and-steps-to-heal">psychological abuse or childhood trauma</a> frequently find extensive periods of their early life completely inaccessible.</li>
+<h2 id="why-can-ptsd-cause-memory-problems">Why Can PTSD Cause Memory Problems?</h2>
+<p>Neurobiology research (including clinical reviews in <em>Dialogues in Clinical Neuroscience</em> and VA National Center for PTSD cognitive studies) shows that chronic post-traumatic stress affects communication across three key systems rather than merely "weak willpower":</p>
+<ul>
+<li><strong>Amygdala Threat Reactivity:</strong> The amygdala acts as an alarm system. When trauma sensitizes this region, it continuously prioritizes threat detection over calm analytical thinking.</li>
+<li><strong>Prefrontal Cortex Regulation:</strong> Regions of the prefrontal cortex responsible for sustained attention, planning, and working memory show reduced efficiency when the nervous system is locked in fight-or-flight arousal.</li>
+<li><strong>Hippocampal Context Processing &amp; Stress Hormones:</strong> The hippocampus helps organize memories by time and context so the brain knows a past event is over. Prolonged stress hormone signaling (such as altered cortisol dynamics and heightened norepinephrine) is associated with hippocampal stress and weaker contextual encoding—though these functional networks retain capacity for neuroplastic recovery.</li>
 </ul>
 
-<div class="thrv_wrapper thrv_contentbox_shortcode thrv-content-box tve-elem-default-pad tcb-local-vars-root" style="background: linear-gradient(135deg, #163c63 0%, #2f8be7 100%); color: #ffffff; padding: 28px 24px; border-radius: 8px; text-align: center; margin: 30px 0; box-shadow: 0 4px 15px rgba(22, 60, 99, 0.2);">
-<h3 style="color: #ffffff; margin-top: 0; font-size: 22px;">Struggling with Brain Fog or Memory Lapses After Trauma?</h3>
-<p style="color: #e6f0fa; font-size: 16px; max-width: 720px; margin: 0 auto 15px;">You do not have to struggle in silence. Options Psychiatry in Reading, PA provides thorough diagnostic evaluations and personalized recovery plans to help you reclaim cognitive clarity.</p>
-<p style="margin-bottom: 0;"><a href="contact" style="background-color: #ff9d42; color: #ffffff; padding: 12px 30px; border-radius: 50px; font-weight: bold; font-size: 15px; text-decoration: none; display: inline-block; transition: all 0.3s ease;">Schedule a Confidential Consultation</a></p>
+<h2 id="common-memory-and-cognitive-symptoms-of-ptsd">Common Memory and Cognitive Symptoms of PTSD</h2>
+<p><strong>Memory difficulties after trauma</strong> vary widely from person to person, especially if PTSD overlaps with <a href="depression">depression</a> or <a href="anxiety">anxiety</a>. Common day-to-day signs include:</p>
+<ul>
+<li><strong>PTSD Brain Fog:</strong> Feeling mentally slowed down, unfocused, or exhausted even when tasks are familiar.</li>
+<li><strong>Losing Your Train of Thought:</strong> Forgetting mid-sentence what you meant to say during meetings or family conversations.</li>
+<li><strong>Prospective Memory Slips:</strong> Missing appointments, forgetting to take daily medications, or overlooking routine chores unless written down.</li>
+<li><strong>Gaps Around the Traumatic Event:</strong> Difficulty recalling specific parts, sequences, or timelines of what occurred during the trauma itself.</li>
+<li><strong>Dissociative "Lost Time":</strong> Realizing minutes have passed while staring blankly or feeling disconnected from your surroundings when triggered.</li>
+</ul>
+<p>If broader emotional or physical changes are accompanying these cognitive symptoms, reviewing these <a href="10-symptoms-you-may-need-mental-health-treatment">10 symptoms you may need mental health treatment</a> can help you gauge whether an evaluation makes sense.</p>
+
+<h2 id="can-trauma-affect-short-term-memory">Can Trauma Affect Short-Term Memory?</h2>
+<p>Yes—short-term and working memory are often the cognitive functions most noticeably disrupted after trauma. Working memory acts like a temporary mental notepad that holds phone numbers, instructions, or multi-step errands long enough for you to act on them.</p>
+<p>When PTSD keeps your nervous system alert for danger—checking exits in a grocery store, tensing at sudden sounds, or fighting back intrusive images—that "mental notepad" fills up rapidly. Everyday details such as where you placed your keys or what someone asked you to pick up on the way home never get encoded deeply enough to stick.</p>
+
+<h2 id="what-is-the-connection-between-ptsd-stress-and-sleep">What Is the Connection Between PTSD, Stress and Sleep?</h2>
+<p>Sleep plays a direct biological role in consolidating daily experiences into stable memory. During healthy slow-wave and rapid eye movement (REM) sleep, the brain organizes newly learned information and settles emotional activation.</p>
+<p>In PTSD, insomnia, nocturnal hypervigilance, and trauma nightmares repeatedly interrupt deep sleep stages. Over weeks or months, fragmented sleep amplifies daytime stress reactivity, lowers cognitive stamina, and creates a feedback loop where poor rest worsens brain fog and memory lapses—and daytime memory frustration adds further nighttime stress.</p>
+
+<h2 id="can-ptsd-related-memory-problems-improve">Can PTSD-Related Memory Problems Improve?</h2>
+<p>For many people, <strong>yes</strong>. Because PTSD cognitive difficulties stem largely from stress-response overload, disrupted sleep, and attentional diversion rather than irreversible cell loss, calming the underlying trauma response often restores mental bandwidth.</p>
+<p>As nightmares lessen, sleep stabilizes, and hyperarousal eases through appropriate clinical care, patients frequently notice clearer focus, fewer missed details, and steadier everyday recall. Progress tends to be gradual rather than overnight, and addressing co-occurring mood or medical factors alongside trauma is often key.</p>
+
+<h2 id="when-should-you-seek-professional-help">When Should You Seek Professional Help?</h2>
+<p>Consider scheduling a clinical assessment if memory or concentration difficulties persist beyond a few weeks, interfere with work, school, or relationships, or occur alongside nightmares, emotional numbness, irritability, or avoidance.</p>
+<p>A thorough evaluation is especially important to distinguish PTSD-related cognitive issues from other treatable causes—such as clinical depression, adult ADHD, sleep apnea, thyroid or vitamin imbalances, medication side effects, mild traumatic brain injury (concussion), or neurological conditions.</p>
+<p><strong>When Urgent Support Is Needed:</strong> If trauma memories, severe panic, or emotional distress ever escalate to thoughts of self-harm or crisis, seek immediate medical help, call or text <strong>988</strong> for the Suicide &amp; Crisis Lifeline (press 1 for the Veterans Crisis Line), or go to the nearest emergency room.</p>
+
+<h2 id="how-is-ptsd-evaluated-and-treated">How Is PTSD Evaluated and Treated?</h2>
+<p>Effective care starts with understanding the full clinical picture—not guessing why memory feels foggy. At Options Psychiatry in Reading, PA, care led by board-certified psychiatrist <a href="dr-crawford">Dr. Cyntrell Crawford, MD</a> begins with a comprehensive <a href="psychiatric-evaluation-reading-pa">psychiatric evaluation</a> that reviews trauma history, sleep patterns, attention, medical factors, and co-occurring symptoms.</p>
+<p>Depending on individual needs, evidence-based <a href="mental-health-services-in-reading">mental health treatment options</a> may include:</p>
+<ul>
+<li><strong>Medication Management:</strong> Through <a href="medication-management-options">psychiatric medication management</a>, prescribers carefully consider FDA-approved PTSD medications (such as sertraline or paroxetine) and targeted options for sleep or nightmares when clinically appropriate, monitoring closely for effectiveness and side effects.</li>
+<li><strong>Coordinated Trauma-Focused Psychotherapy:</strong> Research strongly supports trauma-focused talk therapies—such as Cognitive Processing Therapy (CPT), Prolonged Exposure (PE), and EMDR—for processing trauma safely. Options Psychiatry coordinates closely with community therapists so psychotherapy and medical management reinforce each other.</li>
+<li><strong>Treating Co-Occurring Depression:</strong> When PTSD overlaps with major depression that has not responded adequately to standard medications, our team evaluates evidence-based options for the co-occurring depression while being transparent about FDA-cleared indications and limitations.</li>
+<li><strong>Flexible Access Across Pennsylvania:</strong> Follow-up psychiatric visits are available both at our Reading, PA clinic and via <a href="telepsychiatry-pennsylvania">telepsychiatry across Pennsylvania</a>.</li>
+</ul>
+<div class="op-article-cta" style="background: linear-gradient(135deg, #163c63 0%, #1f5387 100%); color: #ffffff; padding: 28px 24px; border-radius: 10px; margin: 28px 0; text-align: center; box-shadow: 0 6px 20px rgba(22, 60, 99, 0.16);">
+<h3 style="color: #ffffff; margin: 0 0 10px; font-size: 22px; line-height: 1.3;">Schedule a Psychiatric Evaluation in Reading, PA</h3>
+<p style="color: #e8f1fa; max-width: 680px; margin: 0 auto 18px; font-size: 16px; line-height: 1.55;">If PTSD-related brain fog, concentration issues, or memory lapses are disrupting daily life, meet with Dr. Cyntrell Crawford in person or via telepsychiatry across Pennsylvania.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;">
+<a href="contact" style="background-color: #ff7a14; color: #ffffff; padding: 13px 26px; border-radius: 8px; font-weight: 700; font-size: 15px; text-decoration: none; display: inline-block;">Schedule an Evaluation</a>
+<a href="tel:+16107416567" style="background-color: transparent; color: #ffffff; border: 2px solid #ffffff; padding: 11px 22px; border-radius: 8px; font-weight: 700; font-size: 15px; text-decoration: none; display: inline-block;">Call (610) 741-6567</a>
+</div>
 </div>
 
-<h2 class="wp-block-heading">Differential Diagnosis: Is It PTSD, Adult ADHD, TBI, or Early Cognitive Decline?</h2>
-
-<p>Because cognitive dysfunction overlaps across psychiatric and neurological disorders, an accurate differential diagnosis is vital for targeted recovery:</p>
-
-<h3 class="wp-block-heading">PTSD vs. Adult ADHD</h3>
-<p>Both conditions cause executive dysfunction, inattention, and working memory deficits. However, ADHD is a lifelong neurodevelopmental condition present since early childhood. Conversely, PTSD cognitive symptoms begin or sharply accelerate after traumatic exposure and are accompanied by hyperarousal and trauma triggers.</p>
-
-<h3 class="wp-block-heading">PTSD vs. Traumatic Brain Injury (TBI)</h3>
-<p>Among veterans, first responders, and accident survivors, PTSD and mild TBI frequently co-occur. While TBI involves physical axonal damage causing headaches and dizziness, PTSD memory loss is neurohormonally driven. A comprehensive psychiatric evaluation distinguishes both conditions.</p>
-
-<h3 class="wp-block-heading">PTSD vs. Early-Onset Dementia</h3>
-<p>Many patients in their 40s or 50s fear that sudden forgetfulness signals Alzheimer&#8217;s disease. While dementia involves progressive, irreversible neurodegeneration, PTSD memory loss fluctuates directly with stress, sleep, and emotional triggers. When trauma symptoms are calmed, memory recall rebounds significantly. Undergoing a <a href="how-long-does-a-psychological-evaluation-take">comprehensive psychological evaluation</a> provides definitive diagnostic clarity.</p>
-
-<h2 class="wp-block-heading">Is Memory Loss from PTSD Reversible? Neuroplasticity &amp; Healing</h2>
-
-<p>The most encouraging scientific reality for trauma survivors is that <strong>trauma-induced memory loss is generally reversible</strong>. Neuroplasticity confirms that the human brain can regenerate dendrites, repair neural communication channels, and even increase hippocampal volume once the underlying trauma is resolved.</p>
-
-<p>When effective psychiatric treatment calms the survival response:</p>
-<ul class="wp-block-list">
-<li><strong>Cortisol Normalizes:</strong> Halting toxic hormone exposure allows hippocampal neurons to heal and resume healthy neurogenesis.</li>
-<li><strong>BDNF Production Surges:</strong> Brain-Derived Neurotrophic Factor accelerates synaptic growth, creating new memory pathways.</li>
-<li><strong>Prefrontal Re-engagement:</strong> As the amygdala settles, executive control returns to the prefrontal cortex, lifting brain fog and restoring mental stamina.</li>
-</ul>
-
-<h2 class="wp-block-heading">Evidence-Based Treatments for Restoring Memory and Healing PTSD</h2>
-
-<p>At Options Psychiatry, we combine compassionate psychotherapy, medical interventions, and innovative psychiatric technologies to restore both emotional wellness and cognitive function:</p>
-
-<h3 class="wp-block-heading">1. Trauma-Focused Psychotherapy</h3>
-<p>Evidence-based counseling forms the bedrock of healing. Through specialized <a href="pennsylvania-counseling-services">trauma therapy and counseling</a>, patients reprocess trauma safely:</p>
-<ul class="wp-block-list">
-<li><strong>Cognitive Processing Therapy (CPT) &amp; CBT:</strong> Identifies and restructures trauma-related cognitive distortions (stuck points), calming the nervous system.</li>
-<li><strong>Eye Movement Desensitization and Reprocessing (EMDR):</strong> Employs bilateral stimulation while processing traumatic events, allowing fragmented sensory trauma to integrate into coherent declarative memory.</li>
-</ul>
-
-<h3 class="wp-block-heading">2. Specialized Psychiatric Medication Management</h3>
-<p>Targeted <a href="medication-management-options">psychiatric medication management</a> alleviates the physiological hyperarousal that disrupts memory:</p>
-<ul class="wp-block-list">
-<li><strong>SSRIs &amp; SNRIs:</strong> Medications like Sertraline (Zoloft) and Paroxetine (Paxil) are FDA-approved for PTSD, rebalancing serotonin to reduce panic and promote hippocampal neurogenesis.</li>
-<li><strong>Alpha-1 Blockers (Prazosin):</strong> Effectively suppresses adrenaline spikes during sleep, reducing trauma nightmares and safeguarding deep sleep cycles necessary for memory consolidation.</li>
-</ul>
-
-<h3 class="wp-block-heading">3. Advanced Interventional Treatments: TMS Therapy &amp; Spravato</h3>
-<p>For patients with treatment-resistant symptoms, Options Psychiatry offers cutting-edge neuromodulation:</p>
-<ul class="wp-block-list">
-<li><strong>Transcranial Magnetic Stimulation (<a href="tms-therapy-reading">TMS Therapy</a>):</strong> TMS utilizes focused magnetic fields to stimulate dormant neural networks within the prefrontal cortex. This non-invasive, drug-free therapy re-establishes healthy prefrontal-limbic regulation, alleviating cognitive sluggishness and co-occurring depression. Discover our specialized <a href="tms-therapy-reading">TMS therapy in Reading, PA</a>.</li>
-<li><strong><a href="spravato-therapy">Spravato (Esketamine) Therapy</a>:</strong> An FDA-approved in-office nasal spray that targets glutamate neurotransmission, triggering rapid synaptogenesis and lifting treatment-resistant mood symptoms.</li>
-</ul>
-
-<h3 class="wp-block-heading">4. Holistic Lifestyle &amp; Neuro-Recovery Strategies</h3>
-<ul class="wp-block-list">
-<li><strong>Sleep Architecture Protection:</strong> Establishing regular sleep schedules to preserve vital REM and slow-wave memory consolidation.</li>
-<li><strong>Physical Exercise:</strong> Aerobic movement enhances cerebral blood flow and boosts neurogenesis in the hippocampus.</li>
-<li><strong>Grounding &amp; Somatic Regulation:</strong> Diaphragmatic breathing and 5-4-3-2-1 sensory grounding dial down amygdala reactivity, signaling safety to the autonomic nervous system.</li>
-</ul>
-
-<h2 class="wp-block-heading">Compassionate, Local Trauma Care at Options Psychiatry in Reading, PA</h2>
-
-<p>Experiencing memory loss from trauma can feel overwhelming and isolating, but recovery is entirely possible with the right clinical care. Situated in Berks County, <a href="psychiatrist-in-reading">Options Psychiatry in Reading, PA</a> provides compassionate, trauma-informed care led by medical director <a href="dr-crawford">Dr. Cyntrell Crawford</a>. Our clinical team offers tailored <a href="ptsd">PTSD treatment</a> designed to heal the mind and restore cognitive vitality.</p>
-
-<h2 class="wp-block-heading">Frequently Asked Questions About PTSD and Memory Loss</h2>
-
-<h3 class="wp-block-heading">1. Does PTSD cause permanent memory loss?</h3>
-<p>No, memory loss resulting from PTSD is not permanent. Trauma impairs cognitive function through elevated stress hormones and functional prefrontal suppression rather than cellular destruction. Through evidence-based psychotherapy, restorative sleep, and psychiatric care, neuroplasticity enables the brain to rebuild neural circuits and restore cognitive recall.</p>
-
-<h3 class="wp-block-heading">2. What is dissociative amnesia in PTSD, and do forgotten memories ever return?</h3>
-<p>Dissociative amnesia is a psychological defense mechanism where the mind blocks intolerable traumatic events to protect against emotional collapse. Forgotten memories often return gradually as a survivor enters emotional safety and works with a trauma therapist. Therapeutic guidance is essential to prevent re-traumatization during recall.</p>
-
-<h3 class="wp-block-heading">3. Why does trauma cause short-term memory loss and severe brain fog?</h3>
-<p>Trauma traps the amygdala in perpetual hyperarousal. Because the brain allocates its finite cognitive resources toward detecting threats, the prefrontal cortex and hippocampus lack the bandwidth needed to encode routine daily data, leading to distractibility, brain fog, and forgetfulness.</p>
-
-<h3 class="wp-block-heading">4. Can childhood trauma affect memory and focus in adulthood?</h3>
-<p>Yes. Early childhood trauma disrupts the physical development of the hippocampus and the HPA axis. Adults who experienced developmental trauma frequently struggle with working memory deficits, difficulty regulating focus, and dissociative tendencies that persist until clinically treated.</p>
-
-<h3 class="wp-block-heading">5. How can I tell if my memory loss is caused by PTSD, ADHD, or dementia?</h3>
-<p>PTSD memory lapses fluctuate in direct correlation with stress levels and trauma triggers. In contrast, dementia involves steady, irreversible decline, and ADHD is a lifelong pattern present since childhood. A comprehensive psychiatric evaluation accurately distinguishes between these conditions.</p>
-
-<h3 class="wp-block-heading">6. Does poor sleep from PTSD make memory loss worse?</h3>
-<p>Significantly. The brain files and consolidates memories during deep sleep and REM cycles. PTSD-induced nightmares, insomnia, and hyperarousal disrupt sleep architecture, preventing proper memory consolidation and severely amplifying daytime cognitive fatigue.</p>
-
-<h3 class="wp-block-heading">7. What treatments at Options Psychiatry help heal trauma-induced cognitive problems?</h3>
-<p>Options Psychiatry provides a multidisciplinary approach combining trauma-focused psychotherapy (EMDR, CPT), targeted medication management (SSRIs, Prazosin), and advanced neuromodulation including TMS therapy and Spravato to restore prefrontal regulation and cognitive clarity.</p>
-
-<div class="thrv_wrapper thrv_contentbox_shortcode thrv-content-box tve-elem-default-pad tcb-local-vars-root" style="background: linear-gradient(135deg, #163c63 0%, #2f8be7 100%); color: #ffffff; padding: 32px 28px; border-radius: 10px; text-align: center; margin: 38px 0; box-shadow: 0 4px 20px rgba(22, 60, 99, 0.25);">
-<h3 style="color: #ffffff; margin-top: 0; font-size: 24px;">Reclaim Your Mental Clarity &amp; Begin Trauma Recovery</h3>
-<p style="color: #e6f0fa; font-size: 17px; max-width: 760px; margin: 0 auto 18px;">If trauma and memory lapses are affecting your quality of life, specialized care is available right here in Reading, PA. Contact Options Psychiatry today to schedule your comprehensive evaluation.</p>
-<p style="margin-bottom: 0;"><a href="contact" style="background-color: #ff9d42; color: #ffffff; padding: 13px 32px; border-radius: 50px; font-weight: bold; font-size: 16px; text-decoration: none; display: inline-block; box-shadow: 0 4px 10px rgba(0,0,0,0.15); transition: transform 0.2s ease;">Book Your Consultation Call Now</a></p>
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+<div class="rank-math-block" id="rank-math-faq">
+<div class="rank-math-list">
+<div class="rank-math-list-item">
+<h3 class="rank-math-question">Can PTSD cause short-term memory loss?</h3>
+<div class="rank-math-answer">
+<p>Yes. PTSD commonly interferes with short-term and working memory. Persistent hyperarousal, heightened stress hormones, intrusive thoughts, and disrupted sleep reduce the brain's ability to pay close attention and encode new details, leading to everyday lapses such as misplacing items or forgetting recent conversations.</p>
 </div>
+</div>
+<div class="rank-math-list-item">
+<h3 class="rank-math-question">Why does PTSD affect concentration?</h3>
+<div class="rank-math-answer">
+<p>Difficulty concentrating is a recognized arousal and reactivity symptom of PTSD. When the brain stays on high alert scanning for potential threats—or repeatedly pulls attention back to intrusive trauma memories—fewer cognitive resources remain available for focusing on work, reading, or multi-step tasks.</p>
+</div>
+</div>
+<div class="rank-math-list-item">
+<h3 class="rank-math-question">Can PTSD cause brain fog?</h3>
+<div class="rank-math-answer">
+<p>Yes. Many people with PTSD describe periods of mental cloudiness, slowed thinking, or cognitive fatigue often called brain fog. Chronic stress signaling, poor sleep from nightmares or insomnia, and co-occurring anxiety or depression all contribute to feeling mentally drained or unfocused.</p>
+</div>
+</div>
+<div class="rank-math-list-item">
+<h3 class="rank-math-question">Can memory improve after PTSD treatment?</h3>
+<div class="rank-math-answer">
+<p>In many cases, yes. PTSD-related memory and concentration difficulties are typically linked to stress regulation, sleep disruption, and attention overload rather than irreversible degeneration. As trauma symptoms, sleep quality, and mood stabilize through psychiatric care and therapy, everyday recall and focus often improve.</p>
+</div>
+</div>
+<div class="rank-math-list-item">
+<h3 class="rank-math-question">Does PTSD affect long-term memory?</h3>
+<div class="rank-math-answer">
+<p>PTSD does not typically erase established long-term knowledge, such as personal skills or general facts. However, it can create gaps in recalling parts of a traumatic event (sometimes involving dissociative amnesia) or make it harder to retrieve specific autobiographical dates when distress and avoidance are high.</p>
+</div>
+</div>
+<div class="rank-math-list-item">
+<h3 class="rank-math-question">What is the difference between ordinary forgetfulness, concentration problems, and dissociation?</h3>
+<div class="rank-math-answer">
+<p>Ordinary forgetfulness involves minor, occasional slips when distracted. PTSD concentration problems happen when hypervigilance or exhaustion blocks new information from registering in the first place. Dissociative symptoms involve a deeper sense of detachment or brief episodes of losing awareness and lost time during overwhelming stress.</p>
+</div>
+</div>
+<div class="rank-math-list-item">
+<h3 class="rank-math-question">When should someone seek help for memory problems?</h3>
+<div class="rank-math-answer">
+<p>Consider scheduling a psychiatric or medical evaluation if memory lapses, brain fog, nightmares, or difficulty concentrating persist for more than a few weeks, interfere with work or relationships, worsen alongside mood changes, or raise concern about dissociative episodes, head injury, or another underlying medical condition.</p>
+</div>
+</div>
+</div>
+</div>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd" rel="noopener noreferrer" target="_blank">National Institute of Mental Health (NIMH). Post-Traumatic Stress Disorder (PTSD) Overview and Diagnostic Symptoms.</a></li>
+<li><a href="https://www.ptsd.va.gov/understand/what/ptsd_basics.asp" rel="noopener noreferrer" target="_blank">U.S. Department of Veterans Affairs — National Center for PTSD: PTSD Basics.</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3181836/" rel="noopener noreferrer" target="_blank">Bremner JD (2006). Traumatic stress: effects on the brain. <em>Dialogues in Clinical Neuroscience</em>.</a></li>
+</ul>
 
 </section><div class="thrv_wrapper thrive_prev_next tcb-compact-element tcb-local-vars-root" data-css="tve-u-172dc113ef3" data-ct="thrive_prev_next-qbebs7" data-ct-name="Previous Next Template 02" style="">
 <div class="thrive-colors-palette-config" style="display: none !important"></div>
@@ -944,70 +932,34 @@ gtag('js', new Date());
 <path d="M352 320c-22.608 0-43.387 7.819-59.79 20.895l-102.486-64.054a96.551 96.551 0 0 0 0-41.683l102.486-64.054C308.613 184.181 329.392 192 352 192c53.019 0 96-42.981 96-96S405.019 0 352 0s-96 42.981-96 96c0 7.158.79 14.13 2.276 20.841L155.79 180.895C139.387 167.819 118.608 160 96 160c-53.019 0-96 42.981-96 96s42.981 96 96 96c22.608 0 43.387-7.819 59.79-20.895l102.486 64.054A96.301 96.301 0 0 0 256 416c0 53.019 42.981 96 96 96s96-42.981 96-96-42.981-96-96-96z"></path>
 </svg></div><div class="thrv_wrapper thrv_text_element" data-css="tve-u-16f89e98101" style=""><p data-css="tve-u-16f89e87f26">share this</p></div><div class="thrv_wrapper thrv_social_custom thrv_social" data-counts="" data-css="tve-u-16f89e8f368" data-min_shares="0" style="">
 <div class="tve_social_items tve_social_custom tve_style_4 tve_social_cb">
-<div class="tve_s_item tve_s_fb_share" data-href="https://www.optionspa.com/how-much-does-tms-cost" data-label="Share" data-s="fb_share">
+<div class="tve_s_item tve_s_fb_share" data-href="https://www.optionspa.com/does-ptsd-cause-memory-loss" data-label="Share" data-s="fb_share">
 <a class="tve_s_link" href="javascript:void(0)"><span class="tve_s_icon thrv-svg-icon"><svg class="tcb-facebook" viewbox="0 0 16 28" xmlns="http://www.w3.org/2000/svg"><path d="M14.984 0.187v4.125h-2.453q-1.344 0-1.813 0.562t-0.469 1.687v2.953h4.578l-0.609 4.625h-3.969v11.859h-4.781v-11.859h-3.984v-4.625h3.984v-3.406q0-2.906 1.625-4.508t4.328-1.602q2.297 0 3.563 0.187z"></path></svg></span><span class="tve_s_text">Share</span><span class="tve_s_count">0</span></a>
-</div><div class="tve_s_item tve_s_t_share" data-href="https://www.optionspa.com/how-much-does-tms-cost" data-label="Tweet" data-s="t_share">
+</div><div class="tve_s_item tve_s_t_share" data-href="https://www.optionspa.com/does-ptsd-cause-memory-loss" data-label="Tweet" data-s="t_share">
 <a class="tve_s_link" href="javascript:void(0)"><span class="tve_s_icon thrv-svg-icon"><svg class="tcb-twitter" viewbox="0 0 26 28" xmlns="http://www.w3.org/2000/svg"><path d="M25.312 6.375q-1.047 1.531-2.531 2.609 0.016 0.219 0.016 0.656 0 2.031-0.594 4.055t-1.805 3.883-2.883 3.289-4.031 2.281-5.047 0.852q-4.234 0-7.75-2.266 0.547 0.063 1.219 0.063 3.516 0 6.266-2.156-1.641-0.031-2.938-1.008t-1.781-2.492q0.516 0.078 0.953 0.078 0.672 0 1.328-0.172-1.75-0.359-2.898-1.742t-1.148-3.211v-0.063q1.062 0.594 2.281 0.641-1.031-0.688-1.641-1.797t-0.609-2.406q0-1.375 0.688-2.547 1.891 2.328 4.602 3.727t5.805 1.555q-0.125-0.594-0.125-1.156 0-2.094 1.477-3.57t3.57-1.477q2.188 0 3.687 1.594 1.703-0.328 3.203-1.219-0.578 1.797-2.219 2.781 1.453-0.156 2.906-0.781z"></path></svg></span><span class="tve_s_text">Tweet</span><span class="tve_s_count">0</span></a>
-</div><div class="tve_s_item tve_s_pin_share" data-href="https://www.optionspa.com/how-much-does-tms-cost" data-label="Pin" data-s="pin_share">
+</div><div class="tve_s_item tve_s_pin_share" data-href="https://www.optionspa.com/does-ptsd-cause-memory-loss" data-label="Pin" data-s="pin_share">
 <a class="tve_s_link" href="javascript:void(0)"><span class="tve_s_icon thrv-svg-icon"><svg class="tcb-pinterest" viewbox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 0c-8.837 0-16 7.163-16 16 0 6.778 4.217 12.568 10.169 14.899-0.14-1.266-0.266-3.208 0.055-4.59 0.291-1.249 1.876-7.953 1.876-7.953s-0.479-0.958-0.479-2.375c0-2.225 1.29-3.886 2.895-3.886 1.365 0 2.024 1.025 2.024 2.254 0 1.373-0.874 3.425-1.325 5.327-0.377 1.593 0.799 2.892 2.369 2.892 2.844 0 5.030-2.999 5.030-7.327 0-3.831-2.753-6.509-6.683-6.509-4.552 0-7.225 3.415-7.225 6.943 0 1.375 0.53 2.85 1.191 3.651 0.131 0.158 0.15 0.297 0.111 0.459-0.121 0.506-0.391 1.593-0.444 1.815-0.070 0.293-0.232 0.355-0.535 0.214-1.998-0.93-3.248-3.852-3.248-6.198 0-5.047 3.667-9.682 10.572-9.682 5.55 0 9.864 3.955 9.864 9.241 0 5.514-3.477 9.952-8.302 9.952-1.621 0-3.145-0.842-3.667-1.837 0 0-0.802 3.055-0.997 3.803-0.361 1.39-1.337 3.132-1.989 4.195 1.497 0.463 3.088 0.713 4.738 0.713 8.836-0 16-7.163 16-16s-7.163-16-16-16z"></path></svg></span><span class="tve_s_text">Pin</span><span class="tve_s_count">0</span></a>
 </div>
 </div>
 </div></div>
 </div>
-<div class="thrv_wrapper thrv_text_element" data-css="tve-u-16f8a030d58" style=""><p data-css="tve-u-16f8a0331a3">Related Posts</p></div><div class="tcb-post-list tve-content-list thrv_wrapper" data-css="tve-u-16f8a014a2f" data-no_posts_text="There are no posts to display." data-pages_near_current="2" data-pagination-type="none" data-total_post_count="19" data-total_sticky_count="0" data-type="grid"><article class="post-8629 post type-post status-publish format-standard has-post-thumbnail hentry category-tms-therapy category-spravato post-wrapper thrv_wrapper thrive-animated-item" data-id="8629" data-selector=".post-wrapper" id="post-8629"><style class="tcb-post-list-dynamic-style" type="text/css">@media (min-width: 300px){.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list #post-8629 [data-css="tve-u-16f8a014a35"]{background-image: url("wp-content/uploads/2026/06/Jun-12-2026-02_07_51-PM-300x200.png") !important;}}</style>
-<div class="thrv_wrapper thrv-columns" data-css="tve-u-16f8a014a32" style="--tcb-col-el-width: 0;"><div class="tcb-flex-row v-2 tcb-mobile-no-wrap m-edit tcb--cols--2" data-css="tve-u-16f8a014a33"><div class="tcb-flex-col"><div class="tcb-col"><a class="tve-dynamic-link" data-shortcode-id="4187" dynamic-postlink="tcb_post_the_permalink" href="psychiatrists-for-adhd-diagnosis"><div class="thrv_wrapper thrv_contentbox_shortcode thrv-content-box tve-elem-default-pad tcb-local-vars-root" data-css="tve-u-16f8a014a34">
+<div class="thrv_wrapper thrv_text_element" data-css="tve-u-16f8a030d58" style=""><p data-css="tve-u-16f8a0331a3">Related Posts</p></div><div class="tcb-post-list tve-content-list thrv_wrapper" data-css="tve-u-16f8a014a2f" data-no_posts_text="There are no posts to display." data-pages_near_current="2" data-pagination-type="none" data-total_post_count="3" data-total_sticky_count="0" data-type="grid"><article class="post type-post status-publish format-standard has-post-thumbnail post-wrapper thrv_wrapper thrive-animated-item" data-selector=".post-wrapper" id="post-rp-1"><style class="tcb-post-list-dynamic-style" type="text/css">@media (min-width: 300px){.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list #post-rp-1 [data-css="tve-u-16f8a014a35"]{background-image: url("wp-content/uploads/2026/09/how-long-does-a-psychological-evaluation-take.webp") !important;}}</style>
+<div class="thrv_wrapper thrv-columns" data-css="tve-u-16f8a014a32" style="--tcb-col-el-width: 0;"><div class="tcb-flex-row v-2 tcb-mobile-no-wrap m-edit tcb--cols--2" data-css="tve-u-16f8a014a33"><div class="tcb-flex-col"><div class="tcb-col"><a class="tve-dynamic-link" data-shortcode-id="4187" dynamic-postlink="tcb_post_the_permalink" href="how-long-does-a-psychological-evaluation-take"><div class="thrv_wrapper thrv_contentbox_shortcode thrv-content-box tve-elem-default-pad tcb-local-vars-root" data-css="tve-u-16f8a014a34">
 <div class="tve-content-box-background" data-css="tve-u-16f8a014a35" style=""></div>
 <div class="tve-cb" data-css="tve-u-16f8a014a36"></div>
-</div></a></div></div><div class="tcb-flex-col"><div class="tcb-col">
-<div class="tcb-post-read-more thrv_wrapper tcb-with-icon tcb-flip tve_ea_thrive_animation tve_anim_forward" data-css="tve-u-16f8a014a37" data-tcb_hover_state_parent="" style="">
-<a class="tcb-button-link tcb-post-read-more-link tve_evt_manager_listen tve_et_mouseover" data-tcb-events='__TCB_EVENT_[{"t":"mouseover","config":{"anim":"forward","loop":1},"a":"thrive_animation"}]_TNEVE_BCT__' href="psychiatrists-for-adhd-diagnosis"><span class="tcb-button-icon" style="">
-<div class="thrv_wrapper thrv_icon tve_no_drag tve_no_icons tcb-icon-inherit-style tcb-icon-display"><svg class="tcb-icon" data-id="icon-angle-right-light" data-name="" viewbox="0 0 192 512">
-<path d="M166.9 264.5l-117.8 116c-4.7 4.7-12.3 4.7-17 0l-7.1-7.1c-4.7-4.7-4.7-12.3 0-17L127.3 256 25.1 155.6c-4.7-4.7-4.7-12.3 0-17l7.1-7.1c4.7-4.7 12.3-4.7 17 0l117.8 116c4.6 4.7 4.6 12.3-.1 17z"></path>
-</svg></div>
-</span>
-<span class="tcb-button-texts" style="">
-<span class="tcb-button-text thrv-inline-text show-placeholder" style=""><br/></span>
-</span>
-</a>
-</div>
-</div></div></div></div>
-<h2 class="tcb-post-title tcb-shortcode thrv_wrapper" data-css="tve-u-16f8a014a38"><a data-css="tve-u-16f8a014a38" href="psychiatrists-for-adhd-diagnosis" title="Psychiatrists for ADHD Diagnosis: Comprehensive Evaluation &amp; Treatment">Psychiatrists for ADHD Diagnosis: Comprehensive Evaluation &amp; Treatment</a></h2>
-</article><article class="post-8578 post type-post status-publish format-standard has-post-thumbnail hentry category-tms-therapy post-wrapper thrv_wrapper thrive-animated-item" data-id="8578" data-selector=".post-wrapper" id="post-8578"><style class="tcb-post-list-dynamic-style" type="text/css">@media (min-width: 300px){.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list #post-8578 [data-css="tve-u-16f8a014a35"]{background-image: url("wp-content/uploads/2025/12/2149175160.webp") !important;}}</style>
-<div class="thrv_wrapper thrv-columns" data-css="tve-u-16f8a014a32" style="--tcb-col-el-width: 0;"><div class="tcb-flex-row v-2 tcb-mobile-no-wrap m-edit tcb--cols--2" data-css="tve-u-16f8a014a33"><div class="tcb-flex-col"><div class="tcb-col"><a class="tve-dynamic-link" data-shortcode-id="4187" dynamic-postlink="tcb_post_the_permalink" href="when-to-talk-to-a-mental-health-professional"><div class="thrv_wrapper thrv_contentbox_shortcode thrv-content-box tve-elem-default-pad tcb-local-vars-root" data-css="tve-u-16f8a014a34">
+</div></a></div></div><div class="tcb-flex-col"><div class="tcb-col"></div></div></div></div>
+<h2 class="tcb-post-title tcb-shortcode thrv_wrapper" data-css="tve-u-16f8a014a38"><a data-css="tve-u-16f8a014a38" href="how-long-does-a-psychological-evaluation-take" title="How Long Does a Psychological Evaluation Take? What to Know">How Long Does a Psychological Evaluation Take? What to Know</a></h2>
+</article><article class="post type-post status-publish format-standard has-post-thumbnail post-wrapper thrv_wrapper thrive-animated-item" data-selector=".post-wrapper" id="post-rp-2"><style class="tcb-post-list-dynamic-style" type="text/css">@media (min-width: 300px){.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list #post-rp-2 [data-css="tve-u-16f8a014a35"]{background-image: url("wp-content/uploads/2026/03/Gemini_Generated_Image_ajt5kbajt5kbajt5.webp") !important;}}</style>
+<div class="thrv_wrapper thrv-columns" data-css="tve-u-16f8a014a32" style="--tcb-col-el-width: 0;"><div class="tcb-flex-row v-2 tcb-mobile-no-wrap m-edit tcb--cols--2" data-css="tve-u-16f8a014a33"><div class="tcb-flex-col"><div class="tcb-col"><a class="tve-dynamic-link" data-shortcode-id="4187" dynamic-postlink="tcb_post_the_permalink" href="treatment-for-psychological-abuse-therapy-options-and-steps-to-heal"><div class="thrv_wrapper thrv_contentbox_shortcode thrv-content-box tve-elem-default-pad tcb-local-vars-root" data-css="tve-u-16f8a014a34">
 <div class="tve-content-box-background" data-css="tve-u-16f8a014a35" style=""></div>
 <div class="tve-cb" data-css="tve-u-16f8a014a36"></div>
-</div></a></div></div><div class="tcb-flex-col"><div class="tcb-col">
-<div class="tcb-post-read-more thrv_wrapper tcb-with-icon tcb-flip tve_ea_thrive_animation tve_anim_forward" data-css="tve-u-16f8a014a37" data-tcb_hover_state_parent="" style="">
-<a class="tcb-button-link tcb-post-read-more-link tve_evt_manager_listen tve_et_mouseover" data-tcb-events='__TCB_EVENT_[{"t":"mouseover","config":{"anim":"forward","loop":1},"a":"thrive_animation"}]_TNEVE_BCT__' href="when-to-talk-to-a-mental-health-professional"><span class="tcb-button-icon" style="">
-<div class="thrv_wrapper thrv_icon tve_no_drag tve_no_icons tcb-icon-inherit-style tcb-icon-display"><svg class="tcb-icon" data-id="icon-angle-right-light" data-name="" viewbox="0 0 192 512">
-<path d="M166.9 264.5l-117.8 116c-4.7 4.7-12.3 4.7-17 0l-7.1-7.1c-4.7-4.7-4.7-12.3 0-17L127.3 256 25.1 155.6c-4.7-4.7-4.7-12.3 0-17l7.1-7.1c4.7-4.7 12.3-4.7 17 0l117.8 116c4.6 4.7 4.6 12.3-.1 17z"></path>
-</svg></div>
-</span>
-<span class="tcb-button-texts" style="">
-<span class="tcb-button-text thrv-inline-text show-placeholder" style=""><br/></span>
-</span>
-</a>
-</div>
-</div></div></div></div>
-<h2 class="tcb-post-title tcb-shortcode thrv_wrapper" data-css="tve-u-16f8a014a38"><a data-css="tve-u-16f8a014a38" href="when-to-talk-to-a-mental-health-professional" title="When to Talk to a Mental Health Professional">When to Talk to a Mental Health Professional</a></h2>
-</article><article class="post-8521 post type-post status-publish format-standard has-post-thumbnail hentry category-depression tag-tms-therapy-for-depression tag-tms-therapy-in-reading tag-transcranial-magnetic-stimulation post-wrapper thrv_wrapper thrive-animated-item" data-id="8521" data-selector=".post-wrapper" id="post-8521"><style class="tcb-post-list-dynamic-style" type="text/css">@media (min-width: 300px){.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list #post-8521 [data-css="tve-u-16f8a014a35"]{background-image: url("wp-content/uploads/2025/08/Mental-Health.jpg") !important;}}</style>
-<div class="thrv_wrapper thrv-columns" data-css="tve-u-16f8a014a32" style="--tcb-col-el-width: 0;"><div class="tcb-flex-row v-2 tcb-mobile-no-wrap m-edit tcb--cols--2" data-css="tve-u-16f8a014a33"><div class="tcb-flex-col"><div class="tcb-col"><a class="tve-dynamic-link" data-shortcode-id="4187" dynamic-postlink="tcb_post_the_permalink" href="10-symptoms-you-may-need-mental-health-treatment"><div class="thrv_wrapper thrv_contentbox_shortcode thrv-content-box tve-elem-default-pad tcb-local-vars-root" data-css="tve-u-16f8a014a34">
+</div></a></div></div><div class="tcb-flex-col"><div class="tcb-col"></div></div></div></div>
+<h2 class="tcb-post-title tcb-shortcode thrv_wrapper" data-css="tve-u-16f8a014a38"><a data-css="tve-u-16f8a014a38" href="treatment-for-psychological-abuse-therapy-options-and-steps-to-heal" title="Treatment for Psychological Abuse: Therapy Options and Steps to Heal">Treatment for Psychological Abuse: Therapy Options and Steps to Heal</a></h2>
+</article><article class="post type-post status-publish format-standard has-post-thumbnail post-wrapper thrv_wrapper thrive-animated-item" data-selector=".post-wrapper" id="post-rp-3"><style class="tcb-post-list-dynamic-style" type="text/css">@media (min-width: 300px){.tve-theme-2972 .content-section [data-css="tve-u-16f8a014a2f"].tcb-post-list #post-rp-3 [data-css="tve-u-16f8a014a35"]{background-image: url("wp-content/uploads/2026/09/does-anxiety-get-worse-over-time.jpg") !important;}}</style>
+<div class="thrv_wrapper thrv-columns" data-css="tve-u-16f8a014a32" style="--tcb-col-el-width: 0;"><div class="tcb-flex-row v-2 tcb-mobile-no-wrap m-edit tcb--cols--2" data-css="tve-u-16f8a014a33"><div class="tcb-flex-col"><div class="tcb-col"><a class="tve-dynamic-link" data-shortcode-id="4187" dynamic-postlink="tcb_post_the_permalink" href="does-anxiety-get-worse-over-time"><div class="thrv_wrapper thrv_contentbox_shortcode thrv-content-box tve-elem-default-pad tcb-local-vars-root" data-css="tve-u-16f8a014a34">
 <div class="tve-content-box-background" data-css="tve-u-16f8a014a35" style=""></div>
 <div class="tve-cb" data-css="tve-u-16f8a014a36"></div>
-</div></a></div></div><div class="tcb-flex-col"><div class="tcb-col">
-<div class="tcb-post-read-more thrv_wrapper tcb-with-icon tcb-flip tve_ea_thrive_animation tve_anim_forward" data-css="tve-u-16f8a014a37" data-tcb_hover_state_parent="" style="">
-<a class="tcb-button-link tcb-post-read-more-link tve_evt_manager_listen tve_et_mouseover" data-tcb-events='__TCB_EVENT_[{"t":"mouseover","config":{"anim":"forward","loop":1},"a":"thrive_animation"}]_TNEVE_BCT__' href="10-symptoms-you-may-need-mental-health-treatment"><span class="tcb-button-icon" style="">
-<div class="thrv_wrapper thrv_icon tve_no_drag tve_no_icons tcb-icon-inherit-style tcb-icon-display"><svg class="tcb-icon" data-id="icon-angle-right-light" data-name="" viewbox="0 0 192 512">
-<path d="M166.9 264.5l-117.8 116c-4.7 4.7-12.3 4.7-17 0l-7.1-7.1c-4.7-4.7-4.7-12.3 0-17L127.3 256 25.1 155.6c-4.7-4.7-4.7-12.3 0-17l7.1-7.1c4.7-4.7 12.3-4.7 17 0l117.8 116c4.6 4.7 4.6 12.3-.1 17z"></path>
-</svg></div>
-</span>
-<span class="tcb-button-texts" style="">
-<span class="tcb-button-text thrv-inline-text show-placeholder" style=""><br/></span>
-</span>
-</a>
-</div>
-</div></div></div></div>
-<h2 class="tcb-post-title tcb-shortcode thrv_wrapper" data-css="tve-u-16f8a014a38"><a data-css="tve-u-16f8a014a38" href="10-symptoms-you-may-need-mental-health-treatment" title="10 Symptoms You May Need Mental Health Treatment">10 Symptoms You May Need Mental Health Treatment</a></h2>
+</div></a></div></div><div class="tcb-flex-col"><div class="tcb-col"></div></div></div></div>
+<h2 class="tcb-post-title tcb-shortcode thrv_wrapper" data-css="tve-u-16f8a014a38"><a data-css="tve-u-16f8a014a38" href="does-anxiety-get-worse-over-time" title="Does Anxiety Get Worse Over Time? Causes &amp; Treatment">Does Anxiety Get Worse Over Time? Causes &amp; Treatment</a></h2>
 </article></div>
 <grammarly-extension-vbars class="dnXmp" data-grammarly-shadow-root="true" style="display: contents; --rem: 16;"></grammarly-extension-vbars><grammarly-extension-vbars class="dnXmp" data-grammarly-shadow-root="true" style="display: contents; --rem: 16;"></grammarly-extension-vbars><div class="thrv_wrapper thrv_text_element"><div class="tcb-plain-text"><span class="thrive-shortcode-content" data-attr-date-format="F j, Y" data-attr-date-format-select="F j, Y" data-attr-show-time="0" data-attr-time-format="" data-attr-time-format-select="g:i a" data-attr-type="published" data-extra_key="" data-option-inline="1" data-shortcode="tcb_post_published_date" data-shortcode-name="Post date">September 23, 2026 </span></div></div></div></div><aside class="theme-section sidebar-section" data-display-type="" id="theme-sidebar-section" role="complementary"><div class="section-background"></div><div class="section-content"><button class="tve-sidebar-close-icon"><svg class="tcb-icon" data-id="icon-close-solid" data-name="" viewbox="0 0 24 24"><path d="M19,6.41L17.59,5L12,10.59L6.41,5L5,6.41L10.59,12L5,17.59L6.41,19L12,13.41L17.59,19L19,17.59L13.41,12L19,6.41Z"></path></svg></button><div class="thrv_wrapper thrv-search-form" data-css="" data-ct="search_form-56234" data-ct-name="Default Template" data-display-d="none" data-list="" data-position-d="left" data-tcb-events=""><form action="./" class="tve-prevent-content-edit" method="get" role="search">
 <div class="thrv-sf-submit" data-button-layout="icon_text" data-css="">
@@ -1400,18 +1352,18 @@ if(ThriveComments.settings.tcm_vote_type != 'no_vote' && (comment.get('comment_a
 <div class="tcm-dropdown-content">
 <div class="tcm-dropdown-element">
 <a href="https://www.facebook.com/share.php" class="tcm-fb-icon tcm-share-facebook"
-data-url="https://www.optionspa.com/how-much-does-tms-cost/#comments/<#= comment.get('comment_ID') #>">
+data-url="https://www.optionspa.com/does-ptsd-cause-memory-loss/#comments/<#= comment.get('comment_ID') #>">
 Facebook						</a>
 </div>
 <div class="tcm-dropdown-element">
 <a href="https://twitter.com/intent/tweet" class="tcm-tw-icon tcm-share-twitter"
-data-url="https://www.optionspa.com/how-much-does-tms-cost/#comments/<#= comment.get('comment_ID') #>">
+data-url="https://www.optionspa.com/does-ptsd-cause-memory-loss/#comments/<#= comment.get('comment_ID') #>">
 X						</a>
 </div>
 <div class="tcm-dropdown-element tcm-copy-input-content">
 <a id="tcm-click-to-copy"
 class="tcm-left  tcm-copy-url tcm-cu-icon"
-href="javascript:void(0)" data-clipboard-text="https://www.optionspa.com/how-much-does-tms-cost/#comments/<#= comment.get('comment_ID') #>">
+href="javascript:void(0)" data-clipboard-text="https://www.optionspa.com/does-ptsd-cause-memory-loss/#comments/<#= comment.get('comment_ID') #>">
 <#= ThriveComments.util.render_label('copy_url') #>
 </a>
 </div>
@@ -1870,7 +1822,7 @@ var tve_dash_front = {"ajaxurl":"https://www.optionspa.com/wp-admin/admin-ajax.p
 <script id="backbone-js" src="wp-includes/js/backbone.min__qaff7fff4.js" type="text/javascript" defer></script>
 <script id="tcm-frontend-js-js-extra" type="text/javascript">
 /* <![CDATA[ */
-var ThriveComments = {"current_user":{"photo_url":"wp-content/plugins/thrive-comments/assets/images/placeholder_avatar_icon.svg","is_admin":false},"translations":{"isRequired":"Please enter a valid email address","author_name_required":"Please add your name before submitting the comment","comment_content_missing":"Please add your comment text in the field below","choose_avatar":"Choose an avatar","choose_avatar_button":"Select","settings_saved_success_toast":"Settings saved successfully.","settings_saved_fail_toast":"There seems to be a problem in changing the settings. Please, try again and if the error persists contact our support team.","options_saved_success_toast":"Option changed successfully.","options_saved_fail_toast":"There seems to be a problem in changing this option. Please, try again and if the error persists contact our support team.","comments_saved_error":"There was a problem in saving your comment. Please, try again!.","tcm_duplicate_comment_error":"Duplicate comment detected, it looks as though you've already said that!","tcm_get_comments_error":"The comments could not be retrieved","change_image":"Change image","choose_image":"Choose image","default_avatar":"Selected image: default placeholder","selected_image":"Selected image","comment_to_fast":"You are posting comments too quickly. Slow down.","link_copied":"Link copied to clipboard","conversion_leads_availabe":"Option available only if you have ","conversion_leads_installed":"installed","badge_default_title":"Badge title","badge_no_empty_name":"Badge name field can't be empty","badge_reaches_only_number":"Reaches input can only be a positive number and can't be empty.","badge_select_image":"Please select a badge image before saving","badge_same_settings":"You have already set a badge with the same conditions.","approved":"Approved","unapproved":"Unapproved","reply_needed":"Reply Needed","not_reply_needed":"No Reply Needed","spam":"spam","trash":"trash","entire_website":"Entire Website","reply_failed":"Failed to submit reply!","label_enabled":"Enabled","label_disabled":"Disabled","invalid_website_url":"Invalid website url","accept_privacy_checkbox":"Please accept the privacy checkbox","email_copied":"Email copied to clipboard","autolink_added":"Auto-Link added successfully!","autolink_changed":"Changes on Auto-Link were saved successfully!","autolink_error":"Error while creating Auto-Link!","copy_input":"Copied","tcb_prevent_insert_element":"You cannot add two Thrive Comments sections on the same page","comment_by":"Comment by","moderation_approved":"was approved","moderation_unapproved":"was unapproved","moderation_no_replied":"was marked as No Reply Needed","moderation_replied":"was replied","moderation_featured":"was marked as Featured comment","moderation_no_featured":"is no longer featured","moderation_delegate":"was delegated to","moderation_not_spam":"is not spam","moderation_spam":"was marked as spam","moderation_trash":"was marked as trash","moderation_restored":"was restored","approve_text":"Approve","unapprove_text":"Unapprove","feature_text":"Feature","stop_feature_text":"Stop Featuring","spam_text":"Mark as Spam","trash_text":"Mark as Trash","comment_sending":"Sending...","comment_pending":"Pending...","nr_votes":"Number of Votes","nr_comments":"Number of Comments","moderation_expand":"Expand","moderation_error":"Error encountered for the following action","edit":"Edit","delegate":"Delegate","reply":"Reply","no_reply_needed":"No Reply Needed","error":"Error","see_comment_reply":"Click here to see the reply.","see_comment_edit":"Click here to see the edited comment."},"nonce":"52d3aee43c","routes":{"comments":"https://www.optionspa.com/wp-json/tcm/v1/comments","gravatar":"https://www.optionspa.com/wp-json/tcm/v1/comments/gravatar","live_update":"https://www.optionspa.com/wp-json/tcm/v1/comments/live_update","update_post_subscriber":"https://www.optionspa.com/wp-json/tcm/v1/comments/update_post_subscriber","generate_nonce":"https://www.optionspa.com/wp-admin/admin-ajax.php"},"post":{"ID":5522,"post_author":"4","post_date":"2026-03-21 06:20:25","post_title":"How Much Does TMS Cost? A Complete Guide to Pricing in 2026","post_excerpt":"","post_status":"publish","comment_status":"open","post_name":"how-much-does-tms-cost","to_ping":"","pinged":"","post_parent":0,"guid":"https://www.optionspa.com/how-much-does-tms-cost","menu_order":0,"post_type":"post","post_mime_type":"","comment_count":"0","filter":"raw","featured_image":"wp-content/uploads/2026/03/Gemini_Generated_Image_70e9an70e9an70e9.webp","permalink":"https://www.optionspa.com/how-much-does-tms-cost","ancestors":[],"post_category":[39],"tags_input":["Options Psychiatry","tms therapy for depression","TMS Therapy in Reading","transcranial magnetic stimulation","treatment resistant depression"]},"related_posts":[{"post_id":8629,"post_title":"Psychiatrists for ADHD Diagnosis: Comprehensive Evaluation &amp; Treatment","guid":"https://www.optionspa.com/tms-therapy-vs-spravato","featured_image":"wp-content/uploads/2026/06/Jun-12-2026-02_07_51-PM.webp"},{"post_id":8578,"post_title":"When to Talk to a Mental Health Professional","guid":"https://www.optionspa.com/tms-therapy-side-effects-explained","featured_image":"wp-content/uploads/2026/05/ChatGPT-Image-May-20-2026-12_59_54-PM.webp"},{"post_id":8521,"post_title":"10 Symptoms You May Need Mental Health Treatment","guid":"https://www.optionspa.com/tms-for-bipolar-depression","featured_image":"wp-content/uploads/2026/05/ChatGPT-Image-May-5-2026-03_12_13-PM.webp"},{"post_id":5752,"post_title":"What Are TMS Treatments? A Complete Guide for Reading Residents","guid":"https://www.optionspa.com/what-are-tms-treatments-a-complete-guide-reading-pa","featured_image":"wp-content/uploads/2026/04/Gemini_Generated_Image_iqux5ziqux5ziqux.webp"}],"const":{"toast_timeout":4000,"wp_content":"https://www.optionspa.com/wp-content/","ajax_dash":["tcm_ajax_dash"],"site_url":"https://www.optionspa.com","post_url":"https://www.optionspa.com/how-much-does-tms-cost","moderation":{"approve":"approved","unapprove":"hold","spam":"spam","unspam":"unspam","trash":"trash","untrash":"untrash","unreplied":"tcm_unreplied","tcm_delegate":"tcm_delegate","tcm_featured":"tcm_featured","tcm_keyboard_tooltip":"tcm_display_keyboard_notification_tooltip","featured":1,"not_featured":0}},"settings":{"activate_comments":1,"comment_registration":"0","close_comments_for_old_posts":"0","close_comments_days_old":"14","comments_per_page":"50","page_comments":"0","is_dynamic":0,"comment_order":"asc","gravatar_active":1,"tcm_default_picture":"","powered_by":1,"comment_date":"1","share_individual_comments":1,"comment_style_template":1,"lazy_load":1,"lazy_load_avatar":0,"tcm_labels_option":{"number_of_comments":{"default":"{number_of_comments} comments","text":"{number_of_comments} comments"},"show_comments_first":{"default":"{dropdown_option} comments first","text":"{dropdown_option} comments first"},"newest":{"default":"Newest","text":"Newest"},"oldest":{"default":"Oldest","text":"Oldest"},"top_rated":{"default":"Top rated","text":"Top rated"},"enter_comment":{"default":"Enter your comment...","text":"Enter your comment..."},"load_comments":{"default":"Load more comments","text":"Load more comments"},"add_comment":{"default":"Add your comment...","text":"Add your comment..."},"reply_to_user":{"default":"Reply to {username}","text":"Reply to {username}"},"commenting_as":{"default":"Commenting as {username}","text":"Commenting as {username}"},"social_account":{"default":"Log in with:","text":"Log in with:"},"guest_comment":{"default":"Comment as a guest:","text":"Comment as a guest:"},"name":{"default":"Name","text":"Name"},"email":{"default":"Email (not displayed publicly)","text":"Email (not displayed publicly)"},"website":{"default":"Website","text":"Website"},"submit_comment":{"default":"Submit comment","text":"Submit comment"},"vote":{"default":"Vote:","text":"Vote:"},"share":{"default":"Share","text":"Share"},"copy_url":{"default":"Copy link to comment","text":"Copy link to comment"},"close_comments":{"default":"Comments are closed","text":"Comments are closed"},"email_address":{"default":"Email address","text":"Email address"},"subscribe":{"default":"Subscribe to comments","text":"Subscribe to comments"},"unsubscribe":{"default":"Unsubscribe","text":"Unsubscribe"},"logout_change":{"default":"Logout/Change","text":"Logout/Change"},"login_on_website":{"default":"Login on website","text":"Login on website"},"signin_facebook":{"default":"Sign in with Facebook","text":"Sign in with Facebook"},"signin_google":{"default":"Sign in with Google","text":"Sign in with Google"},"comment_content_missing":{"default":"Please add your comment text in the field below","text":"Please add your comment text in the field below"},"author_name_required":{"default":"Please add your name before submitting the comment","text":"Please add your name before submitting the comment"},"isRequired":{"default":"Please enter a valid email address","text":"Please enter a valid email address"},"need_register":{"default":"The comment could not be saved. You must be registered in order to comment","text":"The comment could not be saved. You must be registered in order to comment"},"login_submit_comment":{"default":"You need to be logged in to submit a comment","text":"You need to be logged in to submit a comment"},"comment_duplicate":{"default":"Duplicate comment detected, it looks as though you've already said that!","text":"Duplicate comment detected, it looks as though you've already said that!"},"comment_flood":{"default":"You are posting comments too quickly. Slow down.","text":"You are posting comments too quickly. Slow down."},"spam_comment":{"default":"Your comment was marked as spam","text":"Your comment was marked as spam"},"rest_cookie_invalid_nonce":{"default":"Cookie nonce is invalid","text":"Cookie nonce is invalid"},"tcm_receive_notifications":{"default":"Notify me when someone replies to my comment","text":"Notify me when someone replies to my comment"},"remember_me":{"default":"Save the details above in this browser for the next time I comment","text":"Save the details above in this browser for the next time I comment"},"storing_consent":{"default":"By using this form you agree with the storage and handling of your data by this website","text":"By using this form you agree with the storage and handling of your data by this website"}},"tcm_color_picker_value":"#03a9f4","tcm_notification_labels":{"email_subject":{"default":"New reply to your comment {comment_start}","text":"New reply to your comment {comment_start}"},"content_title":{"default":"A reply to your comment was posted on {site_title}","text":"A reply to your comment was posted on {site_title}"},"comment_posted":{"default":"Comment posted on {site_title}","text":"Comment posted on {site_title}"},"reply_to":{"default":"Reply to {source_commenter_name}","text":"Reply to {source_commenter_name}"},"signed_up":{"default":"You are signed up to be notified of replies to your comment on {source_page}","text":"You are signed up to be notified of replies to your comment on {source_page}"},"unsubscribe":{"default":"You can {unsubscribe_link} from these notifications. Please note that this will unsubscribe you only from this notification thread. If you have signed up to receive notifications to other comments or comment threads on {site_title}, you will still receive those.","text":"You can {unsubscribe_link} from these notifications. Please note that this will unsubscribe you only from this notification thread. If you have signed up to receive notifications to other comments or comment threads on {site_title}, you will still receive those."},"replied_comment":{"default":"{source_commenter_name} wrote this reply in response to the comment by {comment_author} on {source_page}","text":"{source_commenter_name} wrote this reply in response to the comment by {comment_author} on {source_page}"},"unsubscribe_text":{"default":"click here to unsubscribe","text":"click here to unsubscribe"},"post_email_subject":{"default":"New comment posted on {source_page}","text":"New comment posted on {source_page}"},"post_content_title":{"default":"A new comment was posted on {site_title}","text":"A new comment was posted on {site_title}"},"post_comment_posted":{"default":"Comment posted on {site_title}","text":"Comment posted on {site_title}"},"post_reply_to":{"default":"Reply to {source_commenter_name}","text":"Reply to {source_commenter_name}"},"post_signed_up":{"default":"You are signed up to be notified of replies to your comment on {source_page}","text":"You are signed up to be notified of replies to your comment on {source_page}"},"post_unsubscribe":{"default":"You can {unsubscribe_link} from these notifications. Please note that this will unsubscribe you only from this notification  thread. If you have signed up to receive notifications to other comments or comment threads on {site_title}, you will still receive those.","text":"You can {unsubscribe_link} from these notifications. Please note that this will unsubscribe you only from this notification  thread. If you have signed up to receive notifications to other comments or comment threads on {site_title}, you will still receive those."},"post_unsubscribe_text":{"default":"click here to unsubscribe","text":"click here to unsubscribe"}},"tcm_keywords":"","tcm_live_update":0,"tcm_live_update_refresh_rate":20,"tcm_enable_social_signin":0,"tcm_show_url":1,"login_activation":0,"tcm_badges":"","tcm_badges_option":false,"tcm_badges_custom_images":"","tcm_voting_only_register":false,"tcm_conversion":"","tcm_roles":"","tcm_mod_administrator":"1","tcm_mod_editor":"1","tcm_mod_author":"1","tcm_mod_contributor":"0","tcm_mod_subscriber":"0","tcm_exclude_moderators":0,"tcm_vote_type":"no_vote","tcm_email_service":"","tcm_api_status":{"facebook":1,"google":1,"facebook_api":0,"google_api":0},"badges_to_moderators":1,"tcm_mark_upvoted":1,"comment_moderation":"0","comment_max_links":"2","moderation_keys":"","tcm_meta_tags":0,"tcm_moderators_notifications":1,"remember_me":0,"storing_consent":0,"comment_previously_approved":"1","disallowed_keys":""},"close_comments":"","sorting":{"sort_name":"oldest","sort_field":"comment_ID","order":1},"tcm_customize_labels":{"number_of_comments":{"default":"{number_of_comments} comments","text":"{number_of_comments} comments"},"show_comments_first":{"default":"{dropdown_option} comments first","text":"{dropdown_option} comments first"},"newest":{"default":"Newest","text":"Newest"},"oldest":{"default":"Oldest","text":"Oldest"},"top_rated":{"default":"Top rated","text":"Top rated"},"enter_comment":{"default":"Enter your comment...","text":"Enter your comment..."},"load_comments":{"default":"Load more comments","text":"Load more comments"},"add_comment":{"default":"Add your comment...","text":"Add your comment..."},"reply_to_user":{"default":"Reply to {username}","text":"Reply to {username}"},"commenting_as":{"default":"Commenting as {username}","text":"Commenting as {username}"},"social_account":{"default":"Log in with:","text":"Log in with:"},"guest_comment":{"default":"Comment as a guest:","text":"Comment as a guest:"},"name":{"default":"Name","text":"Name"},"email":{"default":"Email (not displayed publicly)","text":"Email (not displayed publicly)"},"website":{"default":"Website","text":"Website"},"submit_comment":{"default":"Submit comment","text":"Submit comment"},"vote":{"default":"Vote:","text":"Vote:"},"share":{"default":"Share","text":"Share"},"copy_url":{"default":"Copy link to comment","text":"Copy link to comment"},"close_comments":{"default":"Comments are closed","text":"Comments are closed"},"email_address":{"default":"Email address","text":"Email address"},"subscribe":{"default":"Subscribe to comments","text":"Subscribe to comments"},"unsubscribe":{"default":"Unsubscribe","text":"Unsubscribe"},"logout_change":{"default":"Logout/Change","text":"Logout/Change"},"login_on_website":{"default":"Login on website","text":"Login on website"},"signin_facebook":{"default":"Sign in with Facebook","text":"Sign in with Facebook"},"signin_google":{"default":"Sign in with Google","text":"Sign in with Google"},"comment_content_missing":{"default":"Please add your comment text in the field below","text":"Please add your comment text in the field below"},"author_name_required":{"default":"Please add your name before submitting the comment","text":"Please add your name before submitting the comment"},"isRequired":{"default":"Please enter a valid email address","text":"Please enter a valid email address"},"need_register":{"default":"The comment could not be saved. You must be registered in order to comment","text":"The comment could not be saved. You must be registered in order to comment"},"login_submit_comment":{"default":"You need to be logged in to submit a comment","text":"You need to be logged in to submit a comment"},"comment_duplicate":{"default":"Duplicate comment detected, it looks as though you've already said that!","text":"Duplicate comment detected, it looks as though you've already said that!"},"comment_flood":{"default":"You are posting comments too quickly. Slow down.","text":"You are posting comments too quickly. Slow down."},"spam_comment":{"default":"Your comment was marked as spam","text":"Your comment was marked as spam"},"rest_cookie_invalid_nonce":{"default":"Cookie nonce is invalid","text":"Cookie nonce is invalid"},"tcm_receive_notifications":{"default":"Notify me when someone replies to my comment","text":"Notify me when someone replies to my comment"},"remember_me":{"default":"Save the details above in this browser for the next time I comment","text":"Save the details above in this browser for the next time I comment"},"storing_consent":{"default":"By using this form you agree with the storage and handling of your data by this website","text":"By using this form you agree with the storage and handling of your data by this website"}},"tcm_social_apis":{"facebook":[],"google":[]},"email_services":[],"tcm_accent_color":"#03a9f4","has_plugin_cache":"thrive-leads","default_author_picture_url":"wp-content/plugins/thrive-comments/assets/images/placeholder_avatar_icon.svg","recaptcha_enabled":"","recaptcha":{"site_key":""}};
+var ThriveComments = {"current_user":{"photo_url":"wp-content/plugins/thrive-comments/assets/images/placeholder_avatar_icon.svg","is_admin":false},"translations":{"isRequired":"Please enter a valid email address","author_name_required":"Please add your name before submitting the comment","comment_content_missing":"Please add your comment text in the field below","choose_avatar":"Choose an avatar","choose_avatar_button":"Select","settings_saved_success_toast":"Settings saved successfully.","settings_saved_fail_toast":"There seems to be a problem in changing the settings. Please, try again and if the error persists contact our support team.","options_saved_success_toast":"Option changed successfully.","options_saved_fail_toast":"There seems to be a problem in changing this option. Please, try again and if the error persists contact our support team.","comments_saved_error":"There was a problem in saving your comment. Please, try again!.","tcm_duplicate_comment_error":"Duplicate comment detected, it looks as though you've already said that!","tcm_get_comments_error":"The comments could not be retrieved","change_image":"Change image","choose_image":"Choose image","default_avatar":"Selected image: default placeholder","selected_image":"Selected image","comment_to_fast":"You are posting comments too quickly. Slow down.","link_copied":"Link copied to clipboard","conversion_leads_availabe":"Option available only if you have ","conversion_leads_installed":"installed","badge_default_title":"Badge title","badge_no_empty_name":"Badge name field can't be empty","badge_reaches_only_number":"Reaches input can only be a positive number and can't be empty.","badge_select_image":"Please select a badge image before saving","badge_same_settings":"You have already set a badge with the same conditions.","approved":"Approved","unapproved":"Unapproved","reply_needed":"Reply Needed","not_reply_needed":"No Reply Needed","spam":"spam","trash":"trash","entire_website":"Entire Website","reply_failed":"Failed to submit reply!","label_enabled":"Enabled","label_disabled":"Disabled","invalid_website_url":"Invalid website url","accept_privacy_checkbox":"Please accept the privacy checkbox","email_copied":"Email copied to clipboard","autolink_added":"Auto-Link added successfully!","autolink_changed":"Changes on Auto-Link were saved successfully!","autolink_error":"Error while creating Auto-Link!","copy_input":"Copied","tcb_prevent_insert_element":"You cannot add two Thrive Comments sections on the same page","comment_by":"Comment by","moderation_approved":"was approved","moderation_unapproved":"was unapproved","moderation_no_replied":"was marked as No Reply Needed","moderation_replied":"was replied","moderation_featured":"was marked as Featured comment","moderation_no_featured":"is no longer featured","moderation_delegate":"was delegated to","moderation_not_spam":"is not spam","moderation_spam":"was marked as spam","moderation_trash":"was marked as trash","moderation_restored":"was restored","approve_text":"Approve","unapprove_text":"Unapprove","feature_text":"Feature","stop_feature_text":"Stop Featuring","spam_text":"Mark as Spam","trash_text":"Mark as Trash","comment_sending":"Sending...","comment_pending":"Pending...","nr_votes":"Number of Votes","nr_comments":"Number of Comments","moderation_expand":"Expand","moderation_error":"Error encountered for the following action","edit":"Edit","delegate":"Delegate","reply":"Reply","no_reply_needed":"No Reply Needed","error":"Error","see_comment_reply":"Click here to see the reply.","see_comment_edit":"Click here to see the edited comment."},"nonce":"52d3aee43c","routes":{"comments":"https://www.optionspa.com/wp-json/tcm/v1/comments","gravatar":"https://www.optionspa.com/wp-json/tcm/v1/comments/gravatar","live_update":"https://www.optionspa.com/wp-json/tcm/v1/comments/live_update","update_post_subscriber":"https://www.optionspa.com/wp-json/tcm/v1/comments/update_post_subscriber","generate_nonce":"https://www.optionspa.com/wp-admin/admin-ajax.php"},"post":{"ID":5522,"post_author":"4","post_date":"2026-03-21 06:20:25","post_title":"Does PTSD Cause Memory Loss?","post_excerpt":"","post_status":"publish","comment_status":"open","post_name":"does-ptsd-cause-memory-loss","to_ping":"","pinged":"","post_parent":0,"guid":"https://www.optionspa.com/does-ptsd-cause-memory-loss","menu_order":0,"post_type":"post","post_mime_type":"","comment_count":"0","filter":"raw","featured_image":"wp-content/uploads/2026/09/does-ptsd-cause-memory-loss.webp","permalink":"https://www.optionspa.com/does-ptsd-cause-memory-loss","ancestors":[],"post_category":[39],"tags_input":["Options Psychiatry","tms therapy for depression","TMS Therapy in Reading","transcranial magnetic stimulation","treatment resistant depression"]},"related_posts":[{"post_id":8629,"post_title":"Psychiatrists for ADHD Diagnosis: Comprehensive Evaluation &amp; Treatment","guid":"https://www.optionspa.com/tms-therapy-vs-spravato","featured_image":"wp-content/uploads/2026/06/Jun-12-2026-02_07_51-PM.webp"},{"post_id":8578,"post_title":"When to Talk to a Mental Health Professional","guid":"https://www.optionspa.com/tms-therapy-side-effects-explained","featured_image":"wp-content/uploads/2026/05/ChatGPT-Image-May-20-2026-12_59_54-PM.webp"},{"post_id":8521,"post_title":"10 Symptoms You May Need Mental Health Treatment","guid":"https://www.optionspa.com/tms-for-bipolar-depression","featured_image":"wp-content/uploads/2026/05/ChatGPT-Image-May-5-2026-03_12_13-PM.webp"},{"post_id":5752,"post_title":"What Are TMS Treatments? A Complete Guide for Reading Residents","guid":"https://www.optionspa.com/what-are-tms-treatments-a-complete-guide-reading-pa","featured_image":"wp-content/uploads/2026/04/Gemini_Generated_Image_iqux5ziqux5ziqux.webp"}],"const":{"toast_timeout":4000,"wp_content":"https://www.optionspa.com/wp-content/","ajax_dash":["tcm_ajax_dash"],"site_url":"https://www.optionspa.com","post_url":"https://www.optionspa.com/does-ptsd-cause-memory-loss","moderation":{"approve":"approved","unapprove":"hold","spam":"spam","unspam":"unspam","trash":"trash","untrash":"untrash","unreplied":"tcm_unreplied","tcm_delegate":"tcm_delegate","tcm_featured":"tcm_featured","tcm_keyboard_tooltip":"tcm_display_keyboard_notification_tooltip","featured":1,"not_featured":0}},"settings":{"activate_comments":1,"comment_registration":"0","close_comments_for_old_posts":"0","close_comments_days_old":"14","comments_per_page":"50","page_comments":"0","is_dynamic":0,"comment_order":"asc","gravatar_active":1,"tcm_default_picture":"","powered_by":1,"comment_date":"1","share_individual_comments":1,"comment_style_template":1,"lazy_load":1,"lazy_load_avatar":0,"tcm_labels_option":{"number_of_comments":{"default":"{number_of_comments} comments","text":"{number_of_comments} comments"},"show_comments_first":{"default":"{dropdown_option} comments first","text":"{dropdown_option} comments first"},"newest":{"default":"Newest","text":"Newest"},"oldest":{"default":"Oldest","text":"Oldest"},"top_rated":{"default":"Top rated","text":"Top rated"},"enter_comment":{"default":"Enter your comment...","text":"Enter your comment..."},"load_comments":{"default":"Load more comments","text":"Load more comments"},"add_comment":{"default":"Add your comment...","text":"Add your comment..."},"reply_to_user":{"default":"Reply to {username}","text":"Reply to {username}"},"commenting_as":{"default":"Commenting as {username}","text":"Commenting as {username}"},"social_account":{"default":"Log in with:","text":"Log in with:"},"guest_comment":{"default":"Comment as a guest:","text":"Comment as a guest:"},"name":{"default":"Name","text":"Name"},"email":{"default":"Email (not displayed publicly)","text":"Email (not displayed publicly)"},"website":{"default":"Website","text":"Website"},"submit_comment":{"default":"Submit comment","text":"Submit comment"},"vote":{"default":"Vote:","text":"Vote:"},"share":{"default":"Share","text":"Share"},"copy_url":{"default":"Copy link to comment","text":"Copy link to comment"},"close_comments":{"default":"Comments are closed","text":"Comments are closed"},"email_address":{"default":"Email address","text":"Email address"},"subscribe":{"default":"Subscribe to comments","text":"Subscribe to comments"},"unsubscribe":{"default":"Unsubscribe","text":"Unsubscribe"},"logout_change":{"default":"Logout/Change","text":"Logout/Change"},"login_on_website":{"default":"Login on website","text":"Login on website"},"signin_facebook":{"default":"Sign in with Facebook","text":"Sign in with Facebook"},"signin_google":{"default":"Sign in with Google","text":"Sign in with Google"},"comment_content_missing":{"default":"Please add your comment text in the field below","text":"Please add your comment text in the field below"},"author_name_required":{"default":"Please add your name before submitting the comment","text":"Please add your name before submitting the comment"},"isRequired":{"default":"Please enter a valid email address","text":"Please enter a valid email address"},"need_register":{"default":"The comment could not be saved. You must be registered in order to comment","text":"The comment could not be saved. You must be registered in order to comment"},"login_submit_comment":{"default":"You need to be logged in to submit a comment","text":"You need to be logged in to submit a comment"},"comment_duplicate":{"default":"Duplicate comment detected, it looks as though you've already said that!","text":"Duplicate comment detected, it looks as though you've already said that!"},"comment_flood":{"default":"You are posting comments too quickly. Slow down.","text":"You are posting comments too quickly. Slow down."},"spam_comment":{"default":"Your comment was marked as spam","text":"Your comment was marked as spam"},"rest_cookie_invalid_nonce":{"default":"Cookie nonce is invalid","text":"Cookie nonce is invalid"},"tcm_receive_notifications":{"default":"Notify me when someone replies to my comment","text":"Notify me when someone replies to my comment"},"remember_me":{"default":"Save the details above in this browser for the next time I comment","text":"Save the details above in this browser for the next time I comment"},"storing_consent":{"default":"By using this form you agree with the storage and handling of your data by this website","text":"By using this form you agree with the storage and handling of your data by this website"}},"tcm_color_picker_value":"#03a9f4","tcm_notification_labels":{"email_subject":{"default":"New reply to your comment {comment_start}","text":"New reply to your comment {comment_start}"},"content_title":{"default":"A reply to your comment was posted on {site_title}","text":"A reply to your comment was posted on {site_title}"},"comment_posted":{"default":"Comment posted on {site_title}","text":"Comment posted on {site_title}"},"reply_to":{"default":"Reply to {source_commenter_name}","text":"Reply to {source_commenter_name}"},"signed_up":{"default":"You are signed up to be notified of replies to your comment on {source_page}","text":"You are signed up to be notified of replies to your comment on {source_page}"},"unsubscribe":{"default":"You can {unsubscribe_link} from these notifications. Please note that this will unsubscribe you only from this notification thread. If you have signed up to receive notifications to other comments or comment threads on {site_title}, you will still receive those.","text":"You can {unsubscribe_link} from these notifications. Please note that this will unsubscribe you only from this notification thread. If you have signed up to receive notifications to other comments or comment threads on {site_title}, you will still receive those."},"replied_comment":{"default":"{source_commenter_name} wrote this reply in response to the comment by {comment_author} on {source_page}","text":"{source_commenter_name} wrote this reply in response to the comment by {comment_author} on {source_page}"},"unsubscribe_text":{"default":"click here to unsubscribe","text":"click here to unsubscribe"},"post_email_subject":{"default":"New comment posted on {source_page}","text":"New comment posted on {source_page}"},"post_content_title":{"default":"A new comment was posted on {site_title}","text":"A new comment was posted on {site_title}"},"post_comment_posted":{"default":"Comment posted on {site_title}","text":"Comment posted on {site_title}"},"post_reply_to":{"default":"Reply to {source_commenter_name}","text":"Reply to {source_commenter_name}"},"post_signed_up":{"default":"You are signed up to be notified of replies to your comment on {source_page}","text":"You are signed up to be notified of replies to your comment on {source_page}"},"post_unsubscribe":{"default":"You can {unsubscribe_link} from these notifications. Please note that this will unsubscribe you only from this notification  thread. If you have signed up to receive notifications to other comments or comment threads on {site_title}, you will still receive those.","text":"You can {unsubscribe_link} from these notifications. Please note that this will unsubscribe you only from this notification  thread. If you have signed up to receive notifications to other comments or comment threads on {site_title}, you will still receive those."},"post_unsubscribe_text":{"default":"click here to unsubscribe","text":"click here to unsubscribe"}},"tcm_keywords":"","tcm_live_update":0,"tcm_live_update_refresh_rate":20,"tcm_enable_social_signin":0,"tcm_show_url":1,"login_activation":0,"tcm_badges":"","tcm_badges_option":false,"tcm_badges_custom_images":"","tcm_voting_only_register":false,"tcm_conversion":"","tcm_roles":"","tcm_mod_administrator":"1","tcm_mod_editor":"1","tcm_mod_author":"1","tcm_mod_contributor":"0","tcm_mod_subscriber":"0","tcm_exclude_moderators":0,"tcm_vote_type":"no_vote","tcm_email_service":"","tcm_api_status":{"facebook":1,"google":1,"facebook_api":0,"google_api":0},"badges_to_moderators":1,"tcm_mark_upvoted":1,"comment_moderation":"0","comment_max_links":"2","moderation_keys":"","tcm_meta_tags":0,"tcm_moderators_notifications":1,"remember_me":0,"storing_consent":0,"comment_previously_approved":"1","disallowed_keys":""},"close_comments":"","sorting":{"sort_name":"oldest","sort_field":"comment_ID","order":1},"tcm_customize_labels":{"number_of_comments":{"default":"{number_of_comments} comments","text":"{number_of_comments} comments"},"show_comments_first":{"default":"{dropdown_option} comments first","text":"{dropdown_option} comments first"},"newest":{"default":"Newest","text":"Newest"},"oldest":{"default":"Oldest","text":"Oldest"},"top_rated":{"default":"Top rated","text":"Top rated"},"enter_comment":{"default":"Enter your comment...","text":"Enter your comment..."},"load_comments":{"default":"Load more comments","text":"Load more comments"},"add_comment":{"default":"Add your comment...","text":"Add your comment..."},"reply_to_user":{"default":"Reply to {username}","text":"Reply to {username}"},"commenting_as":{"default":"Commenting as {username}","text":"Commenting as {username}"},"social_account":{"default":"Log in with:","text":"Log in with:"},"guest_comment":{"default":"Comment as a guest:","text":"Comment as a guest:"},"name":{"default":"Name","text":"Name"},"email":{"default":"Email (not displayed publicly)","text":"Email (not displayed publicly)"},"website":{"default":"Website","text":"Website"},"submit_comment":{"default":"Submit comment","text":"Submit comment"},"vote":{"default":"Vote:","text":"Vote:"},"share":{"default":"Share","text":"Share"},"copy_url":{"default":"Copy link to comment","text":"Copy link to comment"},"close_comments":{"default":"Comments are closed","text":"Comments are closed"},"email_address":{"default":"Email address","text":"Email address"},"subscribe":{"default":"Subscribe to comments","text":"Subscribe to comments"},"unsubscribe":{"default":"Unsubscribe","text":"Unsubscribe"},"logout_change":{"default":"Logout/Change","text":"Logout/Change"},"login_on_website":{"default":"Login on website","text":"Login on website"},"signin_facebook":{"default":"Sign in with Facebook","text":"Sign in with Facebook"},"signin_google":{"default":"Sign in with Google","text":"Sign in with Google"},"comment_content_missing":{"default":"Please add your comment text in the field below","text":"Please add your comment text in the field below"},"author_name_required":{"default":"Please add your name before submitting the comment","text":"Please add your name before submitting the comment"},"isRequired":{"default":"Please enter a valid email address","text":"Please enter a valid email address"},"need_register":{"default":"The comment could not be saved. You must be registered in order to comment","text":"The comment could not be saved. You must be registered in order to comment"},"login_submit_comment":{"default":"You need to be logged in to submit a comment","text":"You need to be logged in to submit a comment"},"comment_duplicate":{"default":"Duplicate comment detected, it looks as though you've already said that!","text":"Duplicate comment detected, it looks as though you've already said that!"},"comment_flood":{"default":"You are posting comments too quickly. Slow down.","text":"You are posting comments too quickly. Slow down."},"spam_comment":{"default":"Your comment was marked as spam","text":"Your comment was marked as spam"},"rest_cookie_invalid_nonce":{"default":"Cookie nonce is invalid","text":"Cookie nonce is invalid"},"tcm_receive_notifications":{"default":"Notify me when someone replies to my comment","text":"Notify me when someone replies to my comment"},"remember_me":{"default":"Save the details above in this browser for the next time I comment","text":"Save the details above in this browser for the next time I comment"},"storing_consent":{"default":"By using this form you agree with the storage and handling of your data by this website","text":"By using this form you agree with the storage and handling of your data by this website"}},"tcm_social_apis":{"facebook":[],"google":[]},"email_services":[],"tcm_accent_color":"#03a9f4","has_plugin_cache":"thrive-leads","default_author_picture_url":"wp-content/plugins/thrive-comments/assets/images/placeholder_avatar_icon.svg","recaptcha_enabled":"","recaptcha":{"site_key":""}};
 //# sourceURL=tcm-frontend-js-js-extra
 /* ]]> */
 </script>
@@ -1880,7 +1832,7 @@ var ThriveComments = {"current_user":{"photo_url":"wp-content/plugins/thrive-com
 <script id="elementor-frontend-modules-js" src="wp-content/plugins/elementor/assets/js/frontend-modules.min__q5be56f11.js" type="text/javascript" defer></script>
 <script id="elementor-frontend-js-before" type="text/javascript">
 /* <![CDATA[ */
-var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"3.35.3","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"e_pro_free_trial_popup":true,"nested-elements":true,"home_screen":true,"global_classes_should_enforce_capabilities":true,"e_variables":true,"cloud-library":true,"e_opt_in_v4_page":true,"e_components":true,"e_interactions":true,"e_editor_one":true,"import-export-customization":true},"urls":{"assets":"https:\/\/www.optionspa.com\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/www.optionspa.com\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/www.optionspa.com\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"7448d0d352"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":5513,"title":"How%20Much%20Does%20TMS%20Cost%20in%202026%3F%20Full%20Price%20Breakdown","excerpt":"","featuredImage":"wp-content/uploads/2026/03/Gemini_Generated_Image_70e9an70e9an70e9-1024x683.webp"}};
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"3.35.3","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"e_pro_free_trial_popup":true,"nested-elements":true,"home_screen":true,"global_classes_should_enforce_capabilities":true,"e_variables":true,"cloud-library":true,"e_opt_in_v4_page":true,"e_components":true,"e_interactions":true,"e_editor_one":true,"import-export-customization":true},"urls":{"assets":"https:\/\/www.optionspa.com\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/www.optionspa.com\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/www.optionspa.com\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"7448d0d352"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":5522,"title":"Does%20PTSD%20Cause%20Memory%20Loss%3F%20Symptoms%20%26%20Causes","excerpt":"","featuredImage":"wp-content/uploads/2026/09/does-ptsd-cause-memory-loss.webp"}};
 //# sourceURL=elementor-frontend-js-before
 /* ]]> */
 </script>
