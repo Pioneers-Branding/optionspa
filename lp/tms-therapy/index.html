@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+(function (w, d) {
+var choice = null;
+try { choice = w.localStorage.getItem('op_cookie_consent'); } catch (e) {}
+var granted = choice === 'granted';
+var queue = [];
+
+w.opConsent = {
+granted: function () { return granted; },
+onGrant: function (fn) {
+if (granted) { try { fn(); } catch (e) {} } else { queue.push(fn); }
+},
+_grant: function () {
+granted = true;
+while (queue.length) { try { queue.shift()(); } catch (e) {} }
+}
+};
+
+var state = granted ? 'granted' : 'denied';
+
+// Google Consent Mode v2 (GTM, GA4, Google Ads)
+w.dataLayer = w.dataLayer || [];
+w.gtag = w.gtag || function () { w.dataLayer.push(arguments); };
+w.gtag('consent', 'default', {
+ad_storage: state,
+analytics_storage: state,
+ad_user_data: state,
+ad_personalization: state,
+wait_for_update: 500
+});
+w.gtag('set', 'ads_data_redaction', true);
+
+if (!granted) {
+// Meta Pixel: load the base code now and revoke consent before the
+// page's own fbq('init') / fbq('track') calls are queued.
+if (!w.fbq) {
+var n = w.fbq = function () {
+n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+};
+if (!w._fbq) w._fbq = n;
+n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+var t = d.createElement('script');
+t.async = true;
+t.src = 'https://connect.facebook.net/en_US/fbevents.js';
+var s = d.getElementsByTagName('script')[0];
+s.parentNode.insertBefore(t, s);
+}
+w.fbq('consent', 'revoke');
+}
+})(window, document);
+</script>
+<script>(function(){var q=[],fired=false,W=window,D=document;
+function fire(){if(fired)return;fired=true;while(q.length){try{q.shift()()}catch(e){}}}
+['scroll','click','touchstart','keydown','pointerdown'].forEach(function(e){W.addEventListener(e,fire,{once:true,passive:true})});
+W.addEventListener('visibilitychange',function(){if(D.visibilityState==='hidden')fire()});
+
+function isTag(el){return el&&el.tagName==='SCRIPT'&&el.src&&/googletagmanager\.com\/(gtm|gtag)\.js|connect\.facebook\.net|usermaven\.com|leadconnectorhq|link\.msgsndr/.test(el.src)}
+var ib=Node.prototype.insertBefore,ac=Node.prototype.appendChild;
+Node.prototype.insertBefore=function(el){if(isTag(el)){var s=this,a=arguments;q.push(function(){ib.apply(s,a)});return el}return ib.apply(this,arguments)};
+Node.prototype.appendChild=function(el){if(isTag(el)){var s=this,a=arguments;q.push(function(){ac.apply(s,a)});return el}return ac.apply(this,arguments)};
+q.push(function(){var s=D.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-E9TV9LJDWM';ac.call(D.head,s)});
+})();</script>
+<!-- Google Tag Manager for WordPress by gtm4wp.com -->
+<script data-cfasync="false" data-pagespeed-no-defer="">
+var gtm4wp_datalayer_name = "dataLayer";
+var dataLayer = dataLayer || [];
+</script>
+<!-- End Google Tag Manager for WordPress by gtm4wp.com -->
+<!-- Meta Pixel Code -->
+<script>
+!function (f, b, e, v, n, t, s) {
+if (f.fbq) return; n = f.fbq = function () {
+n.callMethod ?
+n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+};
+if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+n.queue = []; t = b.createElement(e); t.async = !0;
+t.src = v; s = b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t, s)
+}(window, document, 'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1018652800573698');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
+<script type="text/javascript">
+window.opConsent && opConsent.onGrant(function () {
+window.usermaven = window.usermaven || (function () { (window.usermavenQ = window.usermavenQ || []).push(arguments); })
+var t = document.createElement('script'),
+s = document.getElementsByTagName('script')[0];
+t.defer = true;
+t.id = 'um-tracker';
+t.setAttribute('data-tracking-host', "https://events.usermaven.com")
+t.setAttribute('data-key', 'UMn2O1MhLr');
+t.setAttribute('data-autocapture', 'true');
+t.src = 'https://t.usermaven.com/lib.js';
+s.parentNode.insertBefore(t, s);
+});
+</script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+
+
+<!-- Google Tag Manager -->
+
+<!-- Google tag (gtag.js) -->
+
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag() { dataLayer.push(arguments); }
+gtag('js', new Date());
+
+gtag('config', 'AW-16883360986');
+</script>
+<!-- Google tag (gtag.js) -->
+
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag() { dataLayer.push(arguments); }
+gtag('js', new Date());
+
+gtag('config', 'G-E9TV9LJDWM');
+</script>
+<!-- Google Tag Manager -->
+<script>(function (w, d, s, l, i) {
+w[l] = w[l] || []; w[l].push({
+'gtm.start':
+new Date().getTime(), event: 'gtm.js'
+}); var f = d.getElementsByTagName(s)[0],
+j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+})(window, document, 'script', 'dataLayer', 'GTM-T79WRWW');</script>
+<!-- End Google Tag Manager -->
+<script type="text/javascript">
+window.opConsent && opConsent.onGrant(function () {
+(function(c,l,a,r,i,t,y){
+c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "z7p78zkuz9");
+});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-58G8N9XX"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TMS Therapy in Reading, PA | When Medication Isn&#x27;t Enough | Options Psychiatry</title>
+<meta name="description" content="FDA-cleared, non-invasive TMS therapy for depression with Dr. Cyntrell Crawford at Options Psychiatry in Reading, PA. Free TMS evaluation.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.optionspa.com/lp/tms-therapy/">
+<meta name="theme-color" content="#0F2C3A">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>:root{--brand:#0F2C3A;--head:#0F2C3A;--accent:#FF7A15;--btn:#FF7A15;--btnink:#0F2C3A;--btnalt:#0F2C3A;--ink:#1d2b33;--muted:#55626b;--bg:#ffffff;--soft:#F4F7F9;--herobg:linear-gradient(180deg,#FFF3EA,#ffffff);--line:#e3e8ec;--line2:#c9d2d9;--topbg:#0F2C3A;--topbtn:#FF7A15;--topbtnink:#0F2C3A;--logoh:44px;--fd:'Inter',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.6 var(--fb);color:var(--ink);background:var(--bg)}
+img{max-width:100%;height:auto;display:block}a{color:var(--brand)}
+h1,h2,h3{font-family:var(--fd);line-height:1.15;color:var(--head);margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(2rem,6vw,3.1rem);letter-spacing:-.02em}h2{font-size:clamp(1.5rem,4vw,2.1rem)}h3{font-size:1.15rem}
+p{margin:0 0 1em}.wrap{width:min(1120px,100% - 40px);margin:0 auto}.narrow{width:min(760px,100% - 40px)}
+.top{background:var(--topbg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
+.top img{height:var(--logoh);width:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 22px;border-radius:999px;border:2px solid var(--btn);background:var(--btn);color:var(--btnink);font:700 1rem/1.2 var(--fb);text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--btnalt);border-color:currentColor}.btn.sm{min-height:42px;padding:8px 16px;font-size:.95rem}
+.top .btn.sm{background:var(--topbtn);border-color:var(--topbtn);color:var(--topbtnink)}
+.hero{padding:36px 0 48px;background:var(--herobg)}
+.hero .wrap{display:grid;gap:32px}
+.eyebrow{font-weight:700;font-size:.9rem;letter-spacing:.04em;color:var(--brand);text-transform:uppercase;margin-bottom:.75em}
+.lead{font-size:1.1rem}.ticks{list-style:none;padding:0;margin:0 0 24px}
+.ticks li{position:relative;padding-left:30px;margin:0 0 10px}
+.ticks li::before{content:"";position:absolute;left:0;top:.35em;width:18px;height:18px;border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 18px 50px -24px rgba(0,0,0,.25);scroll-margin-top:90px}
+.card h2{font-size:1.45rem;margin-bottom:.3em}.card .sub{color:var(--muted);font-size:.97rem}
+label{display:block;font-weight:600;font-size:.95rem;margin:0 0 4px}
+label .opt{font-weight:400;color:var(--muted)}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line2);border-radius:12px;background:#fff;color:var(--ink);margin:0 0 14px}
+textarea{min-height:84px;resize:vertical}.row2{display:grid;gap:0 12px}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:.85rem;color:var(--muted);margin:0 0 16px}
+.check input{width:20px;height:20px;margin:2px 0 0;flex:none}
+.card .btn{width:100%}.fine{font-size:.82rem;color:var(--muted);margin:12px 0 0}
+section{padding:56px 0}.band{background:var(--soft)}
+.two{display:grid;gap:32px;align-items:center}
+.photo{border-radius:20px;object-fit:cover;width:100%;aspect-ratio:4/3}
+.list{padding-left:1.2em}.list li{margin:0 0 8px}
+.steps{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:16px;counter-reset:s}
+.steps li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 20px 16px 68px;position:relative;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:20px;top:18px;width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;display:grid;place-items:center}
+.steps h3{margin-bottom:.25em}.steps p{margin:0}
+.note{border-left:4px solid var(--accent);background:#fff;padding:14px 18px;border-radius:0 12px 12px 0;font-size:.97rem}
+.team{display:grid;gap:16px;margin-top:20px}.person{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px}
+.person img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;flex:none}.person p{margin:0;font-size:.95rem;color:var(--muted)}.person strong{color:var(--ink)}
+.doc{border-radius:20px;width:100%;max-width:420px;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.facts{display:grid;gap:16px}.facts div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.facts h3{margin-bottom:.35em}.facts p{margin:0}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 12px}
+summary{cursor:pointer;list-style:none;padding:16px 48px 16px 18px;font-weight:700;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:18px;top:12px;font-size:1.4rem;color:var(--brand)}
+details[open] summary::after{content:"\2212"}details p{padding:0 18px 16px;margin:0}
+.end{background:var(--brand);color:#fff;text-align:center}.end h2{color:#fff}.end .ctas{justify-content:center}
+.end .btn{background:#fff;border-color:#fff;color:var(--brand)}.end .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+footer{padding:32px 0 110px;font-size:.9rem;color:var(--muted);background:var(--bg)}footer p{margin:0 0 8px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.25)}
+.bar .btn{min-height:48px;padding:10px;font-size:.98rem}
+@media (min-width:760px){.row2{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr 1fr}.team{grid-template-columns:1fr 1fr}.facts{grid-template-columns:1fr 1fr}}
+@media (min-width:960px){.hero{padding:64px 0 72px}.hero .wrap{grid-template-columns:1.1fr .9fr;align-items:start}.bar{display:none}footer{padding-bottom:40px}.steps{grid-template-columns:repeat(var(--cols,3),1fr)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe loading="lazy" height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-T79WRWW"
+style="display:none;visibility:hidden" width="0"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="top"><div class="wrap"><a href="/" aria-label="Options Psychiatry home"><img src="/wp-content/uploads/2022/04/OPTI.png" alt="Options Psychiatry" width="420" height="159"></a>
+<a class="btn sm" href="tel:+16107416567"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><span>Call (610) 741-6567</span></a></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div><p class="eyebrow">Options Psychiatry · Reading, PA</p><h1>When medication isn&#39;t enough, there&#39;s TMS therapy</h1><p class="lead">TMS is an FDA-cleared, non-invasive treatment for depression. Gentle magnetic pulses stimulate the parts of the brain that regulate mood. There is no surgery, no anesthesia and no recovery time. Dr. Cyntrell Crawford offers it at our Reading office.</p>
+<ul class="ticks"><li>20-minute sessions, 5 days a week, over about 6 weeks</li><li>Drive yourself home and go back to work the same day</li><li>Medicare and most major plans accepted. We handle the prior authorization</li><li>Start with a free TMS evaluation</li></ul>
+<div class="ctas"><a class="btn" href="tel:+16107416567"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call (610) 741-6567</a><a class="btn ghost" href="#form">Request a call back</a></div></div>
+<div class="card" id="form"><h2>Book a free TMS evaluation</h2><p class="sub">Send your details and our team will call you. Office hours are Mon to Fri, 9 AM to 5 PM.</p>
+<form id="lead" action="#" data-form="LP tms-therapy">
+<label for="f-name">Full name</label><input id="f-name" name="name" autocomplete="name" required>
+<div class="row2"><div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
+<div><label for="f-email">Email <span class="opt">(optional)</span></label><input id="f-email" name="email" type="email" autocomplete="email"></div></div>
+<label for="f-message">Your insurance or a question <span class="opt">(optional)</span></label><textarea id="f-message" name="message" placeholder="e.g. my insurance is ..., best time to call"></textarea>
+<button class="btn" type="submit">Request my free evaluation</button>
+</form><p class="fine">We verify your coverage before treatment begins. <a href="/privacy-policy">Privacy policy</a></p></div>
+</div></section>
+<section class="band"><div class="wrap two"><img class="photo" src="/wp-content/uploads/2026/06/tms-main-img_xukwt6.webp" alt="A patient during a TMS therapy session at Options Psychiatry" loading="lazy" width="800" height="600">
+<div><h2>TMS may be worth a look if</h2><ul class="list"><li>Your depression hasn&#39;t improved enough with medication</li><li>Antidepressant side effects have been hard to live with</li><li>You want a treatment that doesn&#39;t add another prescription</li><li>You live in or near Reading, Wyomissing, Exeter, Muhlenberg, Kenhorst or elsewhere in Berks County</li></ul><p>TMS was first FDA-cleared for major depressive disorder in 2008 and is now also cleared for OCD and anxiety symptoms.</p></div></div></section>
+<section><div class="wrap" style="--cols:4"><h2>What happens, step by step</h2><ol class="steps"><li><h3>Free evaluation</h3><p>We review your medical history and check whether TMS suits you.</p></li><li><h3>Insurance verification</h3><p>Our team talks to your insurance provider and secures pre-authorization.</p></li><li><h3>Mapping session</h3><p>Your first treatment visit finds the precise treatment spot and energy settings.</p></li><li><h3>Daily treatment</h3><p>A 6-week course of 20-minute sessions, 5 days a week, in a comfortable recliner. You can go back to work straight after.</p></li></ol><p style="margin-top:20px">We keep tracking your progress with validated clinical scales throughout, and Dr. Crawford can combine TMS with medication management and counseling.</p></div></section>
+<section class="band"><div class="wrap"><div class="two"><img class="doc" src="/wp-content/uploads/2022/04/Cyntrell-768x825.jpg" alt="Dr. Cyntrell Crawford" loading="lazy" width="420" height="525">
+<div><h2>Meet Dr. Cyntrell Crawford</h2><p>Dr. Crawford is the Chief Medical Officer and founder of Options Psychiatry, with more than 10 years of experience treating complex mental health conditions.</p>
+<p>She specializes in TMS therapy, medication management and addiction psychiatry. She founded Options to give patients a judgment-free place where they feel heard.</p></div></div></div></section>
+<section><div class="wrap"><h2>Visit us in Reading</h2><div class="facts"><div><h3>Address</h3><p>2211 Quarry Drive, Suite E56<br>Reading, PA 19609</p><p style="margin-top:8px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Options+Psychiatry+2211+Quarry+Drive+Suite+E56+Reading+PA+19609" target="_blank" rel="noopener">Get directions</a></p></div>
+<div><h3>Hours</h3><p>Monday to Friday, 9:00 AM to 5:00 PM</p><p style="margin-top:8px">Call <a href="tel:+16107416567">(610) 741-6567</a></p></div>
+<div><h3>Parking</h3><p>Free parking directly in front of the building. The office is fully ADA accessible.</p></div>
+<div><h3>Insurance</h3><p>Most major insurance plans and Medicare accepted, with flexible payment options. Our coordinators handle prior authorizations and claims.</p></div></div></div></section>
+<section class="band"><div class="wrap narrow"><h2>Common questions</h2><details><summary>What is TMS therapy?</summary><p>Transcranial Magnetic Stimulation is a non-invasive treatment that uses magnetic pulses to stimulate areas of the brain involved in mood regulation. Dr. Crawford offers it in Reading, PA, for depression and other mental health conditions.</p></details><details><summary>How long does treatment take?</summary><p>A typical course runs about 6 weeks, with 20-minute sessions 5 days a week.</p></details><details><summary>Can I drive and work after a session?</summary><p>Yes. There is no anesthesia and no recovery time, so you can drive yourself home or return to work straight away.</p></details><details><summary>Does insurance cover TMS?</summary><p>We accept most major insurance plans and Medicare. Our team verifies your coverage and secures pre-authorization before treatment begins.</p></details><details><summary>What happens at the first visit?</summary><p>You meet Dr. Crawford for an evaluation of your symptoms and medical history, and together you decide whether TMS is right for you.</p></details></div></section>
+<section class="end"><div class="wrap narrow"><h2>Ready to find out if TMS fits?</h2><p>Book a free TMS evaluation with Dr. Crawford at our Reading office.</p>
+<div class="ctas"><a class="btn" href="tel:+16107416567"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call (610) 741-6567</a><a class="btn ghost" href="#form">Book a free TMS evaluation</a></div></div></section>
+</main>
+<footer><div class="wrap"><p><strong>Options Psychiatry PLLC</strong> · 2211 Quarry Drive, Suite E56, Reading, PA 19609 · <a href="tel:+16107416567">(610) 741-6567</a></p>
+<p>If you are in crisis, call or text <a href="tel:988">988</a>, or call 911.</p>
+<p><a href="/">Visit our website</a> · <a href="/privacy-policy">Privacy policy</a></p></div></footer>
+<nav class="bar" aria-label="Contact"><a class="btn" href="tel:+16107416567"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>Call</a><a class="btn ghost" href="#form">Request a call back</a></nav>
+
+<div class="op-cc" id="opCookieConsent" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
+<div class="op-cc-inner">
+<div class="op-cc-text">
+<p class="op-cc-title">We value your privacy</p>
+<p>We use cookies and similar tools from Google, Meta, Microsoft Clarity and Usermaven to understand how our website is used and to measure our advertising. These only run if you accept. Choosing "Decline" also opts you out of the sale or sharing of your personal information. Read our <a href="/privacy-policy">Privacy Policy</a>.</p>
+</div>
+<div class="op-cc-actions">
+<button type="button" class="op-cc-btn op-cc-decline" data-consent="denied">Decline</button>
+<button type="button" class="op-cc-btn op-cc-accept" data-consent="granted">Accept</button>
+</div>
+</div>
+</div>
+
+<style>
+.op-cc {
+position: fixed;
+left: 16px;
+right: 16px;
+bottom: 16px;
+z-index: 2147483000;
+display: flex;
+justify-content: center;
+font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+animation: op-cc-in 0.35s ease-out;
+}
+
+.op-cc[hidden] { display: none; }
+
+@keyframes op-cc-in {
+from { opacity: 0; transform: translateY(20px); }
+to { opacity: 1; transform: translateY(0); }
+}
+
+.op-cc-inner {
+width: 100%;
+max-width: 960px;
+display: flex;
+align-items: center;
+gap: 24px;
+background: #163C62;
+color: #FFFFFF;
+border-radius: 16px;
+padding: 20px 24px;
+border: 1px solid rgba(255, 255, 255, 0.18);
+box-shadow: 0 16px 48px rgba(15, 41, 66, 0.35);
+}
+
+.op-cc-text { flex: 1; }
+
+.op-cc-text p {
+margin: 0;
+font-size: 14px;
+line-height: 1.55;
+color: rgba(255, 255, 255, 0.88);
+}
+
+.op-cc-text .op-cc-title {
+font-size: 16px;
+font-weight: 600;
+color: #FFFFFF;
+margin-bottom: 4px;
+}
+
+.op-cc-text a {
+color: #FF7A15;
+font-weight: 600;
+text-decoration: underline;
+}
+
+.op-cc-actions {
+display: flex;
+gap: 10px;
+flex-shrink: 0;
+}
+
+.op-cc-btn {
+font: inherit;
+font-size: 14px;
+font-weight: 600;
+padding: 11px 24px;
+border-radius: 50px;
+cursor: pointer;
+transition: all 0.2s ease;
+line-height: 1.2;
+}
+
+.op-cc-decline {
+background: transparent;
+color: #FFFFFF;
+border: 1.5px solid rgba(255, 255, 255, 0.55);
+}
+
+.op-cc-decline:hover { border-color: #FFFFFF; background: rgba(255, 255, 255, 0.08); }
+
+.op-cc-accept {
+background: #FF7A15;
+color: #FFFFFF;
+border: 1.5px solid #FF7A15;
+}
+
+.op-cc-accept:hover { background: #E56A10; border-color: #E56A10; }
+
+.op-cc-btn:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 2px; }
+
+@media (max-width: 700px) {
+.op-cc { left: 12px; right: 12px; bottom: 12px; }
+
+.op-cc-inner {
+flex-direction: column;
+align-items: stretch;
+gap: 16px;
+padding: 18px;
+}
+
+.op-cc-actions .op-cc-btn { flex: 1; }
+}
+</style>
+
+<script>
+(function (w, d) {
+var KEY = 'op_cookie_consent';
+var banner = d.getElementById('opCookieConsent');
+if (!banner) return;
+
+function stored() {
+try { return w.localStorage.getItem(KEY); } catch (e) { return null; }
+}
+
+// First-party cookies set by Google Ads/Analytics, Meta Pixel and Clarity.
+var TRACKING_COOKIES = /^(_ga|_ga_.*|_gid|_gat.*|_gcl_.*|_fbp|_fbc|_clck|_clsk)$/;
+function clearTrackingCookies() {
+var host = w.location.hostname.split('.');
+var domains = [''];
+for (var i = 0; i < host.length - 1; i++) domains.push('; domain=.' + host.slice(i).join('.'));
+d.cookie.split(';').forEach(function (c) {
+var name = c.split('=')[0].trim();
+if (!TRACKING_COOKIES.test(name)) return;
+domains.forEach(function (dm) {
+d.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + dm;
+});
+});
+}
+
+function apply(state) {
+var granted = state === 'granted';
+var wasGranted = !!(w.opConsent && w.opConsent.granted());
+try { w.localStorage.setItem(KEY, state); } catch (e) {}
+
+w.dataLayer = w.dataLayer || [];
+var gtag = w.gtag || function () { w.dataLayer.push(arguments); };
+var v = granted ? 'granted' : 'denied';
+gtag('consent', 'update', {
+ad_storage: v,
+analytics_storage: v,
+ad_user_data: v,
+ad_personalization: v
+});
+w.dataLayer.push({ event: 'cookie_consent_update', cookie_consent: state });
+
+if (granted) {
+if (typeof w.fbq === 'function') {
+w.fbq('consent', 'grant');
+// The PageView sent while consent was revoked was dropped; send it now.
+w.fbq('track', 'PageView');
+}
+if (w.opConsent) w.opConsent._grant();
+} else {
+if (typeof w.fbq === 'function') w.fbq('consent', 'revoke');
+clearTrackingCookies();
+// Scripts that already loaded cannot be unloaded; reload so they stop.
+if (wasGranted) { w.location.reload(); return; }
+}
+
+banner.hidden = true;
+}
+
+banner.querySelectorAll('[data-consent]').forEach(function (btn) {
+btn.addEventListener('click', function () { apply(btn.getAttribute('data-consent')); });
+});
+
+d.addEventListener('click', function (e) {
+var link = e.target.closest && e.target.closest('[data-cookie-settings]');
+if (!link) return;
+e.preventDefault();
+banner.hidden = false;
+});
+
+var choice = stored();
+if (choice !== 'granted') clearTrackingCookies();
+// First visit: ask. A Global Privacy Control signal with no saved choice
+// counts as "Decline", so no banner.
+var gpc = w.navigator.globalPrivacyControl === true;
+if (choice !== 'granted' && choice !== 'denied' && !gpc) banner.hidden = false;
+})(window, document);
+</script>
+
+<script src="https://mykohi.com/site-capture.js" data-token="cmwmlsrha001wojgqrogzwi01" data-forms="direct" data-cc="1" async></script>
+</body>
+</html>
