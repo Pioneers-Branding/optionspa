@@ -306,7 +306,7 @@ RewriteRule ^zalety-i-wady-platformy-vox-casino-co-warto-wiedziec-przed-gra(-[0-
 
 # --- home & defunct wp-login / root feeds -----------------------------
 # /index.php and /index -> the folder itself (the one url that keeps its slash)
-RewriteCond %{THE_REQUEST} \s/+(.*?)index\.php[\s?] [NC]
+RewriteCond %{THE_REQUEST} \s/+([^\s?]*?)index\.php[\s?] [NC]
 RewriteRule ^ /%1 [R=301,L]
 RewriteRule ^index/?$ ./ [R=301,L]
 RewriteRule ^wp-login(\.php)?/?$ ./? [R=301,L,NC]
