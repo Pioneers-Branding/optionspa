@@ -101,6 +101,7 @@ var dataLayer = dataLayer || [];
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="OCD Articles &amp; Resources | Options Psychiatry" property="og:title"/>
+<meta content="Expert articles on obsessive-compulsive disorder from Options Psychiatry in Reading, PA, covering OCD symptoms, disability questions and treatment." property="og:description"/>
 <meta content="https://www.optionspa.com/category-ocd" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="summary_large_image" name="twitter:card"/>

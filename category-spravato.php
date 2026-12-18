@@ -101,6 +101,7 @@ var dataLayer = dataLayer || [];
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="Spravato Articles &amp; Guides | Options Psychiatry" property="og:title"/>
+<meta content="Expert guides on Spravato (esketamine) from Options Psychiatry in Reading, PA: eligibility, insurance coverage, treatment schedule and what to expect." property="og:description"/>
 <meta content="https://www.optionspa.com/category-spravato" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="summary_large_image" name="twitter:card"/>

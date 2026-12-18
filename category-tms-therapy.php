@@ -102,6 +102,7 @@ var dataLayer = dataLayer || [];
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="TMS Therapy Articles &amp; Guides | Options Psychiatry" property="og:title"/>
+<meta content="Expert TMS therapy guides from Options Psychiatry in Reading, PA covering how TMS works, effectiveness, cost, insurance coverage and side effects." property="og:description"/>
 <meta content="https://www.optionspa.com/category-tms-therapy" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="summary_large_image" name="twitter:card"/>

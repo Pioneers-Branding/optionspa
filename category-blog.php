@@ -101,6 +101,7 @@ var dataLayer = dataLayer || [];
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="Mental Health Blog | Options Psychiatry" property="og:title"/>
+<meta content="Browse the Options Psychiatry blog for expert articles on depression, anxiety, ADHD, TMS therapy, Spravato and mental health care in Reading, PA." property="og:description"/>
 <meta content="https://www.optionspa.com/category-blog" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="summary_large_image" name="twitter:card"/>

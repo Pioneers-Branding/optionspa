@@ -849,7 +849,7 @@ var dataLayer = dataLayer || [];
 </script>
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
-<title>About Us | Options Psychiatry</title>
+<title>About Options Psychiatry | Our Mission and Psychiatric Team</title>
 <meta
 content="Meet Options Psychiatry in Reading, PA: our mission, our psychiatric team and a patient-focused approach to compassionate mental health care."
 name="description" />
@@ -857,7 +857,7 @@ name="description" />
 <link href="https://www.optionspa.com/about-us" rel="canonical" />
 <meta content="en_US" property="og:locale" />
 <meta content="article" property="og:type" />
-<meta content="About Us | Options Psychiatry" property="og:title" />
+<meta content="About Options Psychiatry | Our Mission and Psychiatric Team" property="og:title" />
 <meta
 content="Meet Options Psychiatry in Reading, PA: our mission, our psychiatric team and a patient-focused approach to compassionate mental health care."
 property="og:description" />

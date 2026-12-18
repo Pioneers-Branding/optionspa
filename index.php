@@ -105,6 +105,7 @@ var dataLayer = dataLayer || [];
 <meta content="Options Psychiatry in Reading, PA offers TMS therapy, Spravato, medication management and psychiatric care. Board-certified team accepting new patients." property="og:description"/>
 <meta content="https://www.optionspa.com/" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name" />
+<meta content="https://www.optionspa.com/wp-content/uploads/2022/04/OPTIONS-ADDICTION-RECOVERY.png" property="og:image" />
 <meta content="2026-07-21T05:12:23-04:00" property="og:updated_time" />
 <meta content="summary_large_image" name="twitter:card" />
 <meta content="Mental Health Services in Pennsylvania | Options Psychiatry" name="twitter:title"/>

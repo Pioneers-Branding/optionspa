@@ -101,6 +101,7 @@ var dataLayer = dataLayer || [];
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="ADHD Articles &amp; Resources | Options Psychiatry" property="og:title"/>
+<meta content="Read expert ADHD articles from Options Psychiatry in Reading, PA, covering diagnosis, adult ADHD, treatment options and medication management." property="og:description"/>
 <meta content="https://www.optionspa.com/category-adhd" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="summary_large_image" name="twitter:card"/>

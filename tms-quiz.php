@@ -218,9 +218,9 @@ var dataLayer = dataLayer || [];
 </script>
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
-    <title>Am I a Candidate for TMS Therapy? Free 1-Minute Quiz - Options Psychiatry</title>
+    <title>Am I a Candidate for TMS Therapy? Free Quiz | Options Psychiatry</title>
 <meta
-        content="Still depressed after trying medication? Take our free 1-minute quiz to see if FDA-cleared TMS therapy at Options Psychiatry in Reading, PA may be right for you."
+        content="Still depressed after trying medication? Take our free 1-minute quiz to see if FDA-cleared TMS therapy at Options Psychiatry in Reading, PA may suit you."
 name="description" />
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots" />
 <link href="https://www.optionspa.com/tms-quiz" rel="canonical" />
@@ -228,7 +228,7 @@ name="description" />
 <meta content="article" property="og:type" />
     <meta content="Am I a Candidate for TMS Therapy? Free 1-Minute Quiz" property="og:title" />
 <meta
-        content="Still depressed after trying medication? Take our free 1-minute quiz to see if FDA-cleared TMS therapy at Options Psychiatry in Reading, PA may be right for you."
+        content="Still depressed after trying medication? Take our free 1-minute quiz to see if FDA-cleared TMS therapy at Options Psychiatry in Reading, PA may suit you."
 property="og:description" />
 <meta content="https://www.optionspa.com/tms-quiz" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name" />
@@ -236,7 +236,7 @@ property="og:description" />
 <meta content="summary_large_image" name="twitter:card" />
     <meta content="Am I a Candidate for TMS Therapy? Free 1-Minute Quiz" name="twitter:title" />
 <meta
-        content="Still depressed after trying medication? Take our free 1-minute quiz to see if FDA-cleared TMS therapy at Options Psychiatry in Reading, PA may be right for you."
+        content="Still depressed after trying medication? Take our free 1-minute quiz to see if FDA-cleared TMS therapy at Options Psychiatry in Reading, PA may suit you."
 name="twitter:description" />
 <meta content="Time to read" name="twitter:label1" />
     <meta content="1 minute" name="twitter:data1" />

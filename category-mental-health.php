@@ -102,6 +102,7 @@ var dataLayer = dataLayer || [];
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
 <meta content="Mental Health Articles | Options Psychiatry" property="og:title"/>
+<meta content="Expert mental health articles from Options Psychiatry in Reading, PA on depression, anxiety, addiction, warning signs and when to seek psychiatric care." property="og:description"/>
 <meta content="https://www.optionspa.com/category-mental-health" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="summary_large_image" name="twitter:card"/>
