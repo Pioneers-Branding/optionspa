@@ -234,7 +234,7 @@ or the following one for loading the Bootstrap library from jsDelivr:
 <!-- Google Fonts -->
 
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="_external/fonts.googleapis.com/css2/index__q179b911d.html" rel="stylesheet"/>
+<link href="_external/fonts.googleapis.com/css2/index__q179b911d.css" rel="stylesheet"/>
 <!-- Font Awesome -->
 <link href="_external/cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'"/>
 <!-- End of the comment -->
@@ -460,15 +460,8 @@ Location: Wyomissing, PA
 Style: Modern / Luxurious / Patient-Centric
 Colors: #163c63 (Primary), #F39200 (Accent)
 -->
-<!DOCTYPE html>
-
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Psychiatrist near Wyomissing, PA | Mental Health Clinic | Options Psychiatry</title>
-<meta content="Elite psychiatric care serving the Wyomissing, PA community. Options Psychiatry specializes in ADHD, depression, and TMS therapy, offering a private, elite alternative to standard clinics." name="description"/>
-
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="_external/fonts.googleapis.com/css2/index__q5832e796.html" rel="stylesheet"/>
+<link href="_external/fonts.googleapis.com/css2/index__q5832e796.css" rel="stylesheet"/>
 <style>
 :root {
 --primary: #163c63;

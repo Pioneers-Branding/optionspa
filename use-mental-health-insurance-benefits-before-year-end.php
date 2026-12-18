@@ -117,7 +117,7 @@ var dataLayer = dataLayer || [];
 <!-- Google Fonts -->
 
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="_external/fonts.googleapis.com/css2/index__q179b911d.html" rel="stylesheet"/>
+<link href="_external/fonts.googleapis.com/css2/index__q179b911d.css" rel="stylesheet"/>
 <!-- Font Awesome -->
 <link data-perf-bundle="1" href="wp-content/cache/perf/css/b_cabdde2a.css" rel="stylesheet" type="text/css"/>
 

@@ -378,7 +378,7 @@ var thrive_front_localize = {"comments_form":{"error_defaults":{"email":"Email a
 <!-- Google Fonts -->
 
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="_external/fonts.googleapis.com/css2/index__q179b911d.html" rel="stylesheet"/>
+<link href="_external/fonts.googleapis.com/css2/index__q179b911d.css" rel="stylesheet"/>
 <!-- Font Awesome -->
 <link href="_external/cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'"/>
 <!-- End of the comment -->

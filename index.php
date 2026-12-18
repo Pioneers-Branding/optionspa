@@ -260,7 +260,7 @@ or the following one for loading the Bootstrap library from jsDelivr:
 <!-- Google Fonts -->
 
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-<link href="_external/fonts.googleapis.com/css2/index__q179b911d.html" rel="stylesheet" />
+<link href="_external/fonts.googleapis.com/css2/index__q179b911d.css" rel="stylesheet" />
 <!-- Font Awesome -->
 <link href="_external/cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'" />
 <!-- End of the comment -->
@@ -713,7 +713,7 @@ style="background: linear-gradient(135deg, #fff5ee 0%, #ffdfcc 100%);">
 <div class="opt-tms-intro-grid">
 <div class="tms-intro-content">
 <span class="opt-section-label">Innovative Brain Stimulation</span>
-<h2 style="font-size: 40px;">Trusted Psychiatrists in Pennsylvania</h2>
+<h1 style="font-family:&#39;DM Serif Display&#39;,serif;font-size:40px;font-weight:400;line-height:48px;color:#000;margin:0;letter-spacing:-0.4px;">Trusted Psychiatrists in Pennsylvania</h1>
 <p class="opt-intro-text">Standard treatments often focus on managing symptoms,
 but at our clinic in Reading, PA, our trusted psychiatrists take a more
 advanced approach. <a href="tms-therapy-reading" style="color: blue;">TMS

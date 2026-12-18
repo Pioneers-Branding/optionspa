@@ -101,13 +101,13 @@ var dataLayer = dataLayer || [];
 <link href="https://www.optionspa.com/getstarted" rel="canonical"/>
 <meta content="en_US" property="og:locale" />
 <meta content="website" property="og:type" />
-<meta content="Mental Health Services in Pennsylvania | Trusted Psychiatrists" property="og:title" />
+<meta content="Get Started | Options Psychiatry" property="og:title" />
 <meta content="Ready to start care at Options Psychiatry? Request an appointment for TMS, Spravato, medication management or a psychiatric evaluation in Reading, PA." property="og:description"/>
-<meta content="https://www.optionspa.com/" property="og:url"/>
+<meta content="https://www.optionspa.com/getstarted" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name" />
 <meta content="2026-07-21T05:12:23-04:00" property="og:updated_time" />
 <meta content="summary_large_image" name="twitter:card" />
-<meta content="Mental Health Services in Pennsylvania | Trusted Psychiatrists" name="twitter:title" />
+<meta content="Get Started | Options Psychiatry" name="twitter:title" />
 <meta content="Ready to start care at Options Psychiatry? Request an appointment for TMS, Spravato, medication management or a psychiatric evaluation in Reading, PA." name="twitter:description"/>
 <meta content="Written by" name="twitter:label1" />
 <meta content="Dr. Cyntrell Crawford" name="twitter:data1" />
@@ -259,7 +259,7 @@ or the following one for loading the Bootstrap library from jsDelivr:
 <!-- Google Fonts -->
 
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-<link href="_external/fonts.googleapis.com/css2/index__q179b911d.html" rel="stylesheet" />
+<link href="_external/fonts.googleapis.com/css2/index__q179b911d.css" rel="stylesheet" />
 <!-- Font Awesome -->
 <link href="_external/cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'" />
 <!-- End of the comment -->

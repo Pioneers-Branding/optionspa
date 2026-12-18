@@ -247,7 +247,7 @@ or the following one for loading the Bootstrap library from jsDelivr:
 <!-- Google Fonts -->
 
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="_external/fonts.googleapis.com/css2/index__q179b911d.html" rel="stylesheet"/>
+<link href="_external/fonts.googleapis.com/css2/index__q179b911d.css" rel="stylesheet"/>
 <!-- Font Awesome -->
 <link href="_external/cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'"/>
 <!-- End of the comment -->
@@ -601,10 +601,6 @@ gtag('js', new Date());
 </ul>
 </div></div>
 <p>If you’ve ever wondered “<strong><a href="does-tms-therapy-work-for-anxiety" rel="noopener" target="_blank">Does TMS therapy work for anxiety</a></strong>?”, this article explores the science, benefits, and effectiveness of TMS therapy for anxiety disorders, and how Options Psychiatry offers advanced <strong><a href="tms-therapy-reading" rel="noopener" target="_blank">TMS Therapy in Reading</a></strong> to help patients find long-term relief.</p>
-<!DOCTYPE html>
-
-<meta charset="utf-8"/>
-<title></title>
 <style>
 .pigmentation-cta-box {
 background: linear-gradient(to right, #f3e5f5, #ffffff) !important;
@@ -739,10 +735,6 @@ Book Your Appointment Today
 <li>Better sleep and overall relaxation</li>
 </ul>
 <p>With consistent follow-up and occasional maintenance sessions, many patients enjoy long-term relief from anxiety symptoms.</p>
-<!DOCTYPE html>
-
-<meta charset="utf-8"/>
-<title></title>
 <style>
 .pigmentation-cta-box {
 background: linear-gradient(to right, #f3e5f5, #ffffff) !important;
