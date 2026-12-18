@@ -794,27 +794,27 @@ opacity: 0.1;
 }
 
 .card-adhd::after {
-background-image: url("assets/adhd-bg.png");
+background-image: url("/wp-content/uploads/2026/06/adhd-bg_ongqka.webp");
 }
 
 .card-depress::after {
-background-image: url("assets/depression-bg.png");
+background-image: url("/wp-content/uploads/2026/06/depression-bg_gatq3p.webp");
 }
 
 .card-anxiety::after {
-background-image: url("assets/anxiety-bg.png");
+background-image: url("/wp-content/uploads/2026/06/anxiety-bg_yzvxsv.webp");
 }
 
 .card-tms::after {
-background-image: url("assets/tms-bg.png");
+background-image: url("/wp-content/uploads/2026/06/tms-bg_wb9b3d.webp");
 }
 
 .card-med::after {
-background-image: url("assets/med-bg.png");
+background-image: url("/wp-content/uploads/2026/06/medication-management_mdidru.webp");
 }
 
 .card-trauma::after {
-background-image: url("assets/trauma-bg.png");
+background-image: url("/wp-content/uploads/2026/06/ptsd-bg_idcdco.webp");
 }
 
 @keyframes cardEntrance {
@@ -1058,7 +1058,7 @@ min-height: 400px;
 
 /* Testimonials Section */
 .testimonial-lux {
-background: linear-gradient(rgba(22, 60, 99, 0.85), rgba(22, 60, 99, 0.85)), url("https://images.unsplash.com/photo-1576091160550-217359f488d7?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80");
+background: linear-gradient(rgba(22, 60, 99, 0.85), rgba(22, 60, 99, 0.85)), url("/wp-content/uploads/2026/06/medical-consultation_qthtsd.webp");
 background-size: cover;
 background-position: center;
 background-attachment: fixed;
