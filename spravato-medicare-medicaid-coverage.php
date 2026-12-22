@@ -95,14 +95,14 @@ var dataLayer = dataLayer || [];
 </script>
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
-<title>Does Medicare or Medicaid Cover Spravato? | Options PA</title>
-<meta content="How Medicare, Medicare Advantage and Medicaid plans usually cover Spravato, what prior authorization needs and how our Reading, PA team checks benefits." name="description"/>
+<title>Does Medicare or Medicaid Cover Spravato? PA Guide</title>
+<meta content="Medicare Part B usually covers supervised Spravato visits. Pennsylvania Medicaid needs prior authorization from January 4, 2027. See the rules and costs." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/spravato-medicare-medicaid-coverage" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="website" property="og:type"/>
-<meta content="Does Medicare or Medicaid Cover Spravato? | Options PA" property="og:title"/>
-<meta content="How Medicare, Medicare Advantage and Medicaid plans usually cover Spravato, what prior authorization needs and how our Reading, PA team checks benefits." property="og:description"/>
+<meta content="Does Medicare or Medicaid Cover Spravato? PA Guide" property="og:title"/>
+<meta content="Medicare Part B usually covers supervised Spravato visits. Pennsylvania Medicaid needs prior authorization from January 4, 2027. See the rules and costs." property="og:description"/>
 <meta content="https://www.optionspa.com/spravato-medicare-medicaid-coverage" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="2026-12-03T09:00:00-05:00" property="og:updated_time"/>
@@ -112,8 +112,8 @@ var dataLayer = dataLayer || [];
 <meta content="960" property="og:image:height"/>
 <meta content="Spravato nasal spray device" property="og:image:alt"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="Does Medicare or Medicaid Cover Spravato? | Options PA" name="twitter:title"/>
-<meta content="How Medicare, Medicare Advantage and Medicaid plans usually cover Spravato, what prior authorization needs and how our Reading, PA team checks benefits." name="twitter:description"/>
+<meta content="Does Medicare or Medicaid Cover Spravato? PA Guide" name="twitter:title"/>
+<meta content="Medicare Part B usually covers supervised Spravato visits. Pennsylvania Medicaid needs prior authorization from January 4, 2027. See the rules and costs." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/06/SpravatoHands-1024x960.webp" name="twitter:image"/>
 <!-- /Rank Math WordPress SEO plugin -->
 <link href="//fonts.googleapis.com" rel="dns-prefetch"/>
@@ -611,6 +611,22 @@ gtag('js', new Date());
 "mainEntity": [
 {
 "@type": "Question",
+"name": "Does Pennsylvania Medicaid require prior authorization for Spravato?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Yes. Under updated Pennsylvania Medical Assistance guidelines, every Spravato prescription needs prior authorization from January 4, 2027, in both fee-for-service and managed care plans. It must be prescribed by, or in consultation with, a psychiatrist."
+}
+},
+{
+"@type": "Question",
+"name": "How much does Spravato cost with Medicare?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "With Original Medicare, you usually pay the yearly Part B deductible and then up to 20% of the Medicare-approved amount. A Medigap plan may cover some of that share. Medicare Advantage plans set their own copays, so ask for a benefits check first."
+}
+},
+{
+"@type": "Question",
 "name": "Is Spravato covered by Medicare?",
 "acceptedAnswer": {
 "@type": "Answer",
@@ -721,7 +737,7 @@ gtag('js', new Date());
 <div class="opa-prose">
 <span class="opt-badge-pill">Short Answer</span>
 <h2>The Short Answer</h2>
-<p><strong>Medicare</strong> generally covers Spravato for people who meet the medical criteria, and <strong>Medicaid</strong> programs often cover it too, usually after prior authorization. The details depend on your exact plan, so the only reliable answer comes from a benefits check.</p>
+<p><strong>Medicare</strong> generally covers Spravato for people who meet the medical criteria, and <strong>Medicaid</strong> programs often cover it too, usually after prior authorization. With Original Medicare, supervised visits are generally billed under Part B, not Part D. The details depend on your exact plan, so the only reliable answer comes from a benefits check.</p>
 <p>This page explains how coverage usually works so you know what to expect. It is general information, not a promise of coverage. For commercial plans, see our main guide: <a href="is-spravato-covered-by-insurance">Is Spravato covered by insurance?</a></p>
 </div>
 </div>
@@ -743,6 +759,7 @@ gtag('js', new Date());
 <h2>Spravato and Original Medicare</h2>
 <p>Since 2020, Medicare has had dedicated billing codes for a supervised Spravato visit that cover the medication together with the observation period. For people with Original Medicare, these visits are generally billed under <strong>Part B</strong> (outpatient medical care), so the usual Part B deductible and coinsurance apply. A Medigap supplement, if you have one, may pick up some or all of that share.</p>
 <p>Medicare expects the treatment to be medically necessary. In practice that means a diagnosis of treatment-resistant depression, documented trials of antidepressants, and treatment at a REMS-certified site.</p>
+<p>Medicare explains that Part B usually covers drugs you would not normally give yourself, such as those given in a doctor's office. After the Part B deductible, you pay up to 20% of the Medicare-approved amount for covered drugs. See <a href="https://www.medicare.gov/coverage/prescription-drugs-outpatient" target="_blank" rel="noopener">Medicare.gov on outpatient drugs</a>.</p>
 <h3>Medicare Advantage (Part C)</h3>
 <p>Medicare Advantage plans must cover what Original Medicare covers, but they can set their own rules for networks and prior authorization. Most require approval before your first dose and limit coverage to in-network clinics. Your costs follow the plan's specialist or outpatient copay structure.</p>
 <h3>Part D</h3>
@@ -764,6 +781,15 @@ gtag('js', new Date());
 <li>Treatment at a REMS-certified provider</li>
 <li>Periodic reassessment to continue treatment</li>
 </ul>
+<h3>New Pennsylvania Medicaid rule from January 4, 2027</h3>
+<p>Pennsylvania's Department of Human Services has updated its Medical Assistance guidelines so that every Spravato prescription needs prior authorization from January 4, 2027. The same guidelines apply to fee-for-service and managed care plans. Reviewers look at whether:</p>
+<ul>
+<li>Spravato is prescribed for a use, age, dose and length of treatment that fit the FDA label or accepted medical evidence</li>
+<li>It is prescribed by, or in consultation with, a psychiatrist</li>
+<li>The patient does not have severe liver disease</li>
+<li>For renewals, there is a record that depression has improved since starting</li>
+</ul>
+<p>Other steps can apply if Spravato is not a preferred drug on the state list. You can read the guideline under "Antidepressants, Other" on the <a href="https://www.pa.gov/agencies/dhs/resources/pharmacy-services/clinical-guidelines" target="_blank" rel="noopener">Pennsylvania DHS website</a>.</p>
 <p>Approval rules and in-network clinics differ from plan to plan. Call us with your member ID and we will tell you what your plan requires and whether we can treat you under it.</p>
 </div>
 </div>
@@ -800,6 +826,24 @@ gtag('js', new Date());
 <h2>Spravato Coverage FAQ</h2>
 </div>
 <div class="opt-faq-accordion opt-reveal">
+<div class="opt-faq-item">
+<button class="opt-faq-question" type="button">
+<span>Does Pennsylvania Medicaid require prior authorization for Spravato?</span>
+<span class="opt-faq-toggle"><i class="fa-solid fa-chevron-down"></i></span>
+</button>
+<div class="opt-faq-answer">
+<p>Yes. Under updated Pennsylvania Medical Assistance guidelines, every Spravato prescription needs prior authorization from January 4, 2027, in both fee-for-service and managed care plans. It must be prescribed by, or in consultation with, a psychiatrist.</p>
+</div>
+</div>
+<div class="opt-faq-item">
+<button class="opt-faq-question" type="button">
+<span>How much does Spravato cost with Medicare?</span>
+<span class="opt-faq-toggle"><i class="fa-solid fa-chevron-down"></i></span>
+</button>
+<div class="opt-faq-answer">
+<p>With Original Medicare, you usually pay the yearly Part B deductible and then up to 20% of the Medicare-approved amount. A Medigap plan may cover some of that share. Medicare Advantage plans set their own copays, so ask for a benefits check first.</p>
+</div>
+</div>
 <div class="opt-faq-item">
 <button class="opt-faq-question" type="button">
 <span>Is Spravato covered by Medicare?</span>

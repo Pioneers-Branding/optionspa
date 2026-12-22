@@ -95,20 +95,20 @@ var dataLayer = dataLayer || [];
 </script>
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
-<title>Mental Health Services in Pennsylvania | Options Psychiatry</title>
+<title>Psychiatrist &amp; TMS in Reading, PA | Options Psychiatry</title>
 <meta content="Options Psychiatry in Reading, PA offers TMS therapy, Spravato, medication management and psychiatric care. Board-certified team accepting new patients." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots" />
 <link href="https://www.optionspa.com/" rel="canonical" />
 <meta content="en_US" property="og:locale" />
 <meta content="website" property="og:type" />
-<meta content="Mental Health Services in Pennsylvania | Options Psychiatry" property="og:title"/>
+<meta content="Psychiatrist &amp; TMS in Reading, PA | Options Psychiatry" property="og:title"/>
 <meta content="Options Psychiatry in Reading, PA offers TMS therapy, Spravato, medication management and psychiatric care. Board-certified team accepting new patients." property="og:description"/>
 <meta content="https://www.optionspa.com/" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name" />
 <meta content="https://www.optionspa.com/wp-content/uploads/2022/04/OPTIONS-ADDICTION-RECOVERY.png" property="og:image" />
 <meta content="2026-07-21T05:12:23-04:00" property="og:updated_time" />
 <meta content="summary_large_image" name="twitter:card" />
-<meta content="Mental Health Services in Pennsylvania | Options Psychiatry" name="twitter:title"/>
+<meta content="Psychiatrist &amp; TMS in Reading, PA | Options Psychiatry" name="twitter:title"/>
 <meta content="Options Psychiatry in Reading, PA offers TMS therapy, Spravato, medication management and psychiatric care. Board-certified team accepting new patients." name="twitter:description"/>
 <meta content="Written by" name="twitter:label1" />
 <meta content="Dr. Cyntrell Crawford" name="twitter:data1" />
@@ -978,7 +978,7 @@ href="medication-management-options" style="color: blue;">medication
 management</a>, and addiction
 psychiatry, Dr. Crawford combines evidence-based medicine with a
 personalized approach to
-help each patient find their unique path to recovery.</p>
+help each patient find their unique path to recovery. Read more about seeing a <a href="psychiatrist-in-reading" style="color: blue;">psychiatrist in Reading, PA</a>.</p>
 <div class="opt-doctor-actions">
 <a class="opt-btn opt-btn-primary" href="contact">Schedule A
 Consultation</a>

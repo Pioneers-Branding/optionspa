@@ -95,14 +95,14 @@ var dataLayer = dataLayer || [];
 </script>
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
-<title>TMS Ruined My Life: What's Happening &amp; How to Recover</title>
-<meta content="Searching 'TMS ruined my life'? Learn why some patients feel worse, what the TMS dip means, and how Options Psychiatry supports safe recovery in PA." name="description"/>
+<title>TMS Ruined My Life: Why You May Feel Worse &amp; What to Do</title>
+<meta content="Feeling worse after TMS? Why it can happen, what a TMS dip is, which symptoms need help now, and the steps to take with your doctor or a second opinion." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/tms-ruined-my-life" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
-<meta content="TMS Ruined My Life: What's Happening &amp; How to Recover" property="og:title"/>
-<meta content="Searching 'TMS ruined my life'? Learn why some patients feel worse, what the TMS dip means, and how Options Psychiatry supports safe recovery in PA." property="og:description"/>
+<meta content="TMS Ruined My Life: Why You May Feel Worse &amp; What to Do" property="og:title"/>
+<meta content="Feeling worse after TMS? Why it can happen, what a TMS dip is, which symptoms need help now, and the steps to take with your doctor or a second opinion." property="og:description"/>
 <meta content="https://www.optionspa.com/tms-ruined-my-life" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
 <meta content="TMS Therapy in Reading" property="article:tag"/>
@@ -118,9 +118,9 @@ var dataLayer = dataLayer || [];
 <meta content="2026-01-31T01:22:00-05:00" property="article:published_time"/>
 <meta content="2026-04-11T02:48:56-04:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="TMS Ruined My Life: What's Happening &amp; How to Recover" name="twitter:title"/>
-<meta content="TMS Ruined My Life: What's Happening &amp; How to Recover" property="og:title"/>
-<meta content="Searching 'TMS ruined my life'? Learn why some patients feel worse, what the TMS dip means, and how Options Psychiatry supports safe recovery in PA." name="twitter:description"/>
+<meta content="TMS Ruined My Life: Why You May Feel Worse &amp; What to Do" name="twitter:title"/>
+<meta content="TMS Ruined My Life: Why You May Feel Worse &amp; What to Do" property="og:title"/>
+<meta content="Feeling worse after TMS? Why it can happen, what a TMS dip is, which symptoms need help now, and the steps to take with your doctor or a second opinion." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/02/BV03_TMS.jpg" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>
 <meta content="Dr. Cyntrell Crawford" name="twitter:data1"/>
@@ -281,6 +281,22 @@ var thrive_front_localize = {"comments_form":{"error_defaults":{"email":"Email a
 "mainEntity": [
 {
 "@type": "Question",
+"name": "Can TMS make depression worse?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Some people feel worse for a time during treatment, and TMS does not work for everyone, so depression can also continue or deepen for other reasons. Report any worsening to your TMS doctor straight away. Do not assume it is a normal dip."
+}
+},
+{
+"@type": "Question",
+"name": "Why do some people leave negative TMS reviews?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Common reasons include no improvement, a difficult dip, side effects such as headaches, cost, or feeling that nobody listened. Reviews cannot predict your result, but they are a good source of questions to ask a clinic before you start."
+}
+},
+{
+"@type": "Question",
 "name": "Is it normal to feel worse during TMS?",
 "acceptedAnswer": {
 "@type": "Answer",
@@ -324,7 +340,7 @@ var thrive_front_localize = {"comments_form":{"error_defaults":{"email":"Email a
 "name": "Can TMS cause permanent brain damage or memory loss?",
 "acceptedAnswer": {
 "@type": "Answer",
-"text": "No. FDA safety evaluations and extensive NIH/PubMed clinical research prove that TMS does not cause structural brain damage, neuronal death, or permanent memory loss."
+"text": "Lasting brain damage or memory loss is not an expected effect of TMS. The National Institute of Mental Health says most side effects appear mild and short-term, and that long-term safety still needs more research. Tell your doctor about any memory or thinking problem that does not go away."
 }
 }
 ]
@@ -721,6 +737,7 @@ gtag('js', new Date());
 4.5/5 - (2 votes)    </div>
 </div>
 <p>If you’ve searched <strong>“TMS ruined my life”</strong>, you’re not alone.</p>
+<p><strong>Quick answer:</strong> Some people do feel worse during or after TMS. It can be a short dip, a side effect, an untreated condition, or depression that TMS did not help. Tell your TMS team now rather than waiting for the next review, and ask for a re-evaluation. If you have thoughts of suicide, call or text 988 right away.</p>
 
 <div class="wp-block-group toc-block" style="border-color:#e0e0e0;border-style:solid;border-width:1px;background-color:#f8f9fa;padding:20px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.04);margin-bottom:25px;"><div class="wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow">
 <h3 class="wp-block-heading" style="margin-bottom:12px;font-size:20px;color:#163c63;">📋 Table of Contents</h3>
@@ -737,6 +754,7 @@ gtag('js', new Date());
 </li>
 <li><a href="#permanent-harm">Does TMS Actually Cause Permanent Harm?</a></li>
 <li><a href="#dont-ignore">When TMS Side Effects Should NOT Be Ignored</a></li>
+<li><a href="#what-to-do">What to Do If TMS Made You Feel Worse</a></li>
 <li><a href="#reduce-risk">How to Reduce the Risk of a Negative TMS Experience</a></li>
 <li><a href="#can-still-help">Can TMS Still Help After a Bad Experience?</a></li>
 <li><a href="#options-approach">How Options Psychiatry Approaches TMS Differently</a></li>
@@ -832,6 +850,17 @@ gtag('js', new Date());
 <li>Physical symptoms like seizures (rare)</li>
 </ul>
 <p>Early intervention makes a significant difference.</p>
+<p><strong>If you are thinking about suicide or self-harm, call or text 988</strong> (Suicide &amp; Crisis Lifeline, 24 hours). Call 911 for a seizure or any immediate danger.</p>
+
+<h2 class="wp-block-heading" id="what-to-do"><strong>What to Do If TMS Made You Feel Worse</strong></h2>
+<ol class="wp-block-list">
+<li><strong>Call your TMS clinic today.</strong> Say what changed, when it started and how bad it is. Do not wait for your next session.</li>
+<li><strong>Write down the details.</strong> Note your mood, sleep, headaches, ringing in the ears, memory or focus problems, and any change in medication, alcohol or caffeine.</li>
+<li><strong>Ask for a re-evaluation.</strong> Your doctor can check your settings, your diagnosis and your medicines, and decide with you whether to pause, adjust or stop.</li>
+<li><strong>Do not stop psychiatric medication on your own.</strong> Stopping suddenly can make symptoms worse.</li>
+<li><strong>Get a second opinion if you feel unheard.</strong> Bring your treatment records. A <a href="psychiatric-evaluation-reading-pa">psychiatric evaluation</a> can look at what else may be going on.</li>
+</ol>
+<p>The National Institute of Mental Health says most rTMS side effects appear mild and short-term when expert guidelines are followed. It also says long-term safety needs more research. You can read its <a href="https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies" target="_blank" rel="noopener">overview of brain stimulation therapies</a>.</p>
 
 <h2 class="wp-block-heading" id="reduce-risk"><strong>How to Reduce the Risk of a Negative TMS Experience</strong></h2>
 <h3 class="wp-block-heading"><strong>Choose an Experienced Provider</strong></h3>
@@ -954,7 +983,19 @@ If you're feeling overwhelmed, experiencing a TMS dip, or questioning your treat
 <div class="rank-math-list-item" id="faq-question-1770013088990">
 <h3 class="rank-math-question"><strong>6. Can TMS cause permanent brain damage or memory loss?</strong></h3>
 <div class="rank-math-answer">
-<p>No. FDA safety evaluations and extensive NIH/PubMed clinical research prove that TMS does not cause structural brain damage, neuronal death, or permanent memory loss.</p>
+<p>Lasting brain damage or memory loss is not an expected effect of TMS. The National Institute of Mental Health says most side effects appear mild and short-term, and that long-term safety still needs more research. Tell your doctor about any memory or thinking problem that does not go away.</p>
+</div>
+</div>
+<div class="rank-math-list-item" id="faq-question-202612227">
+<h3 class="rank-math-question"><strong>7. Can TMS make depression worse?</strong></h3>
+<div class="rank-math-answer">
+<p>Some people feel worse for a time during treatment, and TMS does not work for everyone, so depression can also continue or deepen for other reasons. Report any worsening to your TMS doctor straight away. Do not assume it is a normal dip.</p>
+</div>
+</div>
+<div class="rank-math-list-item" id="faq-question-202612228">
+<h3 class="rank-math-question"><strong>8. Why do some people leave negative TMS reviews?</strong></h3>
+<div class="rank-math-answer">
+<p>Common reasons include no improvement, a difficult dip, side effects such as headaches, cost, or feeling that nobody listened. Reviews cannot predict your result, but they are a good source of questions to ask a clinic before you start.</p>
 </div>
 </div>
 </div>
