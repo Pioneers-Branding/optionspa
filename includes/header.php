@@ -54,7 +54,7 @@ Management</a></li>
 <li class="opt-nav-item"><a class="opt-nav-link opt-nav-stories"
 href="stories-of-healing">Stories of Healing</a></li>
 <li class="opt-nav-item"><a class="opt-nav-link opt-nav-cta"
-href="https://apply.optionspsychiatry.com/apply">Get Started</a></li>
+href="contact">Get Started</a></li>
 </ul>
 </nav>
 <style>
