@@ -646,7 +646,7 @@ gtag('js', new Date());
 <li>Targets only the areas involved in mood regulation</li>
 </ul>
 <h2 class="wp-block-heading">How TMS Helps Bipolar Depression Specifically</h2>
-<p>If you’re wondering How Effective is TMS for Bipolar Depression, research suggests that while TMS is FDA-approved for <a href="depression#:~:text=Dive%20into%20Depression-,Major%20Depressive%20Disorder,-is%20a%20serious">major depressive disorder</a>, it has also demonstrated promising outcomes for bipolar depression when provided under careful psychiatric supervision.</p>
+<p>If you’re wondering How Effective is TMS for Bipolar Depression, research suggests that while TMS is FDA-cleared for <a href="depression#:~:text=Dive%20into%20Depression-,Major%20Depressive%20Disorder,-is%20a%20serious">major depressive disorder</a>, it has also demonstrated promising outcomes for bipolar depression when provided under careful psychiatric supervision.</p>
 <h3 class="wp-block-heading">Mechanisms of Benefit:</h3>
 <ul class="wp-block-list">
 <li>Enhances activity in underactive brain regions</li>
@@ -766,9 +766,9 @@ gtag('js', new Date());
 <div class="rank-math-block" id="rank-math-faq">
 <div class="rank-math-list">
 <div class="rank-math-list-item" id="faq-question-1777972366118">
-<h3 class="rank-math-question">1. Is TMS FDA-approved for bipolar depression?</h3>
+<h3 class="rank-math-question">1. Is TMS FDA-cleared for bipolar depression?</h3>
 <div class="rank-math-answer">
-<p>TMS is FDA-approved for major depression. Its use in bipolar depression is off-label but supported by clinical research and practice.</p>
+<p>TMS is FDA-cleared for major depression. Its use in bipolar depression is off-label but supported by clinical research and practice.</p>
 </div>
 </div>
 <div class="rank-math-list-item" id="faq-question-1777972378722">

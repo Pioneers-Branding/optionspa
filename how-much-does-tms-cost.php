@@ -717,7 +717,7 @@ gtag('js', new Date());
 <div class="thrv_wrapper thrv_contentbox_shortcode thrv-content-box tve-elem-default-pad tcb-local-vars-root" style="background-color: #f8f9fa; border-left: 4px solid #03a9f4; padding: 16px 20px; margin: 20px 0;">
 <p style="margin-bottom: 0;"><strong>Quick Answer:</strong> A full 30 to 36 session course of TMS therapy costs between <strong>$500 and $3,000 out-of-pocket with insurance</strong> ($20–$100 copay per session). Without insurance, self-pay rates range from <strong>$6,000 to $15,000+</strong> ($300–$500 per session). Most major insurance plans cover TMS for treatment-resistant depression.</p>
 </div>
-<p>TMS (Transcranial Magnetic Stimulation) is a non-invasive, FDA-approved treatment designed for people who haven’t responded to medication. While the cost may seem high at first, many patients working with a <a href="dr-crawford">top psychiatrist in Reading, PA</a> find it to be a long-term investment in recovery.</p>
+<p>TMS (Transcranial Magnetic Stimulation) is a non-invasive, FDA-cleared treatment designed for people who haven’t responded to medication. While the cost may seem high at first, many patients working with a <a href="dr-crawford">top psychiatrist in Reading, PA</a> find it to be a long-term investment in recovery.</p>
 <p>Before diving deeper into pricing, you can also explore <a href="how-does-tms-work">how TMS therapy works</a> to understand why it delivers lasting results.</p>
 <h2 class="wp-block-heading">What Is the Average Cost of TMS Therapy With and Without Insurance?</h2>
 <p>The cost of TMS therapy depends mainly on whether you have insurance coverage.</p>

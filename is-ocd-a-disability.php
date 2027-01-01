@@ -464,7 +464,7 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 </script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is OCD a Disability? See What Expert Says", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.optionspa.com/is-ocd-a-disability"}, "datePublished": "2026-07-12T05:00:00-04:00", "dateModified": "2026-07-14T05:12:10-04:00", "author": {"@type": "Person", "name": "Dr. Cyntrell Crawford", "honorificSuffix": "MD", "jobTitle": "Board-Certified Psychiatrist", "url": "https://www.optionspa.com/dr-crawford"}, "reviewedBy": {"@type": "Person", "name": "Dr. Cyntrell Crawford", "honorificSuffix": "MD", "jobTitle": "Board-Certified Psychiatrist", "url": "https://www.optionspa.com/dr-crawford"}, "publisher": {"@type": "MedicalOrganization", "name": "Options Psychiatry", "url": "https://www.optionspa.com/"}, "image": "https://www.optionspa.com/wp-content/uploads/2026/07/ChatGPT-Image-Jul-14-2026-02_41_21-PM.webp"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is OCD a Disability? See What Expert Says", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.optionspa.com/is-ocd-a-disability"}, "datePublished": "2026-07-12T05:00:00-04:00", "dateModified": "2027-01-02T09:00:00-05:00", "author": {"@type": "Person", "name": "Dr. Cyntrell Crawford", "honorificSuffix": "MD", "jobTitle": "Board-Certified Psychiatrist", "url": "https://www.optionspa.com/dr-crawford"}, "reviewedBy": {"@type": "Person", "name": "Dr. Cyntrell Crawford", "honorificSuffix": "MD", "jobTitle": "Board-Certified Psychiatrist", "url": "https://www.optionspa.com/dr-crawford"}, "publisher": {"@type": "MedicalOrganization", "name": "Options Psychiatry", "url": "https://www.optionspa.com/"}, "image": "https://www.optionspa.com/wp-content/uploads/2026/07/ChatGPT-Image-Jul-14-2026-02_41_21-PM.webp"}</script>
 </head>
 <body class="wp-singular post-template-default single single-post postid-8814 single-format-standard wp-theme-thrive-theme ehf-header ehf-footer ehf-template-thrive-theme ehf-stylesheet-thrive-theme tve-theme-2972 thrive-layout-20 thrive-no-prev-post-in-category thrive-no-next-post-in-category elementor-default elementor-kit-4716">
 <!-- Google Tag Manager (noscript) -->
@@ -595,6 +595,8 @@ gtag('js', new Date());
 <div class="kksr-legend" style="font-size: 19.2px;">
 5/5 - (1 vote)    </div>
 </div>
+<p><strong>Quick answer:</strong> Yes, OCD can be a disability under US law. It is a mental health condition, and the ADA protects people whose OCD substantially limits daily life, for example at work or school. Social Security payments are harder to get: OCD must be severe enough to stop you from working for at least 12 months. A diagnosis alone does not give you either one.</p>
+<figure class="wp-block-image" style="margin:24px 0;"><img src="wp-content/uploads/2027/01/is-ocd-a-disability-three-tests.webp" alt="Three legal tests for OCD as a disability: the ADA at work, Section 504 or IDEA at school, and Social Security benefits." width="1080" height="850" loading="lazy" decoding="async" style="width:100%;max-width:620px;height:auto;border-radius:12px;"><figcaption style="font-size:15px;">Each law uses its own test.</figcaption></figure>
 <p>If intrusive thoughts and compulsive rituals have started eating into hours of your day — making it hard to get to work on time, finish tasks, or even leave the house some mornings — you may have found yourself asking a very practical question: <strong>is OCD a disability?</strong></p>
 <p>It’s a question with a real, legally grounded answer, but the answer depends on which system you’re asking about. OCD can qualify as a disability under the Americans with Disabilities Act (ADA) for workplace protections, and it can also qualify for Social Security Disability benefits if it’s severe enough to prevent you from working. But not everyone with OCD meets the criteria for either one, and the requirements are different for each.</p>
 <p>Below, we’ll walk through what OCD actually is, how it’s diagnosed, how the law defines disability in this context, and — just as important — what treatment options exist for people in Reading, PA and Berks County who are trying to get their symptoms under control rather than simply learning to live around them.</p>
@@ -633,6 +635,7 @@ gtag('js', new Date());
 <p>A thorough psychiatric evaluation also helps rule out or identify co-occurring conditions, since OCD frequently overlaps with anxiety disorders, depression, and other conditions that can affect treatment planning.</p>
 <h2 class="wp-block-heading">Is OCD a Disability Under the ADA?</h2>
 <p>Under the <a href="https://www.ada.gov/" rel="noreferrer noopener nofollow" target="_blank">Americans with Disabilities Act (ADA)</a>, a disability is defined broadly as a physical or mental impairment that substantially limits one or more major life activities. Major life activities can include things like concentrating, communicating, working, and caring for oneself — all areas that OCD can significantly affect during a symptom flare.</p>
+<p>US Justice Department rules name <a href="https://www.ada.gov/law-and-regs/regulations/title-ii-2010-regulations/" rel="noopener" target="_blank">obsessive compulsive disorder</a> as a condition that substantially limits brain function. So in most cases a person with OCD should be covered, though each case is still looked at on its own.</p>
 <p>OCD can qualify as a disability under the ADA when its symptoms are severe enough to substantially limit daily functioning. This matters practically because it means qualifying individuals may be entitled to reasonable workplace accommodations, such as:</p>
 <ul class="wp-block-list">
 <li>A modified schedule to accommodate therapy appointments</li>
@@ -640,9 +643,17 @@ gtag('js', new Date());
 <li>Flexibility around breaks needed to manage symptoms</li>
 </ul>
 <p>It’s important to understand that the ADA governs workplace protections and accommodations — it does not provide any monthly financial benefit. For financial support, individuals need to look at Social Security Disability programs instead.</p>
+<h2 class="wp-block-heading">Is OCD a Disability at School? Is It “Special Needs”?</h2>
+<p>OCD is a mental health condition. It is not a learning disability, but it can make learning much harder. A child may reread the same line, rewrite answers or miss class because of rituals.</p>
+<p>“Special needs” is an everyday term, not a legal one. Two laws can help at school:</p>
+<ul class="wp-block-list">
+<li><strong>Section 504:</strong> a plan with changes in the normal classroom, such as extra test time or short breaks.</li>
+<li><strong>IDEA:</strong> special teaching, with a written plan called an IEP, for a child whose condition affects school progress enough to need it.</li>
+</ul>
+<p>Parents can ask the school in writing for an evaluation.</p>
 <h2 class="wp-block-heading">Is OCD a Disability Under Social Security (SSDI/SSI)?</h2>
 <p>This is where things get more specific, because the Social Security Administration (SSA) has its own separate legal framework.</p>
-<p>The SSA evaluates OCD under <strong>Listing 12.06 (Anxiety and Obsessive-Compulsive Disorders)</strong> in its “Blue Book” — the manual used to determine whether a condition qualifies for Social Security Disability Insurance (SSDI) or Supplemental Security Income (SSI).</p>
+<p>The SSA evaluates OCD under <strong><a href="https://www.ecfr.gov/current/title-20/part-404/appendix-Appendix%201%20to%20Subpart%20P%20of%20Part%20404" rel="noopener" target="_blank">Listing 12.06</a> (Anxiety and Obsessive-Compulsive Disorders)</strong> in its “Blue Book” — the manual used to determine whether a condition qualifies for Social Security Disability Insurance (SSDI) or Supplemental Security Income (SSI).</p>
 <p>To meet Listing 12.06, an applicant generally must satisfy:</p>
 <p><strong>Paragraph A</strong> — documented medical evidence of obsessions, compulsions, or related anxiety symptoms that cause marked distress</p>
 <p><strong>Plus either Paragraph B or Paragraph C:</strong></p>

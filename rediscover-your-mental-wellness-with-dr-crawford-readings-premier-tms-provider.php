@@ -600,7 +600,7 @@ gtag('js', new Date());
 </div>
 <p>tal health isn’t a cake walk. Treating mental health is a process. At Options Psychiatry, Dr. Cyntrell Crawford understands that process. If you’re struggling with mental health challenges like depression, anxiety, or PTSD, we understand. For many, traditional treatments such as medication or talk therapy aren’t enough to bring the relief they need. That’s where Transcranial Magnetic Stimulation (TMS) therapy comes in, an effective and non-invasive treatment changing lives. And here in Reading, PA, Dr. Crawford stands out as the region’s premier provider of TMS therapy, combining cutting-edge technology with compassionate, personalized care with an Apollo TMS device.</p>
 <h3 id="s1">What Is TMS Therapy?</h3>
-<p>TMS therapy is a highly effective FDA-approved treatment designed for individuals who haven’t found success with traditional methods. This non-invasive procedure uses magnetic pulses to stimulate areas of the brain associated with mood regulation. Over time, these pulses help<br/>
+<p>TMS therapy is a highly effective FDA-cleared treatment designed for individuals who haven’t found success with traditional methods. This non-invasive procedure uses magnetic pulses to stimulate areas of the brain associated with mood regulation. Over time, these pulses help<br/>
 restore normal brain activity, alleviating symptoms of depression, anxiety, and other mental health conditions.</p>
 <p>Unlike medications, TMS therapy does not introduce chemicals into your body, so it comes with fewer side effects. Many patients find it to be a game-changer, especially those who have been labeled “treatment-resistant.”</p>
 <h3 id="s2">Why Choose Dr. Crawford?</h3>

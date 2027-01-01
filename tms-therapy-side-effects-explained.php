@@ -611,7 +611,7 @@ gtag('js', new Date());
 <p>At <a href="./" rel="noreferrer noopener" target="_blank">Options Psychiatry</a>, patients across Reading, PA and Berks County often ask:</p>
 <ul class="wp-block-list">
 <li>Is TMS therapy painful?</li>
-<li>Is TMS FDA-approved?</li>
+<li>Is TMS FDA-cleared?</li>
 <li>Are side effects serious?</li>
 <li>Can TMS affect memory?</li>
 <li>Is TMS safer than antidepressants?</li>
@@ -769,7 +769,7 @@ gtag('js', new Date());
 <div class="rank-math-block" id="rank-math-faq">
 <div class="rank-math-list">
 <div class="rank-math-list-item" id="faq-question-1779260619085">
-<h3 class="rank-math-question">1. Is TMS therapy FDA-approved?</h3>
+<h3 class="rank-math-question">1. Is TMS therapy FDA-cleared?</h3>
 <div class="rank-math-answer">
 <p>Yes. TMS therapy is FDA-cleared for depression and certain other mental health conditions.</p>
 </div>

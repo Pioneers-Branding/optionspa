@@ -402,7 +402,7 @@ console.warn && console.warn("[GTM4WP] Data layer codes are active but GTM conta
 "@type": "MedicalTherapy",
 "name": "TMS Therapy (Transcranial Magnetic Stimulation)",
 "url": "https://www.optionspa.com/tms-therapy-reading/",
-"description": "FDA-approved, non-invasive brain stimulation therapy for treatment-resistant depression and anxiety. Offered at Options Psychiatry in Reading, PA.",
+"description": "FDA-cleared, non-invasive brain stimulation therapy for treatment-resistant depression and anxiety. Offered at Options Psychiatry in Reading, PA.",
 "recognizingAuthority": {
 "@type": "Organization",
 "name": "U.S. Food and Drug Administration (FDA)"
@@ -418,7 +418,7 @@ console.warn && console.warn("[GTM4WP] Data layer codes are active but GTM conta
 "name": "What is TMS therapy?",
 "acceptedAnswer": {
 "@type": "Answer",
-"text": "TMS (Transcranial Magnetic Stimulation) is an FDA-approved, non-invasive brain stimulation therapy that uses magnetic pulses to stimulate nerve cells in areas of the brain associated with mood regulation and depression."
+"text": "TMS (Transcranial Magnetic Stimulation) is an FDA-cleared, non-invasive brain stimulation therapy that uses magnetic pulses to stimulate nerve cells in areas of the brain associated with mood regulation and depression."
 }
 },
 {
@@ -442,7 +442,7 @@ console.warn && console.warn("[GTM4WP] Data layer codes are active but GTM conta
 "name": "Is TMS therapy safe?",
 "acceptedAnswer": {
 "@type": "Answer",
-"text": "Yes, TMS therapy is FDA-approved and considered safe. The most common side effects are mild headaches or scalp sensitivity that typically resolve after the first few sessions."
+"text": "Yes, TMS therapy is FDA-cleared and considered safe. The most common side effects are mild headaches or scalp sensitivity that typically resolve after the first few sessions."
 }
 }
 ]

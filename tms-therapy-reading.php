@@ -418,7 +418,7 @@ console.warn && console.warn("[GTM4WP] Data layer codes are active but GTM conta
 "name": "What is TMS therapy?",
 "acceptedAnswer": {
 "@type": "Answer",
-"text": "TMS (Transcranial Magnetic Stimulation) is an FDA-approved, non-invasive brain stimulation therapy that uses magnetic pulses to stimulate nerve cells in areas of the brain associated with mood regulation and depression."
+"text": "TMS (Transcranial Magnetic Stimulation) is an FDA-cleared, non-invasive brain stimulation therapy that uses magnetic pulses to stimulate nerve cells in areas of the brain associated with mood regulation and depression."
 }
 },
 {
@@ -442,7 +442,7 @@ console.warn && console.warn("[GTM4WP] Data layer codes are active but GTM conta
 "name": "Is TMS therapy safe?",
 "acceptedAnswer": {
 "@type": "Answer",
-"text": "Yes, TMS therapy is FDA-approved and considered safe. The most common side effects are mild headaches or scalp sensitivity that typically resolve after the first few sessions."
+"text": "Yes, TMS therapy is FDA-cleared and considered safe. The most common side effects are mild headaches or scalp sensitivity that typically resolve after the first few sessions."
 }
 }
 ]
@@ -620,7 +620,7 @@ function without the systemic side effects of medication.</p>
 <div class="opt-fda-block">
 <i class="fa-solid fa-certificate opt-fda-icon"></i>
 <div>
-<h4 style="color: var(--primary-dark); margin-bottom: 5px;">FDA-Approved Treatment</h4>
+<h4 style="color: var(--primary-dark); margin-bottom: 5px;">FDA-Cleared Treatment</h4>
 <p style="margin: 0; color: var(--text-muted); font-size: 0.95rem;">Originally FDA-cleared
 for Major
 Depressive Disorder in 2008. Now also cleared for OCD and Anxiety symptoms.</p>

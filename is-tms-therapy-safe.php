@@ -602,7 +602,7 @@ gtag('js', new Date());
 <h3 class="wp-block-heading">📋 Table of Contents</h3>
 <ul class="wp-block-list">
 <li><a href="#what-is-tms">What Is TMS Therapy?</a></li>
-<li><a href="#fda-approved">Is TMS Therapy FDA-Approved?</a></li>
+<li><a href="#fda-approved">Is TMS Therapy FDA-Cleared?</a></li>
 <li><a href="#why-safe">Why TMS Therapy Is Considered Safe</a></li>
 <li><a href="#session-feel">What Does a TMS Session Feel Like?</a></li>
 <li><a href="#side-effects">Common Side Effects of TMS Therapy</a></li>
@@ -619,7 +619,7 @@ gtag('js', new Date());
 </ul>
 </div></div>
 <h2 id="what-is-tms"><br/>What Is TMS Therapy?</h2>
-<p>Transcranial Magnetic Stimulation (TMS) is a <strong>non-invasive, FDA-approved mental health treatment</strong> primarily used for depression, especially when medications and traditional therapy haven’t worked. Learn more about <a href="what-are-tms-treatments-a-complete-guide-reading-pa">what are TMS treatments</a> if you’re new to this therapy.</p>
+<p>Transcranial Magnetic Stimulation (TMS) is a <strong>non-invasive, FDA-cleared mental health treatment</strong> primarily used for depression, especially when medications and traditional therapy haven’t worked. Learn more about <a href="what-are-tms-treatments-a-complete-guide-reading-pa">what are TMS treatments</a> if you’re new to this therapy.</p>
 <p>For an objective look at TMS safety research, the <a href="https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation#Safety" rel="nofollow noopener noreferrer" target="_blank">safety section of the Wikipedia TMS article</a> summarizes the scientific consensus on adverse events and confirms TMS has an excellent safety profile.</p>
 <p>TMS uses targeted magnetic pulses to stimulate specific areas of the brain involved in mood regulation. These areas are often underactive in people with depression. Unlike medication, TMS works directly on brain activity without affecting the rest of the body.</p>
 <p>Key characteristics of TMS therapy:</p>
@@ -630,8 +630,8 @@ gtag('js', new Date());
 <li>Performed while the patient is awake</li>
 </ul>
 <p>These features play a major role in why Is TMS Therapy Safe is one of the most common questions patients ask, and why TMS is widely regarded as a safe treatment option.</p>
-<h2 id="fda-approved">Is TMS Therapy FDA-Approved?</h2>
-<p>Yes. TMS therapy has been <strong>FDA-approved since 2008</strong> for the treatment of major depressive disorder. Since then, its use has expanded, supported by extensive clinical research and real-world application.</p>
+<h2 id="fda-approved">Is TMS Therapy FDA-Cleared?</h2>
+<p>Yes. TMS therapy has been <strong>FDA-cleared since 2008</strong> for the treatment of major depressive disorder. Since then, its use has expanded, supported by extensive clinical research and real-world application.</p>
 <p>Today, TMS is used across the United States and globally, with hundreds of thousands of patients having undergone treatment safely, further reinforcing why Is TMS Therapy Safe is answered with confidence by mental health professionals.</p>
 <p>FDA approval means that TMS:</p>
 <ul>
