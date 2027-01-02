@@ -95,13 +95,13 @@ var dataLayer = dataLayer || [];
 </script>
 <!-- End Google Tag Manager for WordPress by gtm4wp.com -->
 <!-- Search Engine Optimization by Rank Math - https://rankmath.com/ -->
-<title>Is TMS Therapy Covered by Insurance? Complete 2026 Guide</title>
+<title>Is TMS Therapy Covered by Insurance? Criteria and Costs</title>
 <meta content="Is TMS therapy covered by insurance? Learn coverage criteria, costs and eligibility with Options Psychiatry in Reading, PA." name="description"/>
 <meta content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" name="robots"/>
 <link href="https://www.optionspa.com/is-tms-therapy-covered-by-insurance" rel="canonical"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="article" property="og:type"/>
-<meta content="Is TMS Therapy Covered by Insurance? Complete 2026 Guide" property="og:title"/>
+<meta content="Is TMS Therapy Covered by Insurance? Criteria and Costs" property="og:title"/>
 <meta content="Is TMS therapy covered by insurance? Learn coverage criteria, costs and eligibility with Options Psychiatry in Reading, PA." property="og:description"/>
 <meta content="https://www.optionspa.com/is-tms-therapy-covered-by-insurance" property="og:url"/>
 <meta content="Options Psychiatry" property="og:site_name"/>
@@ -116,7 +116,7 @@ var dataLayer = dataLayer || [];
 <meta content="2026-09-17T09:00:00-04:00" property="article:published_time"/>
 <meta content="2026-09-17T09:00:00-04:00" property="article:modified_time"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="Is TMS Therapy Covered by Insurance? Complete 2026 Guide" name="twitter:title"/>
+<meta content="Is TMS Therapy Covered by Insurance? Criteria and Costs" name="twitter:title"/>
 <meta content="Is TMS therapy covered by insurance? Learn coverage criteria, costs and eligibility with Options Psychiatry in Reading, PA." name="twitter:description"/>
 <meta content="https://www.optionspa.com/wp-content/uploads/2026/09/is-tms-therapy-covered-by-insurance.webp" name="twitter:image"/>
 <meta content="Written by" name="twitter:label1"/>
@@ -230,7 +230,7 @@ var thrive_front_localize = {"comments_form":{"error_defaults":{"email":"Email a
 <script type="application/ld+json">{
 "@context": "https://schema.org/",
 "@type": "CreativeWorkSeries",
-"name": "Is TMS Therapy Covered by Insurance? Complete 2026 Guide",
+"name": "Is TMS Therapy Covered by Insurance? Criteria and Costs",
 "aggregateRating": {
 "@type": "AggregateRating",
 "ratingValue": "5",
@@ -464,7 +464,7 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 </script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is TMS Therapy Covered by Insurance? Complete 2026 Guide", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.optionspa.com/is-tms-therapy-covered-by-insurance"}, "datePublished": "2026-09-17T09:00:00-04:00", "dateModified": "2026-09-17T09:00:00-04:00", "author": {"@type": "Person", "name": "Dr. Cyntrell Crawford", "honorificSuffix": "MD", "jobTitle": "Board-Certified Psychiatrist", "url": "https://www.optionspa.com/dr-crawford"}, "reviewedBy": {"@type": "Person", "name": "Dr. Cyntrell Crawford", "honorificSuffix": "MD", "jobTitle": "Board-Certified Psychiatrist", "url": "https://www.optionspa.com/dr-crawford"}, "publisher": {"@type": "MedicalOrganization", "name": "Options Psychiatry", "url": "https://www.optionspa.com/"}, "image": "https://www.optionspa.com/wp-content/uploads/2026/09/is-tms-therapy-covered-by-insurance.webp"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is TMS Therapy Covered by Insurance? Criteria and Costs", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.optionspa.com/is-tms-therapy-covered-by-insurance"}, "datePublished": "2026-09-17T09:00:00-04:00", "dateModified": "2026-09-17T09:00:00-04:00", "author": {"@type": "Person", "name": "Dr. Cyntrell Crawford", "honorificSuffix": "MD", "jobTitle": "Board-Certified Psychiatrist", "url": "https://www.optionspa.com/dr-crawford"}, "reviewedBy": {"@type": "Person", "name": "Dr. Cyntrell Crawford", "honorificSuffix": "MD", "jobTitle": "Board-Certified Psychiatrist", "url": "https://www.optionspa.com/dr-crawford"}, "publisher": {"@type": "MedicalOrganization", "name": "Options Psychiatry", "url": "https://www.optionspa.com/"}, "image": "https://www.optionspa.com/wp-content/uploads/2026/09/is-tms-therapy-covered-by-insurance.webp"}</script>
 </head>
 <body class="wp-singular post-template-default single single-post postid-5252 single-format-standard wp-theme-thrive-theme ehf-header ehf-footer ehf-template-thrive-theme ehf-stylesheet-thrive-theme tve-theme-2972 thrive-layout-20 thrive-no-prev-post-in-category thrive-no-next-post-in-category elementor-default elementor-kit-4716">
 <!-- Google Tag Manager (noscript) -->
@@ -550,11 +550,11 @@ gtag('js', new Date());
 </div>
 </div>
 </div></div></div></div></div></div></div>
-</div><div class="thrv_wrapper thrv_text_element" data-css="tve-u-16ed08ce675" style=""><h1 class="" data-css="tve-u-16f7f4f617e" style=""><span class="thrive-shortcode-content" data-attr-link="0" data-css="tve-u-18017085d9b" data-extra_key="" data-option-inline="1" data-shortcode="tcb_post_title" data-shortcode-name="Post Title">Is TMS Therapy Covered by Insurance? Complete 2026 Guide</span></h1></div></div></div><div id="content">
+</div><div class="thrv_wrapper thrv_text_element" data-css="tve-u-16ed08ce675" style=""><h1 class="" data-css="tve-u-16f7f4f617e" style=""><span class="thrive-shortcode-content" data-attr-link="0" data-css="tve-u-18017085d9b" data-extra_key="" data-option-inline="1" data-shortcode="tcb_post_title" data-shortcode-name="Post Title">Is TMS Therapy Covered by Insurance? Criteria and Costs</span></h1></div></div></div><div id="content">
 <div class="main-container thrv_wrapper"><div class="theme-section content-section" id="theme-content-section"><div class="section-background"></div><div class="section-content"><grammarly-extension class="dnXmp" data-grammarly-shadow-root="true" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension><grammarly-extension class="dnXmp" data-grammarly-shadow-root="true" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension><grammarly-extension class="dnXmp" data-grammarly-shadow-root="true" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension><grammarly-extension class="dnXmp" data-grammarly-shadow-root="true" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension><div class="tcb-clear" data-css="tve-u-16f89ef6441"><div class="thrv_wrapper thrv_contentbox_shortcode thrv-content-box tve-elem-default-pad tcb-local-vars-root" data-css="tve-u-16f89c2ebc1" style="">
 <div class="tve-content-box-background" data-css="tve-u-16f89c467df" style=""></div>
 <div class="tve-cb" data-css="tve-u-16f89c805e8" style=""></div>
-</div></div><div class="tcb-clear" data-css="tve-u-17130439c0e"><div class="thrv_wrapper thrv_text_element tcb-local-vars-root" data-css="tve-u-171303f9e88" style=""><h2 class="" data-css="tve-u-180216a551b" style="text-align: left;"><span class="thrive-shortcode-content" data-attr-css="" data-attr-link="1" data-attr-rel="0" data-attr-static-link='{"className":"","href":"#","title":"10 Symptoms You May Need Mental Health Treatment","class":""}' data-attr-target="0" data-extra_key="" data-option-inline="1" data-shortcode="tcb_post_title" data-shortcode-name="Post title"><a class="" data-css="" href="#" title="Is TMS Therapy Covered by Insurance? Complete 2026 Guide">Is TMS Therapy Covered by Insurance? Complete 2026 Guide</a></span></h2></div></div><div class="thrv_wrapper thrv_text_element op-byline"><div class="tcb-plain-text" data-css="tve-u-198acecd92e" style="">Written and medically reviewed by <a href="/dr-crawford">Dr. Cyntrell Crawford, MD</a> · Updated <time datetime="2026-09-17">Sep 17, 2026</time></div></div><figure class="op-lead-image" style="margin: 0 0 24px;"><img src="https://www.optionspa.com/wp-content/uploads/2026/09/is-tms-therapy-covered-by-insurance.webp" alt="Adult patient discussing TMS therapy insurance coverage with a psychiatrist in a modern medical clinic" width="1376" height="768" decoding="async" style="display: block; width: 100%; height: auto; border-radius: 8px;"/></figure><section class="tcb-post-content tcb-shortcode thrv_wrapper" data-css="tve-u-16f89c22ba3">
+</div></div><div class="tcb-clear" data-css="tve-u-17130439c0e"><div class="thrv_wrapper thrv_text_element tcb-local-vars-root" data-css="tve-u-171303f9e88" style=""><h2 class="" data-css="tve-u-180216a551b" style="text-align: left;"><span class="thrive-shortcode-content" data-attr-css="" data-attr-link="1" data-attr-rel="0" data-attr-static-link='{"className":"","href":"#","title":"10 Symptoms You May Need Mental Health Treatment","class":""}' data-attr-target="0" data-extra_key="" data-option-inline="1" data-shortcode="tcb_post_title" data-shortcode-name="Post title"><a class="" data-css="" href="#" title="Is TMS Therapy Covered by Insurance? Criteria and Costs">Is TMS Therapy Covered by Insurance? Criteria and Costs</a></span></h2></div></div><div class="thrv_wrapper thrv_text_element op-byline"><div class="tcb-plain-text" data-css="tve-u-198acecd92e" style="">Written and medically reviewed by <a href="/dr-crawford">Dr. Cyntrell Crawford, MD</a> · Updated <time datetime="2026-09-17">Sep 17, 2026</time></div></div><figure class="op-lead-image" style="margin: 0 0 24px;"><img src="https://www.optionspa.com/wp-content/uploads/2026/09/is-tms-therapy-covered-by-insurance.webp" alt="Adult patient discussing TMS therapy insurance coverage with a psychiatrist in a modern medical clinic" width="1376" height="768" decoding="async" style="display: block; width: 100%; height: auto; border-radius: 8px;"/></figure><section class="tcb-post-content tcb-shortcode thrv_wrapper" data-css="tve-u-16f89c22ba3">
 <div class="kk-star-ratings kksr-auto kksr-align-left kksr-valign-top" data-payload='{"score":"5","best":"5","count":"1"}'>
 <div class="kksr-stars">
 <div class="kksr-stars-inactive">
@@ -849,7 +849,7 @@ gtag('js', new Date());
 {
 "@type": "Article",
 "@id": "https://www.optionspa.com/is-tms-therapy-covered-by-insurance/#article",
-"headline": "Is TMS Therapy Covered by Insurance? Complete 2026 Guide",
+"headline": "Is TMS Therapy Covered by Insurance? Criteria and Costs",
 "description": "Is TMS therapy covered by insurance? Learn about coverage criteria, prior authorization, costs, Medicare, Medicaid, and major insurance plans in 2026.",
 "image": "https://www.optionspa.com/wp-content/uploads/2026/09/is-tms-therapy-covered-by-insurance.webp",
 "author": {
