@@ -713,7 +713,7 @@ style="background: linear-gradient(135deg, #fff5ee 0%, #ffdfcc 100%);">
 <div class="opt-tms-intro-grid">
 <div class="tms-intro-content">
 <span class="opt-section-label">Innovative Brain Stimulation</span>
-<h1 style="font-family:&#39;DM Serif Display&#39;,serif;font-size:40px;font-weight:400;line-height:48px;color:#000;margin:0;letter-spacing:-0.4px;">Trusted Psychiatrists in Pennsylvania</h1>
+<h2 style="font-family:&#39;DM Serif Display&#39;,serif;font-size:40px;font-weight:400;line-height:48px;color:#000;margin:0;letter-spacing:-0.4px;">Trusted Psychiatrists in Pennsylvania</h2>
 <p class="opt-intro-text">Standard treatments often focus on managing symptoms,
 but at our clinic in Reading, PA, our trusted psychiatrists take a more
 advanced approach. <a href="tms-therapy-reading" style="color: blue;">TMS

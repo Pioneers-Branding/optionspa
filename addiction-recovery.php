@@ -568,7 +568,7 @@ Quiz</a>
 <div class="opt-tms-intro-grid">
 <div class="tms-intro-content">
 <span class="opt-section-label">Innovative Brain Stimulation</span>
-<h1 style="font-size: 40px;">Trusted Psychiatrists in Pennsylvania</h1>
+<h2 style="font-size: 40px;">Trusted Psychiatrists in Pennsylvania</h2>
 <p class="opt-intro-text">Standard treatments often focus on managing symptoms, but at our clinic in Reading, PA, our trusted psychiatrists take a more advanced approach. <a href="tms-therapy-reading" style="color: blue;">TMS therapy</a> goes
 further
 by
